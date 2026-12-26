@@ -12,12 +12,15 @@ from zoneinfo import ZoneInfo
 ICI, NOW, JOUR = os.path.dirname(os.path.abspath(__file__)) + '/', time.time(), 86400
 OPT = dict(zip(sys.argv[1::2], sys.argv[2::2])); CACHE = OPT.get('--cache'); PAGES = json.load(open(CACHE, encoding='utf8')) if CACHE and os.path.exists(CACHE) else {}
 
-# ---------- lire les pages : une à la fois par site, avec une pause
+# ---------- lire les pages : une à la fois par site, avec une pause, et seulement celles que le site ouvre aux robots
+DERNIERE, SERVICES = {}, ('itunes.apple.com', 'www.ecb.europa.eu')  # deux services faits pour les programmes
 def get(u, essais=1):
+    h = u.split('/')[2]
+    if u not in PAGES and h not in SERVICES and not u.endswith('/robots.txt') and not permis(u): PAGES[u] = ['interdit', '']
     for n in range(essais if u not in PAGES else 0):
-        if n: time.sleep(3)
+        time.sleep(max(0, DERNIERE.get(h, 0) + (3 if n else 1.2) - time.time()))
         r = sp.run(['curl', '-sSL', '--compressed', '-m', '20', '--proto', '=https', '--proto-redir', '=https', '-A', 'Mozilla/5.0 (compatible; DealReader/1.0)', '-w', '\n%{http_code}', u], capture_output=True)
-        t, _, code = r.stdout.decode('utf8', 'replace').rpartition('\n'); PAGES[u] = [code, t]
+        t, _, code = r.stdout.decode('utf8', 'replace').rpartition('\n'); PAGES[u] = [code, t]; DERNIERE[h] = time.time()
         if code == '200': break
     return PAGES[u]
 def chaque(urls, job):
@@ -25,14 +28,23 @@ def chaque(urls, job):
     for u in dict.fromkeys(urls): sites.setdefault(u.split('/')[2], []).append(u)
     def work(us):
         out = []
-        for i, u in enumerate(us):
-            if i and u not in PAGES: time.sleep(1.2)
+        for u in us:
             try: out.append((u, job(u)))
             except Exception as e: print('ERREUR', u, repr(e)[:120])
         return out
-    with ThreadPoolExecutor(12) as p: return dict(x for part in p.map(work, sites.values()) for x in part)
+    with ThreadPoolExecutor(24) as p: return dict(x for part in p.map(work, sites.values()) for x in part)
+def permis(u):  # robots.txt, relu à chaque recherche : si un site change d'avis, il n'est plus lu
+    h, chemin = u.split('/')[2], '/' + u.split('/', 3)[3]; code, t = get('https://%s/robots.txt' % h, 2); regles, noms, suite = {}, [], False
+    if code[:1] not in ('2', '4'): return False
+    for l in t.splitlines() if code == '200' else []:
+        k, _, v = (x.strip() for x in l.split('#')[0].partition(':')); k = k.lower()
+        if k == 'user-agent': noms = (noms if suite else []) + [v.lower()]
+        elif k in ('allow', 'disallow') and v:
+            for n in noms: regles.setdefault(n, []).append((len(v), k == 'allow', re.escape(v).replace(r'\*', '.*').replace(r'\$', '$')))
+        if k: suite = k == 'user-agent'
+    return max(((n, oui) for n, oui, motif in regles.get('dealreader') or regles.get('*', []) if re.match(motif, chemin)), default=(0, True))[1]  # la règle la plus précise l'emporte
 def net(x):  # le texte visible, une phrase par ligne
-    x = re.sub(r'(?s)<(script|style|svg)\b.*?</\1>|<!--.*?-->|\[shortcode[^\]]*\]+', ' ', x or '')
+    x = re.sub(r'(?s)<(script|style|svg)\b.*?</\1>|<!--.*?-->|\[shortcode[^\]]*\]+', ' ', re.sub(r'<+[-=]+>+', '↔', x or ''))
     x = re.sub(r'<[^>]+>', ' ', re.sub(r'(?i)<br\s*/?>|</(p|li|div|h\d|ul|td)>', '\n', x)); x = html.unescape(html.unescape(x))
     x = ''.join(c for c in x if c in '°\n' or unicodedata.category(c)[0] != 'C' and unicodedata.category(c) not in ('So', 'Sk', 'Mn'))
     return re.sub(r'\s*\n\s*', '\n', re.sub(r'[^\S\n]+', ' ', x)).strip()
@@ -40,12 +52,14 @@ def jour(t): return time.strftime('%Y-%m-%d', time.gmtime(t)) if t else ''
 def nu(x): return ''.join(c for c in unicodedata.normalize('NFKD', x.lower()) if not unicodedata.combining(c))
 
 # ---------- les sources : nom, pays, langue, monnaie, adresse des offres, adresse et noms des rubriques
-SITES = {'www.dealabs.com': ('Dealabs', 'France', 'fr', 'EUR', 'bons-plans', 'groupe', 'erreur-de-prix gratuit voyages high-tech streaming services-divers vols hotels'),
-    'www.mydealz.de': ('Mydealz', 'Allemagne', 'de', 'EUR', 'deals', 'gruppe', 'preisfehler freebies reisen elektronik apps'),
-    'www.hotukdeals.com': ('HotUKDeals', 'Royaume-Uni', 'en', 'GBP', 'deals', 'tag', 'misprice price-glitch freebies software flights'),
-    'www.chollometro.com': ('Chollometro', 'Espagne', 'es', 'EUR', 'ofertas', 'categorias', 'gratis pruebas-gratuitas-de-suscripciones vuelos electronica software'),
-    'www.promodescuentos.com': ('Promodescuentos', 'Mexique', 'es', 'MXN', 'ofertas', 'grupo', 'gratis pruebas-gratuitas-de-suscripciones apps-y-software')}
-OZB = ['https://www.ozbargain.com.au/%s/feed' % x for x in ('freebies', 'deals')]
+SITES = {'www.dealabs.com': ('Dealabs', 'France', 'fr', 'EUR', 'bons-plans', 'groupe', 'erreur-de-prix gratuit outils-ia applis-logiciels applications-gratuites vpn voyages vols hotels high-tech streaming services-divers'),
+    'www.mydealz.de': ('Mydealz', 'Allemagne', 'de', 'EUR', 'deals', 'gruppe', 'preisfehler freebies ki-tools kostenlose-apps apps reisen fluege hotel filme-serien elektronik'),
+    'www.hotukdeals.com': ('HotUKDeals', 'Royaume-Uni', 'en', 'GBP', 'deals', 'tag', 'misprice price-glitch freebies ai-tools software software-apps free-apps flights travel holidays-and-trips hotel streaming'),
+    'www.chollometro.com': ('Chollometro', 'Espagne', 'es', 'EUR', 'ofertas', 'categorias', 'gratis pruebas-gratuitas-de-suscripciones suscripciones aplicaciones-y-software software softwares vuelos hoteles viajes-y-ocio electronica'),
+    'www.promodescuentos.com': ('Promodescuentos', 'Mexique', 'es', 'MXN', 'ofertas', 'grupo', 'gratis pruebas-gratuitas-de-suscripciones suscripciones herramientas-de-ia apps-y-software boletos-de-avion viajes')}
+OZB = ['https://www.ozbargain.com.au/%s/feed' % x for x in ('freebies', 'deals', 'tag/ai', 'cat/computing', 'cat/mobile', 'cat/travel')]
+SLICK = ['https://slickdeals.net/deals/%s/' % x for x in ('software', 'apps', 'online-services', 'streaming-services', 'vpn-service', 'antivirus')]
+PIRATES = {'www.voyagespirates.fr': ('Voyages Pirates', 'France', 'fr', ('', 'vols', 'hotels', 'sejours', 'croisieres'))}
 BLOGS = {'https://www.fly4free.com/feed/': 'Fly4free', 'https://travel-dealz.com/feed/': 'Travel-Dealz', 'https://travelfree.info/feed/': 'TravelFree', 'https://techno360.in/feed/': 'Techno360',
     **{'https://www.secretflying.com/%s/' % x: 'Secret Flying' for x in ('error-fares', 'euro-deals')}}
 TAUX = dict(EUR=1, USD=1.16, GBP=.87, AUD=1.77, MXN=21.0)  # secours, si la Banque centrale européenne ne répond pas
@@ -55,6 +69,7 @@ BUG = r'(?i)error.?fare|preisfehler|erreurs? de prix|erreur tarif|mispric|glitch
 GRATUIT = r"(?i)\b(gratuit\w*|offerte?s?|gratis|kostenlos\w*|free|geschenkt|regalo)\b"
 PAS_GRATUIT = r"(?i)livraison|shipping|delivery|versand|env[ií]o|achet[ée]|achat|purchase|beim kauf|on orders|compra|spend|dès \d|free of|sugar.free|réinitialisation"
 IA = r'\b(Gemini|ChatGPT|GPT|Claude|Perplexity|Copilot|Midjourney|OpenAI|Mistral|LLM|Suno|ElevenLabs|Google AI \w+)\b|\b(AI|IA|KI)\b(?=.*(?i:abo|mois|mes|month|pro|plus|app|tool|outil))'
+VOYAGE = r"(?i)\b(vols? (?!en avion|dans un)|billets? d.avion|s[ée]jours?|escapade|h[ôo]tel|hostel|nuits?\b|chambres?\b|croisi[èe]re|train|TER|TGV|ouigo|eurostar|flights?|fly|nights?|cruise|holidays?|break|fl[üu]g|flüge|reise|n[äa]chte?|[üu]bernacht|kreuzfahrt|urlaub|vuelos?|noches?|viajes?|crucero|vacaciones|\d ?j(ours)? ?/ ?\d ?n)"
 DUREE = r'(?i)\b(\d+)\s*[- ]?(mois|monate?|months?|mes(?:es)?|ans?|jahre?|years?|años?)\b'
 A_VIE = r'(?i)\b(lifetime|life.time|lebenslang\w*|(?:de por|para toda la) vida|[àa] vie)\b'
 # écarté : interdit en France, réservé à certains, lot de plusieurs offres, objet de jeu, marché gris, argent, tirage au sort
@@ -63,7 +78,7 @@ NON = re.compile(r"""(?ix) blitzer|\bradar|avertisseur | abonn[ée]s\s|\[abonn|\
   | lifetime\saccount|bitcodes|\bg2a\b|kinguin|eneba|gamivo|cd.?keys?\b|cuenta\scompartida|compte\spartag | wett|casino|paris?\ssportif|apuesta|\bbet\b|crypto|bitcoin|trading|binance
   | devolviendo|umfrage|sondage|\bsurvey|parrainage|referral|\bkwk\b|cashback|shopback | kreditkarte|girokonto|\bbank\b|\bbanca\b|compte\sbancaire|cuenta\s(corriente|n[oó]mina)|tarjeta\sde\scr|assurance|versicherung|seguro\sde
   | \d+[\s-]*bis[\s-]*\d+[\s-]*j[äa]hr|\d+\sans\s(et|ou)\s|infantil|habitants|\bjugend|senior | [ée]chantillon|\bproben?\b|\bsamples?\b|muestra | gewinnspiel|concours|sorteo|competition|raffle|sweepstake
-  | burger|pizza|coffee|kaffee|caf[ée]\b|bier\b|cerveza|drive.thru|in.store|\bvertrag|sim.only|allnet|\btarif\b | \bVST\b|plug-?in | \bcursos?\b|\bkurse?\b|\bcourses\b""")
+  | burger|pizza|coffee|kaffee|caf[ée]\b|bier\b|cerveza|drive.thru|in.store|\bvertrag|sim.only|allnet|\btarif\b | \bVST\b|plug-?in | digital.?keys?|\bkeysbox|\bYMMV\b | \bmember\sperk|\bmembers:|\b(select|selected|eligible)\s[\w\s]{0,20}(accounts|members|customers|users)|(usuarios|cuentas)\sseleccionad|ausgew[äa]hlte\s(kunden|nutzer)|(comptes|clients)\ss[ée]lectionn | dauerhaft\s(kostenlos|gratis) | \bcursos?\b|\bkurse?\b|\bcourses\b""")
 ETUDIANT = r'(?i)[ée]tudiant|student|studierende|estudiante'
 AVANCE = r'(?i)carte de fid[ée]lit[ée]|cagnott|rembours|\bODR\b|bon d.achat|r[ée]cup[ée]r'
 APPAREIL = r'(?i)chromebook|propietarios|possesseurs|propriétaires|besitzer|\bowners\b'
@@ -71,12 +86,13 @@ APPAREIL = r'(?i)chromebook|propietarios|possesseurs|propriétaires|besitzer|\bo
 VENDEURS = """apple google microsoft amazon samsung sony openai perplexity anthropic adobe canva notion spotify deezer youtube netflix disney hbomax max paramountplus crunchyroll audible kobo duolingo babbel headspace calm strava nordvpn protonvpn proton
   surfshark expressvpn dropbox github jetbrains figma grammarly evernote 1password bitwarden epicgames gog steampowered ubisoft ea xbox playstation nintendo uber lidl aldi carrefour auchan leclerc fnac darty boulanger cdiscount ldlc mediamarkt saturn currys argos
   decathlon ikea hp dell lenovo asus acer lg philips bose logitech garmin fitbit xiaomi oneplus booking airbnb hotels expedia accor airfrance klm lufthansa ryanair easyjet vueling iberia qatarairways emirates turkishairlines csair singaporeair sncf-connect eurostar
-  flixbus vikingline msccruises costacroisieres coursera udemy ibm linkedin skillshare revolut waze tomtom garmin aomeitech ashampoo""".split()
+  flixbus vikingline msccruises costacroisieres coursera udemy ibm linkedin skillshare revolut waze tomtom garmin aomeitech ashampoo wisecleaner
+  lastminute voyageprive veepee showroomprive travelcircus ouigo sncf sncfconnect trainline transavia volotea corsair frenchbee airtransat aircaraibes aircorsica cdiscountvoyages carrefourvoyages bbhotels edreams opodo gotogate belkin""".split()
 MONDIAL = r'(?i)\b(apple|google|gemini|microsoft|office|amazon|prime video|kindle|audible|openai|chatgpt|perplexity|adobe|canva|notion|spotify|deezer|youtube|netflix|disney|crunchyroll|duolingo|babbel|headspace|calm|strava|nordvpn|proton|surfshark|dropbox|github|figma|grammarly|evernote|uber|coursera|udemy|ibm|linkedin|claude|copilot|kobo|tidal|xbox|playstation)\b'
 
 def fin_locale(t, pays):  # l'heure de fin est celle du pays de l'annonce
     f = (t.get('endDate') or {}).get('timestamp'); return f - 6 * 3600 if f and pays == 'Mexique' else f or None
-def ligne(**k): return dict(dict(prix=None, normal=None, votes=0, avis=0, le=None, fin=None, vendeur='', hote='', desc='', rubriques=[], direct='', code=''), **k)
+def ligne(**k): return dict(dict(prix=None, normal=None, votes=0, avis=0, le=None, fin=None, vendeur='', hote='', desc='', rubriques=[], direct='', code='', appui=False), **k)  # appui : confirme une autre annonce, n'est jamais montrée seule
 def pepper(u):
     host, rub = u.split('/')[2], u.split('/')[4]; nom, pays, lang, cur, base = SITES[host][:5]
     for x in re.findall(r"data-vue\d?='([^']+)'", get(u)[1]):
@@ -85,6 +101,34 @@ def pepper(u):
         yield ligne(id='%s:%s' % (nom, t['threadId']), site=nom, pays=pays, lang=lang, titre=t['title'], page='https://%s/%s/%s-%s' % (host, base, t['titleSlug'], t['threadId']), prix=euros(t.get('price'), cur), normal=euros(t.get('nextBestPrice') or None, cur),
             votes=round(t.get('temperature') or 0), avis=t.get('commentCount') or 0, le=t.get('publishedAt'), fin=fin_locale(t, pays), vendeur=(t.get('merchant') or {}).get('merchantName') or '', hote=t.get('linkHost') or '',
             desc=net(t.get('listCardDescription')), rubriques=[rub, (t.get('mainGroup') or {}).get('threadGroupName') or ''], direct='https://%s/visit/threadmain/%s' % (host, t['threadId']), code=t.get('voucherCode') or '')
+def slick(u):  # États-Unis : des cartes, avec les pouces des membres
+    for x in re.split(r'(?=<li id="bp\d+-DealCard")', get(u)[1])[1:]:
+        m, lire = re.search(r'(?s)<a href="(/f/(\d+)([^"]*))"[^>]*class="bp-c-card_title[^>]*>(.*?)</a>', x), lambda motif: net((re.search(motif, x) or ['', ''])[1])
+        if not m or 'data-label-expired="0"' not in x: continue
+        somme = lambda t: euros(float(n[1].replace(',', '')), 'USD') if (n := re.search(r'\$\s?(\d[\d,]*(?:\.\d+)?)', t)) else None; titre = net(m[4]); prix, normal = (somme(lire(r'(?s)bp-p-dealCard_%s">(.*?)</span>' % c)) for c in ('price', 'originalPrice'))
+        boutique = 'App Store' if re.search(r'apple-app-store|ios-(digital-)?app', m[3]) else 'Google Play' if re.search(r'google-play|android-(digital-)?app', m[3]) else lire(r'(?s)bp-c-card_subtitle[^>]*>(.*?)</')
+        yield ligne(id='Slickdeals:' + m[2], site='Slickdeals', pays='États-Unis', lang='en', titre=titre, page='https://slickdeals.net' + m[1], prix=prix or somme(titre) or (0 if re.search(r'-free-(?!shipping|ship)', m[3]) else None), normal=normal, votes=int(lire(r'voteCount="(-?\d+)"') or 0),
+            avis=int(lire(r'(?s)bp-i-comment"></span>\s*([\d,]+)').replace(',', '') or 0), le=float(lire(r'posted-at="(\d+)"') or 0) or None, vendeur=boutique, rubriques=[u.split('/')[4]])
+def fiches(s):  # la famille Pirates : des fiches rangées dans la page
+    out = {}
+    def cherche(o):
+        if isinstance(o, dict) and o.get('__typename') == 'Post' and o.get('entryId'): out[o['entryId']] = {**out.get(o['entryId'], {}), **o}
+        for v in o.values() if isinstance(o, dict) else o if isinstance(o, list) else []: cherche(v)
+    for m in re.finditer(r'\.push\((?=\{)', s): cherche(json.JSONDecoder().raw_decode(re.sub(r'(?<=[:\[,])undefined(?=[,}\]])', 'null', s[m.end():s.find('</script>', m.end())]))[0])
+    if m := re.search(r'(?s)__staticRouterHydrationData = JSON\.parse\(("(?:[^"\\]|\\.)*")\)', s): cherche(json.loads(json.loads(m[1])))
+    return out
+def pirates(u):  # leurs titres enjolivent : le titre vient des données (départ, arrivée, prix, par personne)
+    nom, pays, lang, _ = PIRATES[u.split('/')[2]]
+    for o in fiches(get(u)[1]).values():
+        src, g = (o.get('pricing') or {}).get('source') or {}, (o.get('category') or {}).get('key'); de_, vers = ([re.sub(r"^(?:Aéroport (?:International )?(?:de |d')?)", '', x['title']) for x in (o.get(c) or {}).get('items') or [] if x and x.get('type') != 'place'] for c in ('originsRefCollection', 'destinationsRefCollection'))
+        if o.get('expired') or g not in ('FLIGHT', 'HOTEL', 'PACKAGE', 'CRUISE') or src.get('type') != 'FROM' or src.get('currency') != 'EUR' or not vers or g == 'FLIGHT' and not de_: continue
+        titre = 'Vol%s %s <-> %s' % (' direct' if re.search(r'(?i)direct', o['title'] + (o.get('subtitle') or '')) else '', ', '.join(de_[:3]), ', '.join(vers[:3])) if g == 'FLIGHT' else dict(HOTEL='Hôtel', PACKAGE='Séjour', CRUISE='Croisière')[g] + ' : ' + ', '.join(vers[:3])
+        yield ligne(id='%s:%s' % (nom, o['entryId']), site=nom, pays=pays, lang=lang, titre=titre, page=o['url'], prix=float(src['value']), le=None if g == 'FLIGHT' else datetime.fromisoformat(o['createdAt'].replace('Z', '+00:00')).timestamp(), appui=g == 'FLIGHT', fin=datetime.fromisoformat(o['expirationDate'].replace('Z', '+00:00')).timestamp() if o.get('expirationDate') else None,
+            direct=(o.get('mainCta') or {}).get('url') or '', desc=net(o.get('subtitle')), rubriques=['voyage'])
+def adresses(profond):
+    return ['https://%s/%s/%s%s' % (h, x[5], g, '?page=%d' % n if n > 1 else '') for h, x in SITES.items() for g in x[6].split() for n in range(1, profond + 1)] + OZB + SLICK + ['https://%s/%s' % (h, r) for h, x in PIRATES.items() for r in x[3]] + list(BLOGS)
+def pays_des_sites(): return {**{x[0]: x[1] for x in [*SITES.values(), *PIRATES.values()]}, 'OzBargain': 'Australie', 'Slickdeals': 'États-Unis', **{n: 'Monde' for n in BLOGS.values()}}
+def lire(u): h = u.split('/')[2]; return list((pepper if h in SITES else slick if h == 'slickdeals.net' else pirates if h in PIRATES else flux)(u))
 def flux(u):
     s, oz = get(u)[1], 'ozbargain' in u; nom = 'OzBargain' if oz else BLOGS[u]; k = dict(site=nom, pays='Australie' if oz else 'Monde', lang='en')
     for x in re.findall(r'(?s)<item\b.*?</item>', s):
@@ -104,12 +148,14 @@ def flux(u):
 def genre(r):
     g, t = nu(' '.join(r['rubriques'])), r['titre']
     if re.search(BUG, t) or re.search('erreur-de-prix|preisfehler|misprice|price-glitch', g): return 'erreur'
-    if r['site'] in ('Fly4free', 'Travel-Dealz', 'TravelFree', 'Secret Flying') or re.search(r'voyage|vols|hotel|reisen|fluge|flights|vuelos|viajes|travel|holiday', g): return 'voyage'
-    if re.search(IA, t): return 'ia'
-    if re.search(r'gaming|jeux video|videojuegos|consoles', g): return 'jeu'
+    if r['site'] in ('Fly4free', 'Travel-Dealz', 'TravelFree', 'Secret Flying', 'Voyages Pirates'): return 'voyage'
+    if re.search(r'voyage|vols|hotel|reisen|fl(u|ue)ge|flights|vuelos|boletos|viajes|travel|holiday', g): return 'voyage' if re.search(VOYAGE, t) else 'loisir'  # une valise n'est pas un voyage
+    if re.search(IA, t) or re.search(r'outils-ia|ki-tools|ai-tools|herramientas-de-ia', g): return 'ia'
+    if re.search(r'gaming|jeux video|videojuegos|consoles', g) or re.search(r'(?i)\bsimulator\b', t): return 'jeu'
     if re.search(r'apps?\.apple|play\.google|apps\.microsoft', r['hote']) or re.search(r'(?i)app store|google play|play store', r['vendeur']) or r['site'] == 'Techno360': return 'appli'
-    if re.search(DUREE, t) or re.search(r'streaming|pruebas-gratuitas', g): return 'abo'
-    if re.search(r'software|\bapps\b', g): return 'appli'
+    if re.search(r'software|logiciel', g) and re.search(r'(?i)licen[cs]|lizenz|logiciels?|programas?\b|giveaway', t): return 'appli'
+    if re.search(DUREE, t) or re.search(r'streaming|pruebas-gratuitas', g) and not re.search(r'high-tech|elektronik|electronica|electrical', g): return 'abo'
+    if re.search(r'software|\bapps\b|applis|applications|aplicaciones|antivirus|vpn', g): return 'appli'
     return 'tech' if re.search(r'high-tech|elektronik|electronica|tecnologia|electrical|computing', g) else 'loisir'
 def gratuit(r): return r['prix'] == 0 or not r['prix'] and bool(re.search(GRATUIT, r['titre'])) and not re.search(PAS_GRATUIT, r['titre'])
 def valeur(r):  # « au lieu de 34,99 € », dans le titre ou l'annonce
@@ -126,45 +172,69 @@ def duree(t):  # en mois ; 999 = à vie
     if re.search(A_VIE, t): return 999
     m = re.search(DUREE, t); return int(m[1]) * (12 if m[2][0] in 'ajyAJY' else 1) if m else 0
 def mots(t): return {w for w in re.findall(r'[a-z0-9]+', nu(re.sub(r'\[[^\]]*\]', ' ', t))) if len(w) > 1 and w not in VIDE and not w.isdigit()}
-def meme_vol(a, b): return bool(set(a[1]) & set(b[1]) and (set(a[0]) & set(b[0]) or {PAYS.get(x) for x in a[0]} & {PAYS.get(x) for x in b[0]} - {None}))
+VILLES = dict(x.split(':') for x in 'londres:london|lisbonne:lisbon|venise:venice|florence:firenze|athenes:athens|santorin:santorini|le caire:cairo|pekin:beijing|seoul:seoul|singapour:singapore|barcelone:barcelona|seville:sevilla|valence:valencia|bruxelles:brussels|geneve:geneva|vienne:vienna|varsovie:warsaw|cracovie:krakow|copenhague:copenhagen|edimbourg:edinburgh|le cap:cape town|ile maurice:mauritius|maurice:mauritius|la reunion:reunion|marrakesh:marrakech|la havane:havana|bucarest:bucharest|malte:malta|thailande:thailand|japon:japan|maroc:morocco|cap vert:cape verde|ile de sal:sal|new york city:new york|tenerife:tenerife|palma de majorque:palma|kuala lumpur:kuala lumpur'.split('|'))
+def ville(x): return VILLES.get(n := re.sub(r'[^a-z]+', ' ', nu(x)).strip(), n)  # le même nom dans toutes les langues
+def meme_vol(a, b): return bool({*map(ville, a[1])} & {*map(ville, b[1])} and ({*map(ville, a[0])} & {*map(ville, b[0])} or {PAYS.get(x) for x in a[0]} & {PAYS.get(x) for x in b[0]} - {None}))
+def palier(t): return {*re.findall(r'\b(?:plus|pro|ultra|max)\b', nu(t))}
+def autre_formule(r, x): return bool(palier(' '.join(r['marque'])) and palier(' '.join(x['marque'])) and palier(' '.join(r['marque'])) != palier(' '.join(x['marque'])))  # Google AI Pro n'est pas Google AI Plus
 def regrouper(rows):
-    for r in rows: r['trajet'] = trajet(r['titre'])
-    for r in rows: r['mots'] = mots(r['titre'])
+    for r in rows: r['trajet'], r['mots'], r['marque'] = trajet(r['titre']), mots(r['titre']), mots(nom(r)) and mots(nom(r)) | palier(nom(r)) if gratuit(r) else set()
     df = Counter(w for r in rows for w in r['mots']); poids = lambda ws: sum(math.log(1 + len(rows) / df[w]) for w in ws)
     paquets = []
     for r in sorted(rows, key=lambda r: -len(r['mots'])):
         for p in paquets:
-            if any(meme_vol(r['trajet'], x['trajet']) if r['trajet'] and x['trajet'] else (c := r['mots'] & x['mots']) and (len(c) > 1 or len(r['mots']) == 1 == len(x['mots'])) and poids(c) >= .55 * min(poids(r['mots']), poids(x['mots'])) and gratuit(r) == gratuit(x) and (gratuit(r) or r['pays'] == x['pays'] or 'Monde' in (r['pays'], x['pays'])) and (not (a := duree(r['titre'])) or not (b := duree(x['titre'])) or a == b) for x in p): p.append(r); break
+            if any(meme_vol(r['trajet'], x['trajet']) if r['trajet'] and x['trajet'] else (not r['trajet'] and not x['trajet'] or r['lang'] == x['lang'] == 'en') and (c := r['mots'] & x['mots']) and not autre_formule(r, x) and (r['marque'] and r['marque'] == x['marque'] or (len(c) > 1 or len(r['mots']) == 1 == len(x['mots'])) and poids(c) >= .55 * min(poids(r['mots']), poids(x['mots']))) and gratuit(r) == gratuit(x) and (gratuit(r) or r['pays'] == x['pays'] or 'Monde' in (r['pays'], x['pays'])) and (not (a := duree(r['titre'])) or not (b := duree(x['titre'])) or a == b) for x in p): p.append(r); break
         else: paquets.append([r])
     return paquets
 
 
 # ---------- noter : garder les offres fortes et utilisables
 VOL = r"(?i)(?:\bflights?\s+from\s+|^(?!.*\bflights?\s+from\b)(?:\W*error fare\W*)?(?:non[- ]?stop\s+)?(?:from\s+)?)((?-i:[A-Z])[\w .,&'’-]*?)\s+to\s+(?:the |exotic |beautiful |sunny |tropical )*((?-i:[A-Z])[\w .,&'’/()-]*?),?\s+(?:for|from)\b[^€$£]*[€$£]\s?\d"
-PAYS = {k: v for x in 'Spain Madrid Barcelona Malaga:Espagne|Italy Rome Milan Venice:Italie|Germany Frankfurt Munich Berlin Hamburg Dusseldorf:Allemagne|France Paris Lyon Nice Marseille:France|Switzerland Zurich Geneva Basel:Suisse|Belgium Brussels:Belgique|Netherlands Amsterdam:Pays-Bas|Austria Vienna:Autriche|Portugal Lisbon Porto:Portugal|UK London Manchester Edinburgh:Royaume-Uni|Ireland Dublin:Irlande|Sweden Stockholm:Suède|Norway Oslo:Norvège|Denmark Copenhagen:Danemark|Finland Helsinki:Finlande|Poland Warsaw Krakow:Pologne|Czechia Prague:Tchéquie|Hungary Budapest:Hongrie|Greece Athens:Grèce|Romania Bucharest:Roumanie|Latvia Riga:Lettonie|Lithuania Vilnius:Lituanie|Estonia Tallinn:Estonie|Serbia Belgrade:Serbie|Bulgaria Sofia:Bulgarie|Croatia Zagreb:Croatie|Slovakia Bratislava:Slovaquie|Iceland Reykjavik:Islande|Turkey Istanbul:Turquie|Morocco Casablanca Marrakech:Maroc|Luxembourg:Luxembourg|India Delhi Mumbai:Inde|Singapore:Singapour|Taiwan Taipei:Taïwan|Vietnam Hanoi:Viêt Nam|Indonesia Jakarta Bali:Indonésie|Philippines Manila:Philippines|Malaysia:Malaisie|UAE Dubai:Émirats arabes unis|Egypt Cairo:Égypte|Argentina:Argentine|Chile:Chili|Peru:Pérou|Colombia:Colombie|Israel:Israël|Malta:Malte|Scandinavia:Scandinavie|USA:États-Unis|Canada:Canada|Japan:Japon|Korea:Corée du Sud|China:Chine|Thailand:Thaïlande|Mexico:Mexique|Brazil:Brésil|Australia:Australie|Europe European:Europe'.split('|') for v in [x.split(':')[1]] for k in x.split(':')[0].split()}
+VOL_FR = r"(?i)^\W*(?:\[[^\]]*\]\s*)?vols?\b[^↔→]*?\b((?-i:[A-ZÀ-Ý])[^()↔→]*?)\s*(?:\([^)]*\))?\s*(?:↔|→|⇄|->)\s*(?:\([^)]*\)\s*)?((?-i:[A-ZÀ-Ý])[\w’' -]*?(?:, (?-i:[A-ZÀ-Ý])[\w’' -]*?)*)\s*(?:\(|\bdu\b|\ble\b|\bd[èe]s\b|\bà partir|\d|,|\s[-–|]\s|$)"
+PAYS = {k: v for x in 'Spain Madrid Barcelona Malaga:Espagne|Italy Rome Milan Venice:Italie|Germany Frankfurt Munich Berlin Hamburg Dusseldorf:Allemagne|France Paris Lyon Nice Marseille Toulouse Bordeaux Nantes Strasbourg Lille Montpellier Beauvais Mulhouse:France|Switzerland Zurich Geneva Basel:Suisse|Belgium Brussels:Belgique|Netherlands Amsterdam:Pays-Bas|Austria Vienna:Autriche|Portugal Lisbon Porto:Portugal|UK London Manchester Edinburgh:Royaume-Uni|Ireland Dublin:Irlande|Sweden Stockholm:Suède|Norway Oslo:Norvège|Denmark Copenhagen:Danemark|Finland Helsinki:Finlande|Poland Warsaw Krakow:Pologne|Czechia Prague:Tchéquie|Hungary Budapest:Hongrie|Greece Athens:Grèce|Romania Bucharest:Roumanie|Latvia Riga:Lettonie|Lithuania Vilnius:Lituanie|Estonia Tallinn:Estonie|Serbia Belgrade:Serbie|Bulgaria Sofia:Bulgarie|Croatia Zagreb:Croatie|Slovakia Bratislava:Slovaquie|Iceland Reykjavik:Islande|Turkey Istanbul:Turquie|Morocco Casablanca Marrakech:Maroc|Luxembourg:Luxembourg|India Delhi Mumbai:Inde|Singapore:Singapour|Taiwan Taipei:Taïwan|Vietnam Hanoi:Viêt Nam|Indonesia Jakarta Bali:Indonésie|Philippines Manila:Philippines|Malaysia:Malaisie|UAE Dubai:Émirats arabes unis|Egypt Cairo:Égypte|Argentina:Argentine|Chile:Chili|Peru:Pérou|Colombia:Colombie|Israel:Israël|Malta:Malte|Scandinavia:Scandinavie|USA:États-Unis|Canada:Canada|Japan:Japon|Korea:Corée du Sud|China:Chine|Thailand:Thaïlande|Mexico:Mexique|Brazil:Brésil|Australia:Australie|Europe European:Europe'.split('|') for v in [x.split(':')[1]] for k in x.split(':')[0].split()}
 COMPAGNIES = r"\b(Etihad|Emirates|Qatar Airways|Turkish Airlines|Lufthansa|SWISS|Austrian Airlines|KLM|Air France|British Airways|Iberia|TAP(?: Portugal| Air Portugal)?|Finnair|SAS|LOT|Aer Lingus|ITA Airways|Air China|China (?:Eastern|Southern)|Hainan Airlines|Cathay Pacific|Singapore Airlines|Thai Airways|Vietnam Airlines|Korean Air|Asiana|Japan Airlines|Delta|United|American Airlines|Air Canada|WestJet|Condor|Discover Airlines|Norwegian|Norse|Ryanair|easyJet|Wizz ?Air|Vueling|Transavia|French bee|Corsair|Air Caraïbes|Royal Air Maroc|Ethiopian|EgyptAir|Saudia|Gulf Air|Oman Air|Aegean|LATAM|Aeromexico|Air Europa|Air Serbia|(?:Shenzhen|Sichuan) Airlines|XiamenAir)\b"
 POIDS = dict(erreur=30, ia=25, voyage=15, abo=15, appli=5, tech=5, loisir=0)
+AMERIQUE = MONDIAL[:-4] + r'|app store|google play)\b'  # aux États-Unis, une boutique du pays ne vend qu'aux Américains
+def passe(t, le):  # « du 4 au 11 décembre », « Réveillon de Noël » : trop tard pour partir
+    n, le, out = nu(t), le or NOW, []
+    if re.search(r'plusieurs dates|selection|\bex\b|jusqu', n): return False
+    for j, mo, an in [(a, b, c) for a, b, c in re.findall(r'\b(\d{1,2})(?:er)?(?: |/)([a-z]{3,9}|\d{1,2})\b(?:(?: |/)(20\d\d))?', n)] + [('25', 'decembre', '')] * bool(re.search(r'\bnoel\b|christmas|weihnacht', n)):
+        mo = int(mo) if mo.isdigit() else NOMS_MOIS.get(mo) or 0
+        if 1 <= mo <= 12 and 1 <= int(j) <= 31:
+            for a in [int(an)] if an else range(time.gmtime(le).tm_year, time.gmtime(le).tm_year + 2):
+                if (d := time.mktime((a, mo, int(j), 23, 0, 0, 0, 0, 0))) > le - 5 * JOUR: out.append(d); break
+    return bool(out) and max(out) < NOW
 def evaluer(p, seuil):
-    p.sort(key=lambda r: (r['lang'] != 'fr', not re.search(VOL, r['titre']), -r['votes'] / seuil[r['site']])); chef, noms = p[0], {genre(r) for r in p}
+    p.sort(key=lambda r: (r['appui'], r['lang'] != 'fr', not re.search(VOL, r['titre']), -r['votes'] / seuil[r['site']])); chef, noms = p[0], {genre(r) for r in p}
+    if chef['appui']: return
+    if not gratuit(chef) and chef['prix']:  # payante : seules les annonces au même prix parlent de la même offre
+        proches = lambda r: [x for x in p if x['prix'] and abs(x['prix'] - r['prix']) <= .04 * r['prix']]
+        if chef['trajet']: chef = max((r for r in p if r['prix'] and r['lang'] == chef['lang'] and not r['appui']), key=lambda r: len({x['site'] for x in proches(r)}))
+        if chef['trajet'] and any(x['prix'] and x['prix'] < .9 * chef['prix'] for x in p if x['trajet'] and ville(chef['trajet'][0][0]) in map(ville, x['trajet'][0])): return  # le même départ est annoncé bien moins cher ailleurs
+        p = [chef] + [x for x in proches(chef) if x is not chef]
     k = next(x for x in ('jeu', 'ia', 'erreur', 'voyage', 'abo', 'appli', 'tech', 'loisir') if x in noms); pays = list(dict.fromkeys(r['pays'] for r in p if r['pays'] != 'Monde')); fr = chef['lang'] == 'fr'
     offert, prix, mois = gratuit(chef), chef['prix'], max(duree(r['titre']) for r in p); chaud = max(r['votes'] / seuil[r['site']] for r in p)
     normaux = [x for r in (p if offert else p[:1]) for x in (r['normal'], valeur(r)) if x and x > max(1, prix or 0)]; normal = round(statistics.median_low(normaux), 2) if normaux else None; gain = normal - (prix or 0) if normal else None
-    titres = ' '.join(r['titre'] for r in p)
+    if k in ('ia', 'abo', 'appli') and offert and (normal or 0) > 300 and len(normaux) < 2: normal = gain = None  # la valeur d'un lot, estimée par un seul membre
+    titres = ' '.join(r['titre'] for r in p); vedette = fr and chaud >= 3
     if k == 'jeu' or not offert and (prix is None or k not in ('erreur', 'voyage') and not gain): return
     if offert:
-        if gain is not None and gain < 25 or gain is None and (mois < 2 or chaud < .6 and len(pays) < 2): return
+        if gain is not None and gain < 25 or gain is None and (mois < 2 and not (len(pays) > 1 and re.search(r'(?i)licen[cs]|lizenz|logiciels?|software', titres)) or chaud < .6 and len(pays) < 2): return
     elif k == 'erreur' and not gain:
         if not re.search(BUG, titres) or chef['le'] and NOW - chef['le'] > 3 * JOUR: return
+    elif k == 'voyage' and fr and chaud >= (.8 if chef['trajet'] else 1) and re.search(VOYAGE, chef['titre']):  # un départ de France plébiscité par les membres
+        if passe(chef['titre'], chef['le']): return
     elif k == 'voyage' and not gain:  # pas de prix normal connu : il faut le même tarif sur deux sites
-        if len({r['site'] for r in p if r['prix'] and abs(r['prix'] - prix) <= .04 * prix}) < 2 or re.search(r'(?i)cruise|croisi|kreuzfahrt|hotel|stay|night', titres) or NOW - min(r['le'] or NOW for r in p) > 12 * JOUR: return
-    elif not gain or gain < 50 or gain / normal < (.6 if k in ('tech', 'voyage', 'erreur') else .7): return
+        if len({r['site'] for r in p}) < 2 or re.search(r'(?i)cruise|croisi|kreuzfahrt|hotel|stay|night', titres) or NOW - min(r['le'] or NOW for r in p) > 12 * JOUR: return
+    elif not gain or gain < (25 if vedette else 50) or gain / normal < (.4 if vedette else .6 if k in ('tech', 'voyage', 'erreur') else .7): return  # moins de remise suffit si les membres français la plébiscitent
     if re.search(r'(?i)\bvpn\b|surfshark', titres) and not offert: return  # rabais permanent
     if not fr:  # vue seulement à l'étranger : il faut pouvoir en profiter d'ici
+        if pays == ['États-Unis'] and not re.search(AMERIQUE, chef['vendeur']): return
         if k in ('tech', 'loisir') or k in ('abo', 'ia') and len(pays) < 2 and not re.search(MONDIAL, chef['vendeur'] + ' ' + chef['hote'].replace('.', ' ')): return
         if (m := re.match(r'\s*\[?([\w +&]+?)\]?\s*:', chef['titre'])) and k in ('abo', 'ia') and len(pays) < 2 and not re.search(MONDIAL + '|store', m[1]): return  # offre d'un partenaire local
         if k == 'voyage' and re.search('skyscanner|google', chef['hote'] + nu(chef['vendeur'])): return
-    age = (NOW - min(r['le'] or NOW for r in p)) / JOUR
-    return dict(paquet=p, chef=chef, genre=k, pays=pays, prix=0 if offert else prix, normal=normal, gain=gain, mois=mois, chaud=chaud,
+    age = (NOW - min(r['le'] or NOW for r in p if not r['appui'])) / JOUR
+    return dict(paquet=p, chef=chef, genre=k, sorte=k if k != 'voyage' else 'vol' if chef['trajet'] or re.search(r'(?i)^\W*(s[ée]lection de )?vols?\b', chef['titre']) else 'sejour' if re.search(r'(?i)s[ée]jour|h[ôo]tel|nuits?\b|n[äa]chte?|nights?|noches?', chef['titre']) else 'trajet', lieu=lieu(chef), pays=pays, prix=0 if offert else prix, normal=normal, gain=gain, mois=mois, chaud=chaud,
         force=30 * min(chaud, 3) + 25 * (max(len(pays), len({r['site'] for r in p})) - 1) + POIDS[k] + (20 if k == 'voyage' and re.search(r'(?i)\bparis\b|france|\beurope', titres) else 0) + (min(40, 8 * math.log2(1 + gain / 25)) if gain else 0) + (12 if offert else 0) + (15 if fr else 0) + max(0, 10 - age / 3)
         - (40 if re.search(ETUDIANT, titres) else 0) - (20 if re.search(AVANCE, titres) and not offert else 0) - (15 if re.search(APPAREIL, titres) else 0))
 
@@ -172,6 +242,7 @@ def evaluer(p, seuil):
 def find(o, k):
     if isinstance(o, dict) and k in o: yield o
     for v in o.values() if isinstance(o, dict) else o if isinstance(o, list) else []: yield from find(v, k)
+PAS_AVIS = r'(?i)https?:|www\.|@|\bOP\b|\bmods?\b|referral|\bRSVP|\bTA\b|\?\s*$'  # un lien, une question ou un message au modérateur n'est pas un avis
 def page(u):
     code, s = get(u); i, d, x = s.find('__INITIAL_STATE__ = '), dict(ouverte=code == '200', fini=code in ('404', '410'), douteux=False, texte='', liens=[], fin=None, avis=[]), ''
     if i > 0:
@@ -181,15 +252,24 @@ def page(u):
         b = re.search(r'(?s)node-ozbdeal.*?<div class="content">(.*?)</div>', s); x = b[1] if b else ''; d.update(fini='tagger expired' in s, texte=net(x))
         for c in re.split(r'<div class="comment', s)[1:]:
             b, q, v = re.search(r'(?s)<div class="content">(.*?)</div>', c), re.search(r'data-ts="?(\d+)', c), re.search(r'class="cvc[^>]*>\s*([+-]?\d+)', c); t = net(re.sub(r'(?s)<blockquote.*?</blockquote>', '', b[1])).replace('\n', ' ') if b else ''
-            if 30 <= len(t) <= 240 and not re.search(r'(?i)https?:|www\.|@|\bOP\b|\bmods?\b|referral|\bRSVP|\bTA\b|\?\s*$', t): d['avis'].append(dict(texte=t, qui='OzBargain', date=jour(int(q[1])) if q else '', lang='en', points=int(v[1]) if v else 0))
+            if 30 <= len(t) <= 240 and not re.search(PAS_AVIS, t): d['avis'].append(dict(texte=t, qui='OzBargain', date=jour(int(q[1])) if q else '', lang='en', points=int(v[1]) if v else 0))
         utile = lambda a: a['points'] + 3 * bool(re.search(r"(?i)\b(work|got|cancel|expire|target|refund|great|activated|approved|error|eligible|account|free for me|doesn't|didn't)", a['texte'])) + 2 * (45 <= len(a['texte']) <= 170); d['avis'].sort(key=lambda a: -utile(a))
+    elif 'slickdeals' in u and (m := re.search(r'(?s)<script[^>]*id="__NUXT_DATA__"[^>]*>(.*?)</script>', s)):  # une liste où chaque nombre renvoie à une autre case
+        L = json.loads(m[1]); v = lambda i: L[i] if type(i) is int and 0 <= i < len(L) else None; tete = next((o for o in L if isinstance(o, dict) and 'mainDesktopBlock' in o and 'isExpired' in o), {}); x = v(next((o['originalPostHtml'] for o in L if isinstance(o, dict) and 'originalPostHtml' in o), None)) or ''
+        d.update(fini=bool(v(tete.get('isExpired'))), douteux=bool(v(tete.get('hasReportedExpired'))), texte=net(x))
+        for o in L:
+            if isinstance(o, dict) and 'commentContent' in o and (c := v(o['commentContent']) or {}):
+                t = net(re.sub(r'(?s)<blockquote.*?</blockquote>', '', v(c.get('htmlContent')) or '')).replace('\n', ' ')
+                if 30 <= len(t) <= 240 and not re.search(PAS_AVIS, t): d['avis'].append(dict(texte=t, qui='Slickdeals', date=(v(c.get('isoDatetime')) or '')[:10], lang='en', points=0))
+    elif u.split('/')[2] in PIRATES and (o := next((o for o in fiches(s).values() if o.get('url') == u), None)):
+        d.update(fini=bool(o.get('expired')), texte='\n'.join(filter(None, [net(o.get('subtitle'))] + [net(' '.join(t['value'] for t in find(b, 'value') if isinstance(t['value'], str))) for c in ('introText', 'details', 'additionalInfo') for b in (((o.get('textContent') or {}).get(c) or {}).get('content') or [])])))
     elif d['ouverte']: x = (re.search(r'(?s)<article\b.*?</article>', s) or [s])[0]; m = re.search(r'article:published_time" content="(\d{4})-(\d\d)-(\d\d)', s); d.update(texte=net(x)[:3000], fini='expiredStamp' in x, le=time.mktime((int(m[1]), int(m[2]), int(m[3]), 12, 0, 0, 0, 0, 0)) if m else None)
-    d['liens'] = [html.unescape(h) for h in re.findall(r'href="(https://[^"]+)"', x) if not re.search(r'dealabs|mydealz|hotukdeals|chollometro|promodescuentos|pepper|ozbargain|\.(jpg|png|webp)|youtu|facebook|instagram|twitter|/visit/', h)]
+    d['liens'] = [html.unescape(h) for h in re.findall(r'href="(https://[^"]+)"', x) if not re.search(r'dealabs|mydealz|hotukdeals|chollometro|promodescuentos|pepper|ozbargain|slickdeals|voyagespirates|\.(jpg|png|webp)|youtu|facebook|instagram|twitter|/visit/', h)]
     return d
 AILLEURS = r'(?i)^https://[^/]*\.(?:com\.au|co\.uk|de|es|it|com\.mx|in)/|^https://[^/]+/(?:au|us|uk|gb|de|es|mx|ca|nz|ie|it|in|sg)(?:[-/_]|$)|^https://(?:au|us|uk|de|es|mx)\.'
 def appstore(u):  # la fiche officielle de l'app : note moyenne et vrais avis en français
     code, s = get(u, 2); cle = mots(html.unescape(re.search(r'term=([^&]+)', u)[1]).replace('+', ' ')); out = []
-    r = next((r for r in (json.loads(s)['results'] if code == '200' else []) if cle and cle <= mots(r['trackName'] + ' ' + r['sellerName'])), None)
+    r = next((r for r in (json.loads(s)['results'] if code == '200' else []) if cle & mots(r['trackName']) and cle <= mots(r['trackName'] + ' ' + r['sellerName'])), None)
     if not r: return {}
     code, s = get('https://itunes.apple.com/fr/rss/customerreviews/page=1/id=%s/sortby=mostrecent/json' % r['trackId'], 2); es = json.loads(s)['feed'].get('entry') or [] if code == '200' else []
     for e in es if isinstance(es, list) else [es]:
@@ -221,11 +301,20 @@ def coupe(t, n):  # à la fin d'une phrase, sinon d'un mot
     t = re.sub(r'\s+', ' ', t).strip()
     if len(t) <= n: return t
     m = [x.end() for x in re.finditer(r'[.!?](?=\s)', t[:n + 1]) if x.end() > n * .4]; return t[:m[-1]] if m else t[:n].rsplit(' ', 1)[0].rstrip(' ,;:-–(') + '…'
+MARQUES = r"(?i)\b(amazon|apple|google|microsoft|samsung|sony|lg|philips|bose|jbl|xiaomi|redmi|anker|logitech|asus|acer|lenovo|hp|dell|msi|garmin|honor|huawei|tp-link|sandisk|crucial|seagate|nintendo|xbox|playstation|dyson|hisense|tcl|oneplus|motorola|corsair)\b"
+def bref(t, n=36):  # pour une ligne de l'écran d'accueil : « Billets de train depuis Paris pour Lyon, Nantes, Lille… » -> « Billets de train depuis Paris »
+    if len(t) > n and t.startswith('Vol '): t = re.sub(r'(,| ou ) ?[^–]+ –', ' –', t, count=1); t = t if len(t) <= n else re.sub(r'( – [^,]+),.*', r'\1', t)
+    if len(t) > n and (m := re.search(MARQUES, t)) and len(t[m.end():].split()) > 1: t = t[m.start():]  # « Boitier Streaming Amazon Fire TV Stick 4K » -> « Amazon Fire TV Stick 4K »
+    if len(t) <= n: return t
+    petit = r"(?i)(?:\s+(?:pour|vers|de|du|des|d['’]|à|au|aux|avec|et|ou|en|sur|dans|le|la|les|un|une|depuis|par|chez|sans)|[\s,;:–(+&-]+)+$"
+    a = t[:n + 1].rsplit(' ', 1)[0]; b = re.sub(petit, '', a); m = re.match(r'(.{%d,}?)(?:, | : | – | \()' % (n * .4), a)
+    return m[1] if m else b if b != a or re.match(r'(?i)\s*(?:[,;:–(+-]|(?:pour|vers|avec|depuis|dans|offerte?s?|gratuite?s?)\b|nouvel(?:le)? g[ée]n)', t[len(a):]) else b + '…'
 BRUIT = r"(?i)^posted \w+ \d|min read|^(plongez|découvrez|vivez|entrez|laissez|imaginez|dites adieu|descubre|entdecke|discover|enjoy|edit|maj|update|upd|merci|bonjour|salut|hello|hallo|moin|hola|buenas|hi|hey|servus|guten|en savoir|más info|more info|mehr|ps|nota|liebe|hinweis|quelle|fuente|source)\b|https?:|www\.|\.(com|fr|de|es|mx)/|@|\bmerci\b|cliquez|haz clic|klick|click|gracias|danke|thanks|promodescuentos|mydealz|dealabs|chollometro"
 def phrases(t):
     out = []
     for l in t.split('\n'):
-        for x in re.split(r'(?<=[.!?…])\s+(?=[A-ZÀ-Ý0-9«¿¡])', l):
+        for x in re.split(r'(?<=[.!?…])\s+(?=[A-ZÀ-Ý0-9«¿¡])', re.sub(r'(?i)^\W*(moin(sen)?|hallo|hi|hey|hola|servus|bonjour|salut|hello|ahoi|coucou)\b( (zusammen|leute|community|a todos|à tous( et à toutes)?|all|everyone))?\s*[,!.:]+\s*', '', l)):
+            x = x[:1].upper() + x[1:]
             x = re.sub(r'\s+([.,!)])', r'\1', re.sub(r'\*+|\(\s*\)', '', x)).strip(' -•·>–:,')
             x = re.sub(r'(?i)\bopen[- ]jaws?\b', 'multi-city', x)
             if 25 <= len(x) <= 400 and not re.search(BRUIT, x) and x.count('·') < 3 and x.count(' / ') < 4: out.append(x if x[-1] in '.!?…' else x + '.')
@@ -239,14 +328,19 @@ def sans_prix(t):  # le prix a sa place à part
 MAJ = r"(?:[A-ZÀ-Ý0-9][\w.+&'’/-]*|[a-z]{1,2}[A-Z]\w+)"
 def nom(r):  # « 3 Meses GRATIS de Apple TV (Propietarios) » -> « Apple TV »
     t = sans_prix(propre(r['titre'])); t = re.sub(DUREE, ' ', re.sub(A_VIE, ' ', re.sub(GRATUIT, ' ', t)))
-    t = re.sub(r"(?i)\b(?:d['’])?(?:abonnements?|abos?|suscripci[oó]n|subscriptions?|individuel|familial|individual|familiar|family|licen[cs]es?|licencias?|lizenz(?:en)?|acc[eè]s|consigue|obt[eé]n|giveaway|evento|anual|navidad|event|christmas|nouveau|app ?store|google play|play store|epic games|ios|ipados|macos|android|windows)\b", ' ', t)
+    t = re.sub(r"(?i)\b(?:d['’])?(?:abonnements?|abos?|suscripci[oó]n|subscriptions?|individuel|familial|individual|familiar|family|licen[cs]es?|licencias?|lizenz(?:en)?|acc[eè]s|consigue|obt[eé]n|giveaway|evento|anual|navidad|event|christmas|nouveau|s[ée]lection|logiciels?|programas?|20\d\d|app ?store|google play|play store|epic games|ios|ipados|macos|android|windows)\b", ' ', t)
     if r['lang'] == 'de': bouts = [b for b in re.split(r'\s*(?:\||//|:\s|\s[–—-]\s|\(|,|\bfür\b|\bmit\b|\bals\b)\s*', t) if mots(b)]; x = bouts[0] if bouts else ''; x = '' if len(x.split()) > 5 else x
     else: suites = [x for x in re.findall(r"%s(?:\s+%s)*" % (MAJ, MAJ), t) if mots(x)]; x = next((x for x in suites if len(x.split()) > 1), suites[0] if suites else '')
     x = re.sub(r"(?i)^(?:\s|[,:&+]|(?:de|d['’]|of|für|pour|the|la|le|les|el|los|una?|une|eine?)\b)+|(?:\s|[,.:&+-]|\b(?:el|la|le|de|du|et|y|und))+$", '', re.sub(r'\s+', ' ', x)); return x if 3 <= len(x) <= 38 else ''
+def sur_pc(t): return bool(re.search(r'\bPC\b|Windows', t)) and not re.search(r'(?i)\biOS\b|iPhone|iPad|App ?Store|macOS', t)
 def choix_nom(p):  # le nom que les annonces ont en commun
     noms = [n for n in map(nom, p) if n]; dans = lambda n: sum(mots(n) <= mots(r['titre']) for r in p); return max(noms, key=lambda n: (dans(n), -noms.index(n)), default='')
 MOIS = 'janv. févr. mars avr. mai juin juil. août sept. oct. nov. déc.'.split()
 def date(d): return '%d %s' % (int(d[8:]), MOIS[int(d[5:7]) - 1]) if d else ''
+MENSUEL = r"(?i)\b(?:normal\w*|usual\w*|regular\w*|instead of|statt|habitual\w*|au lieu de|sonst|üblich\w*|puis|then|after\w*|danach|anschlie\w+|despu[eé]s|luego|ensuite)\b[^.!?\n]{0,45}?(?:([£€])\s?(\d{1,3}(?:[.,]\d\d)?)|(\d{1,3}(?:[.,]\d\d)?)\s?([£€]))\s*(?:/|per|a|pro|par|al|im)\s*(?:month|monat|mois|mes)\b"
+def mensuel(t, mois):  # « normally costing £4.49 per month » pour 12 mois offerts -> 53,88 £, en euros ; deux prix différents : on ne choisit pas
+    x = {(m[1] or m[4], float((m[2] or m[3]).replace(',', '.'))) for m in re.finditer(MENSUEL, t)}
+    return euros(round([*x][0][1] * mois, 2), {'£': 'GBP', '€': 'EUR'}[[*x][0][0]]) if len(x) == 1 and 0 < mois < 999 else None
 FAUT = r"(?i)\b(il faut|n[ée]cessite|obligatoire|conditions? |réservée?s?|uniquement|valable|voraussetzung|nur (?:für|mit|über)|anmelden|ben[öo]tigt|m[uü]sst?|gilt|gültig|requires?|must|need to|only (?:for|with|via)|valid|requiere|necesit\w*|debes|hay que|s[oó]lo (?:para|desde|con|nuevos)|aplica|renouvellera|vor ablauf|annuler)\b"
 NOMS_MOIS = {m[:n]: i + 1 for l in ('janvier fevrier mars avril mai juin juillet aout septembre octobre novembre decembre', 'januar februar marz april mai juni juli august september oktober november dezember', 'january february march april may june july august september october november december', 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre') for i, m in enumerate(l.split()) for n in {len(m), 4 if m[:3] in ('jui', 'jul') else 3}}
 def fin_lue(t):  # « buchbar bis 27.12.2026 », « hasta el 3 de enero » : la première date à venir
@@ -265,6 +359,7 @@ CARTE, SUITE = r"carte (?:de cr[ée]dit|bancaire|bleue)|moyen de paiement|kredit
 CONDITIONS = [  # (motif lu dans l'annonce d'origine, ce qu'il faut savoir)
     (r"(?:tener|avec|avoir|poss[ée]d\w+|propietarios|propri[ée]taires?|besitzer|owners?|own|besitz\w*|dispositivos)\b.{0,40}fire ?tv|fire ?tv.{0,60}(?:compatible|dispositivos|vinculado)", 'Il faut un appareil Fire TV'), (r"(?:tu|cualquier|avec un|ton|votre|with a|mit) chromebook", 'Il faut un Chromebook'),
     (r"\[prime\]|membres? prime|prime.mitglied", 'Il faut Amazon Prime'), (r"lidl ?\+|lidl plus", "Avec l'appli gratuite Lidl Plus"), (CARTE, 'Carte bancaire à prévoir'), (SUITE, 'Se renouvelle seul : pense à résilier'), (AVANCE, 'Argent à avancer, rendu ensuite'), (r"limite des stocks|solange der vorrat|while stocks|hasta agotar|limit[ée]e? à \d", 'Quantité limitée')]
+AGENCES = r'edreams|opodo|gotogate|mytrip|kiwi|trip\.com|flightnetwork|flight network|travelgenio|budgetair'
 GENRES = dict(ia='Intelligence artificielle', abo='Abonnement', appli='Application', voyage='Voyage', erreur='Erreur de prix', tech='High-tech', loisir='Bon plan')
 
 VERS = 'Flight from London to '  # un lieu seul se traduit mal : il est traduit dans cette phrase
@@ -272,10 +367,23 @@ def lieux(x):  # « many European cities » -> Europe ; « SAN FRANCISCO, USA »
     x = re.sub(r'(?i)\s*\(.*?\)|\s*& more|,? and other \w+ (?:cities|airports)', '', x); x = re.sub(r'(?i)\b(?:many |several |various |major |multiple )*(European|Spanish|German|Italian|French|UK|US|Polish|Scandinavian|Nordic) (?:cities|destinations|airports)\b', lambda m: dict(european='Europe', spanish='Spain', german='Germany', italian='Italy', french='France', polish='Poland', scandinavian='Scandinavia', nordic='Scandinavia').get(m[1].lower(), m[1]), x)
     x = re.sub(r'\b(?!USA\b|UK\b|US\b|UAE\b)[A-Z]{2,}\b', lambda y: y[0].title(), x.strip(' ,')); x = re.sub(r'^([^,]+), (?:the )?[A-Z][\w ]+$', r'\1', x) if x.count(',') == 1 else x
     return [y for y in (re.sub(r'(?i)^the ', '', y.strip()) for y in re.split(r',| & | / | and | or ', x)) if y][:4]
-def trajet(t): return (m := re.search(VOL, net(t))) and (lieux(m[1]), lieux(m[2]), bool(re.search('(?i)non[- ]?stop|direct fl', net(t))))  # « Madrid, Spain to the Seychelles for only €487 » -> ([Madrid], [Seychelles], sans escale ?)
+def trajet(t):
+    t = net(t)
+    if m := re.search(VOL_FR, re.sub(r"(?i)\b(aller[ /-]*(?:et |-)?retour|aller[ -]simple|a/?r|(?:en )?directs?|avec escale|pas chers?|orly|roissy|cdg|beauvais|charles[ -]de[ -]gaulle)\b", ' ', t)): return lieux(re.sub(r'\bet\b|\bou\b', ',', m[1])), lieux(m[2]), bool(re.search(r'(?i)\bdirects?\b', t))
+    return (m := re.search(VOL, t)) and (lieux(m[1]), lieux(m[2]), bool(re.search('(?i)non[- ]?stop|direct fl', t)))  # « Madrid, Spain to the Seychelles for only €487 » -> ([Madrid], [Seychelles], sans escale ?)
+LIEU = r"\b([ÀàEe]n?|[Aa]ux?|[Dd]ans les?) ((?:[Ll]['’]|[Ll][ae]s? )?[A-ZÀ-Ý][\w’'-]+(?: [A-ZÀ-Ý][\w’'-]+)*)"
+def ou(t): return next(((m[1].lower(), m[2]) for m in re.finditer(LIEU, net(t)) if nu(m[2]).split()[0] not in NOMS_MOIS and not re.match(r'(?i)all\b|h[ôo]tel|vols?\b|pension|demi|promo|france\b', m[2])), None)  # « Séjour à Malte » -> (à, Malte)
+def lieu(r): return ville(r['trajet'][1][0]) if r['trajet'] else ville(x[1]) if (x := ou(r['titre'])) else ''
+def titre_sejour(t):  # « Séjour 4J/3N pour 2 pers. à Istanbul (Turquie) - Hôtel 4* ... » -> « Séjour à Istanbul, 4 jours pour 2 »
+    if not re.search(r'(?i)s[ée]jour|h[ôo]tel|nuits?\b|location', t) or not (x := ou(t)): return ''
+    j, n, q = re.search(r'(?i)\b(\d+) ?j(?:ours?)?\b', t), re.search(r'(?i)\b(\d+) ?n(?:uits?)?\b', t), re.search(r'(?i)\bpour (\d+)\b|\b(\d+) (?:pers|voyageurs|adultes)', t)
+    long = '%s jour%s' % (j[1], 's' * (j[1] != '1')) if j else '%s nuit%s' % (n[1], 's' * (n[1] != '1')) if n else ''; suite = ' '.join(filter(None, [long, 'pour ' + (q[1] or q[2]) if q else ''])); return re.sub(r'\bà Les? ', lambda m: 'au ' if len(m[0]) == 5 else 'aux ', 'Séjour %s %s' % x) + (', ' + suite if suite else '')
+def compris(t):  # ce que le prix comprend, selon le titre
+    e = re.search(r'(\d) ?(?:\*|★|[ée]toiles)', t); return ', '.join(filter(None, ['vol compris' if re.search(r'(?i)\bvols?\b', t) and not re.search(r'(?i)(sans|hors) vols?|transport non', t) else '', 'hôtel %s étoiles' % e[1] if e and re.search(r'(?i)h[ôo]tel', t) and not re.search(r'(?i)camping', t) else '', 'tout compris' if re.search(r'(?i)all[ -]inclusive|tout[ -](compris|inclus)', t) else 'petit-déjeuner compris' if re.search(r'(?i)petit.{0,3}d[ée]j|\bpdj\b', t) else '']))
+def dates(t): return re.sub(r'\s+', ' ', m[0]).lower() if (m := re.search(r'(?i)\bdu \d{1,2}(?:er)?(?: [a-zéû]{3,9})? au \d{1,2}(?:er)? [a-zéû]{3,9}(?: 20\d\d)?', net(t))) else ''
 def titre_vol(t, T):  # -> « Vol Madrid – Seychelles »
     if not (v := trajet(t)): return ''
-    ici = lambda x: {'UK': 'Royaume-Uni', 'US': 'États-Unis', 'USA': 'États-Unis', 'Colombia': 'Colombie', 'Saint Lucia': 'Sainte-Lucie'}.get(x) or (re.sub(r"^Vol de Londres (?:(?:à|vers|en|pour|dans)(?: la | le | les | l['’]| )|aux? )", '', y) if (y := T('en', VERS + x)).startswith('Vol de Londres ') else x)
+    ici = (lambda x: x) if re.search(r'(?i)^\W*(\[[^\]]*\]\s*)?vols?\b', net(t)) else lambda x: {'UK': 'Royaume-Uni', 'US': 'États-Unis', 'USA': 'États-Unis', 'Colombia': 'Colombie', 'Saint Lucia': 'Sainte-Lucie'}.get(x) or (re.sub(r"^Vol de Londres (?:(?:à|vers|en|pour|dans)(?: la | le | les | l['’]| )|aux? )", '', y) if (y := T('en', VERS + x)).startswith('Vol de Londres ') else x)
     return 'Vol %s%s – %s' % ('direct ' if v[2] else '', ' ou '.join(filter(None, [', '.join(map(ici, v[0][:-1])), ici(v[0][-1])])), ', '.join(map(ici, v[1])))
 EN = 'january february march april may june july august september october november december'.split(); FR = 'janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split()
 def periode(t):  # « Wide availability in March – September 2027 » -> « mars – septembre 2027 »
@@ -290,38 +398,39 @@ def depart(p):  # les pays de départ d'un vol
 def morceaux(t): return [b.strip(' ,:.') for b in re.split(r'\s*\|\s*|\s+[–—-]\s+', t) if len(b) > 2] or [t]  # le titre entier est traduit, puis découpé : un mot seul se traduit mal
 def mal_notee(app): return bool(app.get('note')) and app['note'] < 3.5 and app.get('notes', 0) >= 20  # les notes de l'App Store l'emportent sur les votes des membres
 def rediger(c, vues, fr):
-    chef, k, p, app, n = c['chef'], c['genre'], c['paquet'], c['app'], len(c['pays']); ns = len({r['site'] for r in p}); vol = compagnie(p, [vues.get(r['page'], {}).get('texte', '')[:1500] for r in p]) if k in ('voyage', 'erreur') else ''; c['pays'] = c['pays'] or depart(p); T = lambda l, t: t if l == 'fr' else fr.get((l, t), ''); v = [vues[r['page']] for r in p if r['page'] in vues]; offert, nomm = c['prix'] == 0, c['nom']; brut = '\n'.join([r['titre'] for r in p] + [x['texte'] for x in v])
+    chef, k, p, app, n = c['chef'], c['genre'], c['paquet'], c['app'], len(c['pays']); plusieurs = bool(re.search(r'(?i)^\W*(s[ée]lection|lot|pack|\d+ (logiciels|applis?|applications))\b', chef['titre'])) and chef['lang'] == 'fr'; editeur = chef['vendeur'] if nu(chef['vendeur']) == nu(c['nom']) else c['nom']; c['nom'] = '' if plusieurs else c['nom']; ns = len({r['site'] for r in p}); vol = compagnie(p, [vues.get(r['page'], {}).get('texte', '')[:1500] for r in p]) if k in ('voyage', 'erreur') else ''; c['pays'] = c['pays'] or depart(p); T = lambda l, t: t if l == 'fr' else fr.get((l, t), ''); v = [vues[r['page']] for r in p if r['page'] in vues]; offert, nomm = c['prix'] == 0, c['nom']; brut = '\n'.join([r['titre'] for r in p] + [x['texte'] for x in v])
     duree_ = 'à vie' if c['mois'] == 999 else '%d an%s' % (c['mois'] // 12, 's' if c['mois'] > 12 else '') if c['mois'] and c['mois'] % 12 == 0 else '%d mois' % c['mois'] if c['mois'] > 1 else ''
-    entier = sans_prix(propre(chef['titre'])); tv = titre_vol(chef['titre'], T); bouts = [tv] if tv else morceaux(T(chef['lang'], entier) or T(chef['lang'], morceaux(entier)[0]) or entier); court = bouts[0]
+    entier = sans_prix(propre(chef['titre'])); entier = re.sub(r'(?<=[a-zà-ÿ]) / (?=[A-ZÀ-Ý])', ', ', entier) if chef['lang'] == 'fr' else entier; tv = titre_vol(chef['titre'], T); ts = titre_sejour(chef['titre']) if k == 'voyage' and chef['lang'] == 'fr' and not tv else ''; bouts = [tv or ts] if tv or ts else morceaux(T(chef['lang'], entier) or T(chef['lang'], morceaux(entier)[0]) or entier); court = bouts[0]
     while len(bouts) > 1 and len(court + ', ' + bouts[1]) <= 46: court += ', ' + bouts.pop(1)
-    titre = '%s, %s' % (nomm, 'offert à vie' if c['mois'] == 999 else duree_ + (' offerts' if duree_ != '1 an' else ' offert') if duree_ else 'offert') if offert and nomm else coupe(court, 64); titre = titre[0].upper() + titre[1:]
-    sur = [x for x, m in (('iPhone', r'\biOS\b|iPhone|iPadOS|App ?Store'), ('Android', r'Android|Google Play|Play ?Store'), ('Mac', r'macOS|\bMac\b'), ('Windows', r'Windows|\bPC\b')) if re.search(m, brut)]
-    sous = GENRES[k] + (' · avec ' + vol if vol else '') + (' ' + ', '.join(sur[:2]) if k == 'appli' and sur else '') + (' · ' + chef['vendeur'] if chef['vendeur'] and not re.search(r'(?i)store', chef['vendeur']) and nu(chef['vendeur']) not in nu(titre) else '') + (' · ' + coupe(bouts[1], 60) if len(bouts) > 1 and not (offert and nomm) else '')
+    titre = '%s, %s' % (nomm, 'offert à vie' if c['mois'] == 999 else duree_ + (' offerts' if duree_ != '1 an' else ' offert') if duree_ else 'offert') if offert and nomm else 'Logiciels %s offerts' % editeur if offert and plusieurs and editeur and k == 'appli' and re.search('(?i)logiciels', chef['titre']) else coupe(court, 64); titre = titre[0].upper() + titre[1:]
+    sur = next(filter(None, ([x for x, m in (('iPhone', r'\biOS\b|iPhone|iPadOS|App ?Store'), ('Android', r'Android|Google Play|Play ?Store'), ('Mac', r'macOS|\bMac\b'), ('Windows', r'Windows|\bPC\b')) if re.search(m, t)] for t in (' '.join(r['titre'] for r in p), brut))), [])
+    sous = ('Logiciel' if k == 'appli' and sur and not {'iPhone', 'Android'} & set(sur) else GENRES[k]) + (' · avec ' + vol if vol else '') + (' ' + ', '.join(sur[:2]) if k == 'appli' and sur else '') + (' · ' + chef['vendeur'] if chef['vendeur'] and not re.search(r'(?i)store', chef['vendeur']) and nu(chef['vendeur']) not in nu(titre) else '') + (' · ' + coupe(bouts[1], 60) if len(bouts) > 1 and not (offert and nomm) else ' · ' + x if ts and (x := compris(chef['titre'])) else '')
     maj = lambda x: x[0].upper() + x[1:]; phr = [maj(x) for x in (T(chef['lang'], y) for y in c['phrases']) if x and nu(x)[:30] != nu(titre)[:30]]; savoir = [coupe(maj(x), 200) for x in (T(chef['lang'], y) for y in c['savoir']) if x and maj(x) not in phr[:2]][:2]; resume = coupe(' '.join(phr[:2]), 230) or (('%s %s sans rien payer.' % (duree_, de(nomm)) if duree_ and c['mois'] < 999 else '%s gratuit pour le moment.' % nomm) if offert and nomm else coupe(court, 200))
     if tv:  # un blog de voyages enjolive : on ne garde que les faits
-        quand = next(filter(None, (periode(x['texte']) for x in v)), ''); resume = '%s à partir de %s €%s.%s' % ('Aller simple' if re.search(r'(?i)one[- ]way', chef['titre']) else 'Billet aller-retour' if re.search(r'(?i)round[- ]?trip|\breturn\b|both ways', brut) else 'Billet', ('%.2f' % c['prix']).rstrip('0').rstrip('.').replace('.', ','), ', avec ' + vol if vol else '', ' Dates : %s.' % quand if quand else ''); savoir = []
+        quand = dates(chef['titre']) if chef['lang'] == 'fr' else next(filter(None, (periode(x['texte']) for x in v)), ''); resume = '%s à partir de %s €%s.%s' % ('Aller simple' if re.search(r'(?i)one[- ]way', chef['titre']) else 'Billet aller-retour' if re.search(r'(?i)round[- ]?trip|\breturn\b|both ways|aller[ /-]*(et )?retour|\bA/R\b', brut) else 'Billet', ('%.2f' % c['prix']).rstrip('0').rstrip('.').replace('.', ','), ', avec ' + vol if vol else '', ' Dates : %s.' % quand if quand else ''); savoir = []
     fins = [f for f in [r['fin'] for r in p] + [x['fin'] for x in v] if f and f > NOW - JOUR] or [f for x in v if (f := fin_lue(x['texte']))]; fin = jour(min(fins)) if fins else ''; connu = bool({re.sub(r'[^a-z]', '', nu(r['vendeur'])) for r in p} & set(VENDEURS)) or any(re.search(r'(^|\.)(%s)\.' % '|'.join(VENDEURS), r['hote']) for r in p) or bool(vol)
     actives = [x for x in v if x['ouverte'] and not x['fini'] and not x['douteux']]; ok = dict(active=bool(actives), pays=n > 1 or ns > 1, votes=c['chaud'] >= 1 and not mal_notee(app), vendeur=connu, prix=bool(c['normal']), lien=c['lien_ok'])
     score = min(95, sum(dict(active=25, pays=20, votes=20, vendeur=15, prix=10, lien=10)[x] for x, y in ok.items() if y)); sure = ok['active'] and score >= 60 and (ok['pays'] or ok['votes'] and connu); risque = 3 if k == 'erreur' and not sure or not sure and not connu else 1 if sure and connu and k != 'erreur' else 2
-    vie = c['mois'] == 999; dit = {t: lu(m, brut) for m, t in CONDITIONS}; titres = ' '.join(r['titre'] for r in p); cond = [t for t, x in dit.items() if x == 'oui' and not (t.startswith('Argent') and offert) and not (t.startswith('Se renouvelle') and (vie or k not in ('abo', 'ia')))]
+    vie = c['mois'] == 999; dit = {t: lu(m, brut) for m, t in CONDITIONS}; titres = ' '.join(r['titre'] for r in p); cond = [t for t, x in dit.items() if x == 'oui' and not (t.startswith('Argent') and offert) and not (t.startswith('Se renouvelle') and (vie or k not in ('abo', 'ia'))) and not (t.startswith('Il faut un') and k == 'tech')]
     if re.search('(?i)' + NOUVEAU, brut): cond.insert(0, 'Réservé aux nouveaux clients' if re.search('(?i)' + NOUVEAU, titres) else 'Peut-être réservé aux nouveaux clients')
     if re.search(ETUDIANT, titres): cond.insert(0, 'Réservé aux étudiants')
     codes = [x for x in [chef['code']] + re.findall(r'(?:[Cc]ode|[Cc][oó]digo|[Cc]up[oó]n|[Gg]utschein(?:code)?|[Cc]oupon)\W{0,3}(?:promo\W+|de |:\s*)?["«“]?([A-Z0-9]{4,20})\b', titres if k in ('voyage', 'erreur') and not chef['votes'] else brut) if x and re.search('[A-Z]', x)]
+    if re.search(AGENCES, nu(chef['vendeur'] + ' ' + chef['hote'])): cond.insert(0, 'Agence en ligne : compare avec le prix de la compagnie')
     if codes: cond.insert(0, 'Code : ' + codes[0])
     avis = [dict(texte=coupe(maj(T(a['lang'], a['texte'])), 170), qui=a['qui'], date=a['date'], vo=coupe(a['texte'], 200) if a['lang'] != 'fr' else '') for a in c['avis'] if T(a['lang'], a['texte'])]; tete = max(p, key=lambda r: r['votes']); note = app.get('note'); virgule = lambda x: str(x).replace('.', ',')
     plus = [x for x in ['Vue dans %d pays' % n if n > 1 and not vol else 'Même tarif sur %d sites' % ns if vol and ns > 1 else 'Vue sur %d sites' % ns if ns > 1 else '', "%s/5 sur l'App Store" % virgule(note) if note and note >= 4 else '', 'Très bien notée sur ' + tete['site'] if ok['votes'] else '', 'Sans carte bancaire' if dit['Carte bancaire à prévoir'] == 'non' else '', ("Passe par l'App Store" if re.search(r'(?i)app ?store', chef['vendeur']) else 'Passe par ' + chef['vendeur'] if re.search('(?i)store|play', chef['vendeur']) else 'Compagnie connue' if vol else 'Vendeur connu') if connu else '', 'Rien à payer' if offert else '', 'Fin connue : ' + date(fin) if fin else ''] if x][:3]
     moins = [x for x in ['Le vendeur peut annuler la commande' if k == 'erreur' else '', 'Peut-être finie, selon des membres' if not actives else '', "%s/5 sur l'App Store" % virgule(note) if note and note < 3.5 else '', 'Vue seulement : ' + c['pays'][0] if n == 1 and ns == 1 and chef['lang'] != 'fr' and not vol else '', ('Compagnie non précisée' if tv else 'Vendeur peu connu') if not connu else '', 'Prix normal non indiqué' if not c['normal'] else '', 'Fin non annoncée' if not fin else ''] if x]
     moins = (moins or [x for x in cond if not x.startswith('Code')][-1:] or ['Aucun point négatif trouvé'])[:3]
     avis = [a for a in avis if not a['vo']][:2] + [a for a in avis if a['vo']][:2]
-    return dict(id=min(r['id'] for r in p), ids=sorted(r['id'] for r in p), genre=k, titre=titre, sous=sous, resume=resume, prix=c['prix'], normal=c['normal'], environ=any(r['pays'] in ('Mexique', 'Royaume-Uni', 'Australie') for r in ([chef] if not offert else p)) and bool(c['normal'] or c['prix']), pays=c['pays'] or ['Monde'],
+    return dict(id=min(r['id'] for r in p), ids=sorted(r['id'] for r in p), genre=k, titre=titre, court=bref(titre, 30 if c['normal'] else 36), sous=sous, resume=resume, prix=c['prix'], normal=c['normal'], environ=any(r['pays'] in ('Mexique', 'Royaume-Uni', 'Australie') for r in ([chef] if not offert else p)) and bool(c['normal'] or c['prix']), pays=c['pays'] or ['Monde'],
         lien=c['lien'], direct=chef['direct'], page=chef['page'], pages=[r['page'] for r in p][:4], vendeur=vol if vol else chef['vendeur'] or '.'.join(chef['hote'].split('.')[-2:]), trouve=c.get('trouve') or jour(NOW), vu=jour(NOW), fin=fin, fini=False, avis=avis[:3], app=app or None,
-        votes=[dict(site=r['site'], points=r['votes'], avis=r['avis'], lien=r['page']) for r in sorted(p, key=lambda r: -r['avis'])[:3] if r['votes'] or r['avis']], plus=plus, moins=moins, score=score, controles=ok, statut='confirmee' if sure else 'non_verifiee', risque=risque, conditions=cond[:4], savoir=savoir, traduit=chef['lang'] != 'fr', force=round(c['force']))
+        votes=[dict(site=r['site'], points=r['votes'], unite='votes' if r['site'] in ('OzBargain', 'Slickdeals') else 'degres', avis=r['avis'], lien=r['page']) for r in sorted(p, key=lambda r: -r['avis'])[:3] if r['votes'] or r['avis']], plus=plus, moins=moins, score=score, controles=ok, statut='confirmee' if sure else 'non_verifiee', risque=risque, conditions=cond[:4], savoir=savoir, traduit=chef['lang'] != 'fr', force=round(c['force']))
 
-def bourse():  # l'action de Paris à 1 € ou moins qui bouge le plus : un fait, pas un conseil
-    out = []
-    for n in '12':
-        u = 'https://www.boursorama.com/bourse/actions/palmares/france/?france_filter%5Bmarket%5D=TOUS&france_filter%5Bvariation%5D=5000' + n
-        for x in re.findall(r'(?s)<tr\b.*?</tr>', get(u)[1]):
+BOURSE = 'https://www.boursorama.com/bourse/actions/palmares/france/%s?france_filter%%5Bmarket%%5D=TOUS'
+def bourse():  # l'action de Paris à 1 € ou moins qui bouge le plus : un fait, pas un conseil. Le site ferme son classement aux robots : on lit sa liste complète
+    out = []; n = max(map(int, re.findall(r'palmares/france/page-(\d+)', get(BOURSE % '')[1])), default=1)
+    for p in ['', *('page-%d' % i for i in range(2, min(n, 40) + 1))]:
+        for x in re.findall(r'(?s)<tr\b.*?</tr>', get(BOURSE % p)[1]):
             m, c, d = re.search(r'href="(/cours/[^"]+)"[^>]*>(.*?)<', x), re.search(r'data-ist-last[^>]*>\s*([\d\s,]+)', x), re.search(r'([+-]\d+[,.]\d+)\s*%', net(x))
             if m and c and d and .01 < (cours := float(re.sub(r'\s', '', c[1]).replace(',', '.'))) <= 1: out.append(dict(nom=net(m[2]), cours=cours, variation=float(d[1].replace(',', '.')), lien='https://www.boursorama.com' + m[1], le=jour(NOW)))
     return max(out, key=lambda x: abs(x['variation']), default=None)
@@ -346,8 +455,8 @@ def en_panne(ancien): return ancien.get('at', '') < instant(NOW - 2 * JOUR)  # u
 def main():
     fichier = OPT.get('--sortie', ICI + 'offres.json'); ancien = json.load(open(fichier, encoding='utf8')) if os.path.exists(fichier) else {}; avant = ancien.get('offres', [])
     for m in re.findall(r"currency='(\w+)' rate='([\d.]+)'", get('https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml')[1]): TAUX[m[0]] = float(m[1])
-    urls = ['https://%s/%s/%s%s' % (h, x[5], g, '?page=%d' % n if n > 1 else '') for h, x in SITES.items() for g in x[6].split() for n in range(1, int(OPT.get('--profond', 1)) + 1)] + OZB + list(BLOGS)
-    lues = chaque(urls, lambda u: list((pepper if u.split('/')[2] in SITES else flux)(u))); rows, vifs = {}, sorted({r['site'] for x in lues.values() for r in x})
+    urls = adresses(int(OPT.get('--profond', 1)))
+    lues = chaque([*urls, BOURSE % ''], lambda u: bourse() if 'boursorama' in u else lire(u)); action = lues.pop(BOURSE % '', None); rows, vifs = {}, sorted({r['site'] for x in lues.values() for r in x})
     for x in lues.values():
         for r in x:
             if r['id'] in rows: rows[r['id']]['rubriques'] += r['rubriques']
@@ -360,8 +469,8 @@ def main():
     cands = sorted(filter(None, (evaluer(p, seuil) for p in regrouper([r for r in rows.values() if not NON.search(r['titre'])]))), key=lambda c: -c['force']); connus = {i: o for o in avant for i in o['ids']}
     for c in cands: c['trouve'] = next((connus[r['id']]['trouve'] for r in c['paquet'] if r['id'] in connus), None)
     par = Counter()
-    for c in cands: c['rang'] = par[c['genre']]; par[c['genre']] += 1
-    pris = sorted((c for c in cands if c['rang'] < 4), key=lambda c: (c['rang'] > 2 or c['genre'] == 'loisir', -c['force']))[:18]  # pages à rouvrir : trois par domaine, puis les plus fortes
+    for c in cands: c['rang'] = par[c['sorte']]; par[c['sorte']] += 1
+    pris = sorted((c for c in cands if c['rang'] < 4), key=lambda c: (c['rang'] > 2 or c['genre'] == 'loisir', -c['force']))[:24]  # pages à rouvrir : trois par domaine, puis les plus fortes
     ici = {r['id'] for c in cands for r in c['paquet']}; loin = [o for o in avant if not o['fini'] and not ici & set(o['ids'])]  # affichées hier, absentes des rubriques : on rouvre leur page
     vues = chaque([r['page'] for c in pris for r in c['paquet'][:3]] + [u for o in loin for u in o['pages'][:2]], page)
     pris = [c for c in pris if not (c['genre'] == 'erreur' and not c['chef']['le'] and NOW - (vues.get(c['chef']['page'], {}).get('le') or NOW) > 3 * JOUR) and any(vues.get(r['page'], {}).get('ouverte') and not vues[r['page']]['fini'] for r in c['paquet'])]
@@ -379,15 +488,17 @@ def main():
         c['app'] = (apps.get(cherche(c)) or next((vieux[r['id']] for r in c['paquet'] if r['id'] in vieux), None) if c in num else None) or {}  # App Store muet : la fiche gardée
         v = [(r, vues[r['page']]) for r in c['paquet'] if r['page'] in vues]; liens = [l for r, x in v for l in ([r['direct']] if r['site'] == 'OzBargain' and r['direct'].startswith('https:') else []) + x['liens']]; hotes = {'.'.join(r['hote'].split('.')[-2:]) for r in c['paquet'] if r['hote']}
         c['officiels'] = [l for l in liens if any(l.split('/')[2].endswith(h) for h in hotes) and not (c['chef']['lang'] == 'fr' and re.search(AILLEURS, l))][:1]; c['phrases'] = [x for x in phrases(vues.get(c['chef']['page'], {}).get('texte') or c['chef']['desc']) if nu(x)[:40] != nu(propre(c['chef']['titre']))[:40]]
+        if c['genre'] == 'voyage': c['phrases'].sort(key=lambda x: not re.search(r'(?i)\d|nuits?\b|h[ôo]tel|\bvols?\b|inclus|compris', x))  # les faits d'abord
+        if c['normal'] is None and c['prix'] == 0 and c['genre'] in ('ia', 'abo'): c['normal'] = mensuel(vues.get(c['chef']['page'], {}).get('texte') or '', c['mois'] or 0)
         c['savoir'] = [x for x in c['phrases'] if re.search(FAUT, x) and 45 <= len(x) <= 260][:4]; c['phrases'] = c['phrases'][:5]
         c['avis'] = [a for a in c['app'].get('avis', []) if a['date'] > jour(NOW - 540 * JOUR)] + [a for r, x in v for a in x['avis'][:5]]
     ouverts = chaque([l for c in pris for l in c['officiels']], lambda u: get(u)[0] == '200' and not re.search(r'(?i)captcha|access denied|are you a robot|just a moment', get(u)[1][:3000]))
     for c in pris:
-        bon = next((l for l in c['officiels'] if ouverts.get(l)), '') or (c['app'].get('lien', '') if c['genre'] == 'appli' else ''); c['lien'] = bon or c['chef']['page']; c['lien_ok'] = bool(bon) or vues.get(c['chef']['page'], {}).get('ouverte', False)
+        bon = next((l for l in c['officiels'] if ouverts.get(l)), '') or (c['app'].get('lien', '') if c['genre'] == 'appli' and not sur_pc(' '.join(r['titre'] for r in c['paquet'])) else ''); c['lien'] = bon or c['chef']['page']; c['lien_ok'] = bool(bon) or vues.get(c['chef']['page'], {}).get('ouverte', False)
     fr = traduire({(c['chef']['lang'], x) for c in pris for x in [sans_prix(propre(c['chef']['titre'])), morceaux(sans_prix(propre(c['chef']['titre'])))[0], *c['phrases'], *c['savoir']]} | {(a['lang'], a['texte']) for c in pris for a in c['avis']} | {('en', VERS + x) for c in pris if (t := trajet(c['chef']['titre'])) for x in t[0] + t[1]})
     offres = []
     for c in pris:
-        try: offres.append(rediger(c, vues, fr))
+        try: offres.append(dict(rediger(c, vues, fr), sorte=c['sorte'], lieu=c['lieu']))
         except Exception as e: print('ERREUR', c['chef']['titre'][:60], repr(e)[:160])
     for o in loin:  # une offre d'hier reste, ou devient « finie »
         v = [vues[u] for u in o['pages'] if u in vues and vues[u]['ouverte'] or vues.get(u, {}).get('fini')]
@@ -397,10 +508,11 @@ def main():
     finies = [o for o in avant if o['fini'] and NOW - time.mktime(time.strptime(o['fin'], '%Y-%m-%d')) < 3 * JOUR] + [o for o in offres if o['fini']]; finies = list({o['id']: o for o in finies}.values()); bonnes, par = [], Counter()
     rang = sorted((o for o in offres if not o['fini']), key=lambda o: (o['statut'] != 'confirmee', -o['force']))
     for o in list({o['genre']: o for o in rang[::-1] if o['genre'] != 'loisir'}.values()) + rang:  # la meilleure de chaque domaine, puis les plus fortes
-        if o not in bonnes and par[o['genre']] < 3 and len(bonnes) < 9: bonnes.append(o); par[o['genre']] += 1
+        sorte, ou_ = o.get('sorte', o['genre']), o.get('lieu')
+        if o not in bonnes and par[o['genre']] < (4 if o['genre'] == 'voyage' else 3) and par['sorte ' + sorte] < dict(vol=2, sejour=1, trajet=1).get(sorte, 3) and not (ou_ and par['lieu ' + ou_]) and len(bonnes) < 12: bonnes.append(o); par.update([o['genre'], 'sorte ' + sorte, 'lieu ' + (ou_ or '-')])
     bonnes.sort(key=rang.index)
     frais = {r['id'] for c in pris for r in c['paquet'] if (r['le'] or NOW) > NOW - 4 * JOUR}
-    out = dict(at=instant(NOW), sites=vifs, prevus=len({x[0] for x in SITES.values()} | set(BLOGS.values())) + 1, lues=len(rows), **annoncer(bonnes, frais, ancien), offres=bonnes + finies[:3], bourse=bourse() or ancien.get('bourse'))
+    lus = Counter(r['site'] for r in rows.values()); out = dict(at=instant(NOW), sites=vifs, prevus=len(pays_des_sites()), sources=[dict(nom=n, pays=x, lues=lus[n]) for n, x in pays_des_sites().items()], lues=len(rows), **annoncer(bonnes, frais, ancien), offres=bonnes + finies[:3], bourse=action or ancien.get('bourse'))
     if not bonnes: sys.exit('Aucune offre assez forte : rien n\'est changé')
     json.dump(out, open(fichier, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     for o in out['offres']: print(o['score'], o['statut'], o['genre'], '|', o['titre'], '|', o['prix'], '/', o['normal'], '|', ', '.join(o['pays']), '| fin', o['fin'])
