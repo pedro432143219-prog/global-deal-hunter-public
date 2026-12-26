@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T14:34:24Z",
+ "at": "2026-12-26T15:18:48Z",
  "sites": [
   "Chollometro",
   "Dealabs",
@@ -9,12 +9,81 @@
   "OzBargain",
   "Promodescuentos",
   "Secret Flying",
+  "Slickdeals",
   "Techno360",
   "Travel-Dealz",
-  "TravelFree"
+  "TravelFree",
+  "Voyages Pirates"
  ],
- "prevus": 11,
- "lues": 1009,
+ "prevus": 13,
+ "sources": [
+  {
+   "nom": "Dealabs",
+   "pays": "France",
+   "lues": 321
+  },
+  {
+   "nom": "Mydealz",
+   "pays": "Allemagne",
+   "lues": 275
+  },
+  {
+   "nom": "HotUKDeals",
+   "pays": "Royaume-Uni",
+   "lues": 257
+  },
+  {
+   "nom": "Chollometro",
+   "pays": "Espagne",
+   "lues": 322
+  },
+  {
+   "nom": "Promodescuentos",
+   "pays": "Mexique",
+   "lues": 167
+  },
+  {
+   "nom": "Voyages Pirates",
+   "pays": "France",
+   "lues": 25
+  },
+  {
+   "nom": "OzBargain",
+   "pays": "Australie",
+   "lues": 90
+  },
+  {
+   "nom": "Slickdeals",
+   "pays": "États-Unis",
+   "lues": 56
+  },
+  {
+   "nom": "Fly4free",
+   "pays": "Monde",
+   "lues": 50
+  },
+  {
+   "nom": "Travel-Dealz",
+   "pays": "Monde",
+   "lues": 20
+  },
+  {
+   "nom": "TravelFree",
+   "pays": "Monde",
+   "lues": 50
+  },
+  {
+   "nom": "Techno360",
+   "pays": "Monde",
+   "lues": 10
+  },
+  {
+   "nom": "Secret Flying",
+   "pays": "Monde",
+   "lues": 9
+  }
+ ],
+ "lues": 1652,
  "pepite": null,
  "pepite_le": null,
  "connues": {
@@ -35,95 +104,23 @@
   "TravelFree:cheap-flights-vienna-bangkok": "2026-12-26",
   "Dealabs:3491770": "2026-12-26",
   "Fly4free:flights-from-europe-to-seychelles-e486": "2026-12-26",
-  "Secret Flying:madrid-spain-to-the-seychelles-for-only-e471-roundtrip": "2026-12-26"
+  "Secret Flying:madrid-spain-to-the-seychelles-for-only-e471-roundtrip": "2026-12-26",
+  "TravelFree:flights-from-madrid-to-seychelles": "2026-12-26",
+  "TravelFree:royal-jordanian-bangkok": "2026-12-26"
  },
  "offres": [
-  {
-   "id": "Chollometro:2121522",
-   "ids": [
-    "Chollometro:2121522",
-    "Promodescuentos:1219766"
-   ],
-   "genre": "ia",
-   "titre": "Google AI Pro, 1 an offert",
-   "sous": "Intelligence artificielle",
-   "resume": "Si vous avez un Chromebook, Google vous offre plusieurs avantages sur son site officiel au Mexique.",
-   "prix": 0,
-   "normal": 222.31,
-   "environ": true,
-   "pays": [
-    "Mexique",
-    "Espagne"
-   ],
-   "lien": "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766",
-   "direct": "https://www.promodescuentos.com/visit/threadmain/1219766",
-   "page": "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766",
-   "pages": [
-    "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766",
-    "https://www.chollometro.com/ofertas/si-tienes-un-chromebook-google-ai-pro-gratis-hasta-12-meses-3-meses-de-youtube-premium-12-meses-de-geforce-now-y-100-gb-de-google-one-2121522"
-   ],
-   "vendeur": "google.com",
-   "trouve": "2026-12-26",
-   "vu": "2026-12-26",
-   "fin": "2027-01-31",
-   "fini": false,
-   "avis": [],
-   "app": null,
-   "votes": [
-    {
-     "site": "Promodescuentos",
-     "points": 3490,
-     "avis": 251,
-     "lien": "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766"
-    },
-    {
-     "site": "Chollometro",
-     "points": 618,
-     "avis": 7,
-     "lien": "https://www.chollometro.com/ofertas/si-tienes-un-chromebook-google-ai-pro-gratis-hasta-12-meses-3-meses-de-youtube-premium-12-meses-de-geforce-now-y-100-gb-de-google-one-2121522"
-    }
-   ],
-   "plus": [
-    "Vue dans 2 pays",
-    "Très bien notée sur Promodescuentos",
-    "Vendeur connu"
-   ],
-   "moins": [
-    "Se renouvelle seul : pense à résilier"
-   ],
-   "score": 95,
-   "controles": {
-    "active": true,
-    "pays": true,
-    "votes": true,
-    "vendeur": true,
-    "prix": true,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [
-    "Peut-être réservé aux nouveaux clients",
-    "Il faut un Chromebook",
-    "Carte bancaire à prévoir",
-    "Se renouvelle seul : pense à résilier"
-   ],
-   "savoir": [
-    "Google One 100 Go pendant 12 mois (seulement les nouveaux membres de Google One)."
-   ],
-   "traduit": true,
-   "force": 171
-  },
   {
    "id": "Chollometro:2108102",
    "ids": [
     "Chollometro:2108102",
     "Dealabs:3481300",
+    "HotUKDeals:5059490",
     "OzBargain:988204",
     "Promodescuentos:1217272"
    ],
    "genre": "abo",
    "titre": "Apple Music, 3 mois offerts",
+   "court": "Apple Music, 3 mois offerts",
    "sous": "Abonnement",
    "resume": "Pour une durée limitée, profitez d’Apple Music gratuitement pendant 3 mois. Profitez-en sans distraction, comme les podcasts et les livres audio.",
    "prix": 0,
@@ -133,6 +130,7 @@
     "France",
     "Mexique",
     "Espagne",
+    "Royaume-Uni",
     "Australie"
    ],
    "lien": "https://www.dealabs.com/bons-plans/profitez-dapple-music-gratuitement-pendant-3-mois-3481300",
@@ -142,7 +140,7 @@
     "https://www.dealabs.com/bons-plans/profitez-dapple-music-gratuitement-pendant-3-mois-3481300",
     "https://www.promodescuentos.com/ofertas/apple-music-3-meses-gratis-plan-individual-y-familiar-1217272",
     "https://www.chollometro.com/ofertas/gratis-3-meses-de-apple-music-2108102",
-    "https://www.ozbargain.com.au/node/988204"
+    "https://www.hotukdeals.com/deals/3-months-free-apple-music-individual-or-family-new-customers-5059490"
    ],
    "vendeur": "Apple Music",
    "trouve": "2026-12-26",
@@ -195,24 +193,27 @@
     {
      "site": "Promodescuentos",
      "points": 1466,
+     "unite": "degres",
      "avis": 125,
      "lien": "https://www.promodescuentos.com/ofertas/apple-music-3-meses-gratis-plan-individual-y-familiar-1217272"
     },
     {
      "site": "Chollometro",
      "points": 2688,
+     "unite": "degres",
      "avis": 27,
      "lien": "https://www.chollometro.com/ofertas/gratis-3-meses-de-apple-music-2108102"
     },
     {
      "site": "Dealabs",
      "points": 1325,
+     "unite": "degres",
      "avis": 21,
      "lien": "https://www.dealabs.com/bons-plans/profitez-dapple-music-gratuitement-pendant-3-mois-3481300"
     }
    ],
    "plus": [
-    "Vue dans 4 pays",
+    "Vue dans 5 pays",
     "4,8/5 sur l'App Store",
     "Très bien notée sur Chollometro"
    ],
@@ -235,36 +236,131 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 156
+   "force": 192,
+   "sorte": "abo",
+   "lieu": ""
+  },
+  {
+   "id": "Chollometro:2121522",
+   "ids": [
+    "Chollometro:2121522",
+    "HotUKDeals:5057155",
+    "Promodescuentos:1219766"
+   ],
+   "genre": "ia",
+   "titre": "Google AI Pro, 1 an offert",
+   "court": "Google AI Pro, 1 an offert",
+   "sous": "Intelligence artificielle",
+   "resume": "Des avantages spéciaux, juste pour les Chromebooks. Toute personne ayant un Chromebook ou un Chromebook Plus à la maison peut actuellement obtenir un paquet gratuit décent via la page officielle Google Perks.",
+   "prix": 0,
+   "normal": 222.31,
+   "environ": true,
+   "pays": [
+    "Royaume-Uni",
+    "Mexique",
+    "Espagne"
+   ],
+   "lien": "https://www.hotukdeals.com/deals/chromebook-perks-12-months-of-google-ai-pro-geforce-now-youtube-premium-more-new-or-existing-customer-5057155",
+   "direct": "https://www.hotukdeals.com/visit/threadmain/5057155",
+   "page": "https://www.hotukdeals.com/deals/chromebook-perks-12-months-of-google-ai-pro-geforce-now-youtube-premium-more-new-or-existing-customer-5057155",
+   "pages": [
+    "https://www.hotukdeals.com/deals/chromebook-perks-12-months-of-google-ai-pro-geforce-now-youtube-premium-more-new-or-existing-customer-5057155",
+    "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766",
+    "https://www.chollometro.com/ofertas/si-tienes-un-chromebook-google-ai-pro-gratis-hasta-12-meses-3-meses-de-youtube-premium-12-meses-de-geforce-now-y-100-gb-de-google-one-2121522"
+   ],
+   "vendeur": "Google Store",
+   "trouve": "2026-12-26",
+   "vu": "2026-12-26",
+   "fin": "2027-01-31",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Promodescuentos",
+     "points": 3490,
+     "unite": "degres",
+     "avis": 251,
+     "lien": "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766"
+    },
+    {
+     "site": "HotUKDeals",
+     "points": 3397,
+     "unite": "degres",
+     "avis": 127,
+     "lien": "https://www.hotukdeals.com/deals/chromebook-perks-12-months-of-google-ai-pro-geforce-now-youtube-premium-more-new-or-existing-customer-5057155"
+    },
+    {
+     "site": "Chollometro",
+     "points": 618,
+     "unite": "degres",
+     "avis": 7,
+     "lien": "https://www.chollometro.com/ofertas/si-tienes-un-chromebook-google-ai-pro-gratis-hasta-12-meses-3-meses-de-youtube-premium-12-meses-de-geforce-now-y-100-gb-de-google-one-2121522"
+    }
+   ],
+   "plus": [
+    "Vue dans 3 pays",
+    "Très bien notée sur Promodescuentos",
+    "Passe par Google Store"
+   ],
+   "moins": [
+    "Se renouvelle seul : pense à résilier"
+   ],
+   "score": 95,
+   "controles": {
+    "active": true,
+    "pays": true,
+    "votes": true,
+    "vendeur": true,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [
+    "Peut-être réservé aux nouveaux clients",
+    "Il faut un Chromebook",
+    "Carte bancaire à prévoir",
+    "Se renouvelle seul : pense à résilier"
+   ],
+   "savoir": [],
+   "traduit": true,
+   "force": 192,
+   "sorte": "ia",
+   "lieu": ""
   },
   {
    "id": "Chollometro:2120627",
    "ids": [
     "Chollometro:2120627",
+    "Mydealz:2897026",
     "Promodescuentos:1219620"
    ],
    "genre": "abo",
-   "titre": "Apple TV, 3 mois offerts",
+   "titre": "Apple TV Plus, 3 mois offerts",
+   "court": "Apple TV Plus, 3 mois offerts",
    "sous": "Abonnement · Amazon",
-   "resume": "Amazon affiche une promotion d'abonnement Apple TV gratuite de 3 mois, directement depuis son app store espagnol. Avoir un Fire TV compatible lié à votre compte Amazon.",
+   "resume": "Apple TV Plus est actuellement disponible gratuitement pour Amazon Fire TV Sticks pendant 3 mois. Habituellement, un mois coûte 9,99 €.",
    "prix": 0,
    "normal": 29.97,
    "environ": true,
    "pays": [
+    "Allemagne",
     "Espagne",
     "Mexique"
    ],
-   "lien": "https://www.chollometro.com/ofertas/3-meses-gratis-de-apple-tv-propietarios-dispositivos-2120627",
-   "direct": "https://www.chollometro.com/visit/threadmain/2120627",
-   "page": "https://www.chollometro.com/ofertas/3-meses-gratis-de-apple-tv-propietarios-dispositivos-2120627",
+   "lien": "https://www.mydealz.de/deals/apple-tv-plus-3-monate-kostenlos-fur-fire-tv-sticks-neukunden-2897026",
+   "direct": "https://www.mydealz.de/visit/threadmain/2897026",
+   "page": "https://www.mydealz.de/deals/apple-tv-plus-3-monate-kostenlos-fur-fire-tv-sticks-neukunden-2897026",
    "pages": [
+    "https://www.mydealz.de/deals/apple-tv-plus-3-monate-kostenlos-fur-fire-tv-sticks-neukunden-2897026",
     "https://www.chollometro.com/ofertas/3-meses-gratis-de-apple-tv-propietarios-dispositivos-2120627",
     "https://www.promodescuentos.com/ofertas/amazon-3-meses-gratis-de-apple-tv-para-dispositivos-fire-tv-1219620"
    ],
    "vendeur": "Amazon",
    "trouve": "2026-12-26",
    "vu": "2026-12-26",
-   "fin": "",
+   "fin": "2027-01-25",
    "fini": false,
    "avis": [
     {
@@ -304,25 +400,34 @@
    },
    "votes": [
     {
+     "site": "Mydealz",
+     "points": 8553,
+     "unite": "degres",
+     "avis": 552,
+     "lien": "https://www.mydealz.de/deals/apple-tv-plus-3-monate-kostenlos-fur-fire-tv-sticks-neukunden-2897026"
+    },
+    {
      "site": "Chollometro",
      "points": 8398,
+     "unite": "degres",
      "avis": 196,
      "lien": "https://www.chollometro.com/ofertas/3-meses-gratis-de-apple-tv-propietarios-dispositivos-2120627"
     },
     {
      "site": "Promodescuentos",
-     "points": 1725,
+     "points": 1730,
+     "unite": "degres",
      "avis": 88,
      "lien": "https://www.promodescuentos.com/ofertas/amazon-3-meses-gratis-de-apple-tv-para-dispositivos-fire-tv-1219620"
     }
    ],
    "plus": [
-    "Vue dans 2 pays",
+    "Vue dans 3 pays",
     "4,7/5 sur l'App Store",
-    "Très bien notée sur Chollometro"
+    "Très bien notée sur Mydealz"
    ],
    "moins": [
-    "Fin non annoncée"
+    "Se renouvelle seul : pense à résilier"
    ],
    "score": 95,
    "controles": {
@@ -339,9 +444,13 @@
     "Il faut un appareil Fire TV",
     "Se renouvelle seul : pense à résilier"
    ],
-   "savoir": [],
+   "savoir": [
+    "Après avoir téléchargé et ouvert l'application, vous devrez créer un compte Apple TV dans les 14 jours pour utiliser votre abonnement."
+   ],
    "traduit": true,
-   "force": 143
+   "force": 168,
+   "sorte": "abo",
+   "lieu": ""
   },
   {
    "id": "Dealabs:3483283",
@@ -350,6 +459,7 @@
    ],
    "genre": "abo",
    "titre": "Uber One, 3 mois offerts",
+   "court": "Uber One, 3 mois offerts",
    "sous": "Abonnement · Lidl",
    "resume": "Jusqu'au 10 mars 2027, 3 mois Uber One offert grâce à Lidl+. Se rendre dans votre profil > Onglet Uber One > Gérer > Se désabonner.",
    "prix": 0,
@@ -375,6 +485,7 @@
     {
      "site": "Dealabs",
      "points": 2851,
+     "unite": "degres",
      "avis": 65,
      "lien": "https://www.dealabs.com/bons-plans/lidl-3-mois-dabonnement-uber-one-offerts-3483283"
     }
@@ -408,51 +519,119 @@
     "À la fin de la période d’essai, votre abonnement se renouvellera automatiquement au tarif standard Uber One en vigueur."
    ],
    "traduit": false,
-   "force": 137
+   "force": 137,
+   "sorte": "abo",
+   "lieu": ""
   },
   {
-   "id": "Mydealz:2898191",
+   "id": "Dealabs:3484588",
    "ids": [
-    "Mydealz:2898191"
+    "Dealabs:3484588"
    ],
    "genre": "voyage",
-   "titre": "Mini croisière : cabine pour 2",
-   "sous": "Voyage · 23 heures Mer Baltique de Stockholm (Suède) avec Viking Line",
-   "resume": "Une croisière pour un prix de café : Viking Line propose juste des mini-croisières au départ de Stockholm pour 40 SEK. C'est autour de 3,55 €, pour toute la cabine, pas par personne !",
-   "prix": 3.55,
-   "normal": 60.0,
+   "titre": "Billets de train depuis Paris pour Lyon, Nantes, Lille…",
+   "court": "Billets de train depuis Paris",
+   "sous": "Voyage · Ouigo",
+   "resume": "Sélection de billets Ouigo à 10€ depuis Paris vers une sélection de villes. Lyon : plusieurs billets de janvier à mars 2027.",
+   "prix": 10.0,
+   "normal": null,
    "environ": false,
    "pays": [
-    "Allemagne"
+    "France"
    ],
-   "lien": "https://www.mydealz.de/deals/mini-kreuzfahrt-fur-355eur-statt-60eur-kabine-fur-2-178eur-pp-23-std-ostsee-ab-stockholm-schweden-mit-viking-line-januar-2027-2898191",
-   "direct": "https://www.mydealz.de/visit/threadmain/2898191",
-   "page": "https://www.mydealz.de/deals/mini-kreuzfahrt-fur-355eur-statt-60eur-kabine-fur-2-178eur-pp-23-std-ostsee-ab-stockholm-schweden-mit-viking-line-januar-2027-2898191",
+   "lien": "https://www.dealabs.com/bons-plans/billets-de-train-depuis-paris-pour-lyon-nantes-lille-bruxelles-rennes-angers-a-10eur-plusieurs-dates-selon-les-villes-3484588",
+   "direct": "https://www.dealabs.com/visit/threadmain/3484588",
+   "page": "https://www.dealabs.com/bons-plans/billets-de-train-depuis-paris-pour-lyon-nantes-lille-bruxelles-rennes-angers-a-10eur-plusieurs-dates-selon-les-villes-3484588",
    "pages": [
-    "https://www.mydealz.de/deals/mini-kreuzfahrt-fur-355eur-statt-60eur-kabine-fur-2-178eur-pp-23-std-ostsee-ab-stockholm-schweden-mit-viking-line-januar-2027-2898191"
+    "https://www.dealabs.com/bons-plans/billets-de-train-depuis-paris-pour-lyon-nantes-lille-bruxelles-rennes-angers-a-10eur-plusieurs-dates-selon-les-villes-3484588"
    ],
-   "vendeur": "vikingline.se",
+   "vendeur": "Ouigo",
    "trouve": "2026-12-26",
    "vu": "2026-12-26",
-   "fin": "2026-12-27",
+   "fin": "",
    "fini": false,
    "avis": [],
    "app": null,
    "votes": [
     {
-     "site": "Mydealz",
-     "points": 3404,
-     "avis": 142,
-     "lien": "https://www.mydealz.de/deals/mini-kreuzfahrt-fur-355eur-statt-60eur-kabine-fur-2-178eur-pp-23-std-ostsee-ab-stockholm-schweden-mit-viking-line-januar-2027-2898191"
+     "site": "Dealabs",
+     "points": 1896,
+     "unite": "degres",
+     "avis": 13,
+     "lien": "https://www.dealabs.com/bons-plans/billets-de-train-depuis-paris-pour-lyon-nantes-lille-bruxelles-rennes-angers-a-10eur-plusieurs-dates-selon-les-villes-3484588"
     }
    ],
    "plus": [
-    "Très bien notée sur Mydealz",
-    "Vendeur connu",
-    "Fin connue : 27 déc."
+    "Très bien notée sur Dealabs",
+    "Vendeur connu"
    ],
    "moins": [
-    "Vue seulement : Allemagne"
+    "Prix normal non indiqué",
+    "Fin non annoncée"
+   ],
+   "score": 70,
+   "controles": {
+    "active": true,
+    "pays": false,
+    "votes": true,
+    "vendeur": true,
+    "prix": false,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [],
+   "savoir": [],
+   "traduit": false,
+   "force": 134,
+   "sorte": "trajet",
+   "lieu": ""
+  },
+  {
+   "id": "Dealabs:3481618",
+   "ids": [
+    "Dealabs:3481618"
+   ],
+   "genre": "tech",
+   "titre": "Boitier Streaming Amazon Fire TV Stick 4K Nouvelle Génération",
+   "court": "Amazon Fire TV Stick 4K",
+   "sous": "High-tech · Streaming 4K Simple, Nouvelle Télécommande Fire TV, Alexa+",
+   "resume": "Donnez un nouveau souffle à votre TV : grâce à Fire TV Stick 4K, profitez d'un divertissement illimité, de plus de rapidité, de l'intelligence d'Alexa+, d'une nouvelle télécommande Fire TV et de la prise en charge du Wi-Fi 6…",
+   "prix": 29.99,
+   "normal": 59.79,
+   "environ": false,
+   "pays": [
+    "France"
+   ],
+   "lien": "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-4k-nouvelle-generation-streaming-4k-simple-nouvelle-telecommande-fire-tv-alexa-3481618",
+   "direct": "https://www.dealabs.com/visit/threadmain/3481618",
+   "page": "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-4k-nouvelle-generation-streaming-4k-simple-nouvelle-telecommande-fire-tv-alexa-3481618",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-4k-nouvelle-generation-streaming-4k-simple-nouvelle-telecommande-fire-tv-alexa-3481618"
+   ],
+   "vendeur": "Amazon",
+   "trouve": "2026-12-26",
+   "vu": "2026-12-26",
+   "fin": "2026-12-29",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Dealabs",
+     "points": 4156,
+     "unite": "degres",
+     "avis": 380,
+     "lien": "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-4k-nouvelle-generation-streaming-4k-simple-nouvelle-telecommande-fire-tv-alexa-3481618"
+    }
+   ],
+   "plus": [
+    "Très bien notée sur Dealabs",
+    "Vendeur connu",
+    "Fin connue : 29 déc."
+   ],
+   "moins": [
+    "Aucun point négatif trouvé"
    ],
    "score": 80,
    "controles": {
@@ -465,15 +644,12 @@
    },
    "statut": "confirmee",
    "risque": 1,
-   "conditions": [
-    "Carte bancaire à prévoir"
-   ],
-   "savoir": [
-    "Comment faire : Inscrivez-vous gratuitement avec le Viking Line Club Sweden (selon la FAQ à partir de 18 avec adresse fixe dans l'UE), sélectionnez la date, connectez-vous, payez par carte de crédit.",
-    "Âge minimum 20 (plus jeune seulement avec les parents ou les grands-parents)."
-   ],
-   "traduit": true,
-   "force": 108
+   "conditions": [],
+   "savoir": [],
+   "traduit": false,
+   "force": 123,
+   "sorte": "tech",
+   "lieu": ""
   },
   {
    "id": "Mydealz:2898467",
@@ -483,21 +659,22 @@
    ],
    "genre": "appli",
    "titre": "Mindful Body Pro, offert à vie",
+   "court": "Mindful Body Pro, offert à vie",
    "sous": "Application iPhone, Mac",
-   "resume": "Mindful Body Pro version gratuite sur l'App Store jusqu'au 3 janvier avec coupon. Sélectionnez \"Accès pour les organisations\".",
+   "resume": "Conformément aux bonnes résolutions pour la nouvelle année, la version Lifetime de Mindful Body Pro est actuellement disponible gratuitement au lieu de 29,99 €.",
    "prix": 0,
    "normal": 29.99,
    "environ": true,
    "pays": [
-    "Mexique",
-    "Allemagne"
+    "Allemagne",
+    "Mexique"
    ],
    "lien": "https://apps.apple.com/fr/app/mindful-body-entra%C3%AEne-suis/id6760477510",
-   "direct": "https://www.promodescuentos.com/visit/threadmain/1220506",
-   "page": "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506",
+   "direct": "https://www.mydealz.de/visit/threadmain/2898467",
+   "page": "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467",
    "pages": [
-    "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506",
-    "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467"
+    "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467",
+    "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506"
    ],
    "vendeur": "App Store",
    "trouve": "2026-12-26",
@@ -516,12 +693,14 @@
     {
      "site": "Mydealz",
      "points": 2171,
+     "unite": "degres",
      "avis": 99,
      "lien": "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467"
     },
     {
      "site": "Promodescuentos",
      "points": 1169,
+     "unite": "degres",
      "avis": 34,
      "lien": "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506"
     }
@@ -548,150 +727,37 @@
    "conditions": [
     "Code : GOETHE2027"
    ],
-   "savoir": [],
+   "savoir": [
+    "L'application est disponible en allemand, sans publicité et ne nécessite pas son propre compte utilisateur."
+   ],
    "traduit": true,
-   "force": 107
+   "force": 116,
+   "sorte": "appli",
+   "lieu": ""
   },
   {
-   "id": "Fly4free:flights-from-europe-to-seychelles-e486",
+   "id": "Dealabs:3476164",
    "ids": [
-    "Fly4free:flights-from-europe-to-seychelles-e486",
-    "Secret Flying:madrid-spain-to-the-seychelles-for-only-e471-roundtrip",
-    "TravelFree:flights-from-madrid-to-seychelles"
-   ],
-   "genre": "voyage",
-   "titre": "Vol Madrid ou Zurich – Seychelles",
-   "sous": "Voyage · avec Ethiopian",
-   "resume": "Billet aller-retour à partir de 486 €, avec Ethiopian. Dates : janvier – mai 2027.",
-   "prix": 486.0,
-   "normal": null,
-   "environ": false,
-   "pays": [
-    "Espagne",
-    "Suisse"
-   ],
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e486/",
-   "direct": "",
-   "page": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e486/",
-   "pages": [
-    "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e486/",
-    "https://www.secretflying.com/posts/madrid-spain-to-the-seychelles-for-only-e471-roundtrip/",
-    "https://travelfree.info/flights-from-madrid-to-seychelles/"
-   ],
-   "vendeur": "Ethiopian",
-   "trouve": "2026-12-26",
-   "vu": "2026-12-26",
-   "fin": "",
-   "fini": false,
-   "avis": [],
-   "app": null,
-   "votes": [],
-   "plus": [
-    "Même tarif sur 3 sites",
-    "Compagnie connue"
-   ],
-   "moins": [
-    "Prix normal non indiqué",
-    "Fin non annoncée"
-   ],
-   "score": 70,
-   "controles": {
-    "active": true,
-    "pays": true,
-    "votes": false,
-    "vendeur": true,
-    "prix": false,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [],
-   "savoir": [],
-   "traduit": true,
-   "force": 75
-  },
-  {
-   "id": "Fly4free:flights-from-europe-to-bangkok-e538",
-   "ids": [
-    "Fly4free:flights-from-europe-to-bangkok-e538",
-    "Fly4free:flights-from-vienna-to-bangkok-e478",
-    "TravelFree:cheap-flights-vienna-bangkok",
-    "TravelFree:royal-jordanian-bangkok"
-   ],
-   "genre": "voyage",
-   "titre": "Vol Europe – Bangkok",
-   "sous": "Voyage · avec Saudia",
-   "resume": "Billet aller-retour à partir de 490 €, avec Saudia. Dates : juillet 2027.",
-   "prix": 490.0,
-   "normal": null,
-   "environ": false,
-   "pays": [
-    "Europe",
-    "Autriche"
-   ],
-   "lien": "https://travelfree.info/royal-jordanian-bangkok/",
-   "direct": "",
-   "page": "https://travelfree.info/royal-jordanian-bangkok/",
-   "pages": [
-    "https://travelfree.info/royal-jordanian-bangkok/",
-    "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-bangkok-e478/",
-    "https://travelfree.info/cheap-flights-vienna-bangkok/",
-    "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-bangkok-e538/"
-   ],
-   "vendeur": "Saudia",
-   "trouve": "2026-12-26",
-   "vu": "2026-12-26",
-   "fin": "",
-   "fini": false,
-   "avis": [],
-   "app": null,
-   "votes": [],
-   "plus": [
-    "Même tarif sur 2 sites",
-    "Compagnie connue"
-   ],
-   "moins": [
-    "Prix normal non indiqué",
-    "Fin non annoncée"
-   ],
-   "score": 70,
-   "controles": {
-    "active": true,
-    "pays": true,
-    "votes": false,
-    "vendeur": true,
-    "prix": false,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [],
-   "savoir": [],
-   "traduit": true,
-   "force": 70
-  },
-  {
-   "id": "Dealabs:3491770",
-   "ids": [
-    "Dealabs:3491770"
+    "Dealabs:3476164"
    ],
    "genre": "tech",
-   "titre": "TV 24\" Clayton, LED HD, 61cm",
-   "sous": "High-tech · Carrefour",
-   "resume": "Avec un cagnottage de 70% la télé revient à 33 euros. Exemple au carrefour Tarbes Laloubere.",
-   "prix": 33.0,
-   "normal": 109.99,
+   "titre": "Multiprise parafoudres Belkin",
+   "court": "Multiprise parafoudres Belkin",
+   "sous": "High-tech · Boulanger · 8 prises + 2 USB",
+   "resume": "ODR signifie offre de remboursement. Vous allez payer 27,99 puis Belkin vous rembourse la différence pour tomber à 16€.",
+   "prix": 16.79,
+   "normal": 44.99,
    "environ": false,
    "pays": [
     "France"
    ],
-   "lien": "https://www.dealabs.com/bons-plans/tv-led-hd-24-61-cm-cl24led25bsw-clayton-3491770",
-   "direct": "https://www.dealabs.com/visit/threadmain/3491770",
-   "page": "https://www.dealabs.com/bons-plans/tv-led-hd-24-61-cm-cl24led25bsw-clayton-3491770",
+   "lien": "https://www.dealabs.com/bons-plans/multiprise-parafoudres-belkin-8-prises-2-usb-via-odr-11eur-3476164",
+   "direct": "https://www.dealabs.com/visit/threadmain/3476164",
+   "page": "https://www.dealabs.com/bons-plans/multiprise-parafoudres-belkin-8-prises-2-usb-via-odr-11eur-3476164",
    "pages": [
-    "https://www.dealabs.com/bons-plans/tv-led-hd-24-61-cm-cl24led25bsw-clayton-3491770"
+    "https://www.dealabs.com/bons-plans/multiprise-parafoudres-belkin-8-prises-2-usb-via-odr-11eur-3476164"
    ],
-   "vendeur": "Carrefour",
+   "vendeur": "Boulanger",
    "trouve": "2026-12-26",
    "vu": "2026-12-26",
    "fin": "",
@@ -701,9 +767,10 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 870,
-     "avis": 60,
-     "lien": "https://www.dealabs.com/bons-plans/tv-led-hd-24-61-cm-cl24led25bsw-clayton-3491770"
+     "points": 5274,
+     "unite": "degres",
+     "avis": 121,
+     "lien": "https://www.dealabs.com/bons-plans/multiprise-parafoudres-belkin-8-prises-2-usb-via-odr-11eur-3476164"
     }
    ],
    "plus": [
@@ -729,7 +796,285 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 56
+   "force": 100,
+   "sorte": "tech",
+   "lieu": ""
+  },
+  {
+   "id": "Dealabs:3490509",
+   "ids": [
+    "Dealabs:3490509"
+   ],
+   "genre": "voyage",
+   "titre": "Séjour à Stuttgart, 2 jours pour 2",
+   "court": "Séjour à Stuttgart, 2 jours pour 2",
+   "sous": "Voyage · Travelcircus · hôtel 3 étoiles, petit-déjeuner compris",
+   "resume": "Avec une nuit d'hôtel + petit déjeuner pour vous ressourcer, vous pourrez aller dans plusieurs musées et attractions de la ville. 1 nuit dans l'hôtel premium de votre choix.",
+   "prix": 98.0,
+   "normal": null,
+   "environ": false,
+   "pays": [
+    "France"
+   ],
+   "lien": "https://www.dealabs.com/bons-plans/sejour-pour-2-a-stuttgart-2j1n-dans-un-hotel-3-petit-dej-musees-mercedes-benz-et-porsche-6-autres-attractions-49eurp-jan-a-mai-3490509",
+   "direct": "https://www.dealabs.com/visit/threadmain/3490509",
+   "page": "https://www.dealabs.com/bons-plans/sejour-pour-2-a-stuttgart-2j1n-dans-un-hotel-3-petit-dej-musees-mercedes-benz-et-porsche-6-autres-attractions-49eurp-jan-a-mai-3490509",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/sejour-pour-2-a-stuttgart-2j1n-dans-un-hotel-3-petit-dej-musees-mercedes-benz-et-porsche-6-autres-attractions-49eurp-jan-a-mai-3490509"
+   ],
+   "vendeur": "Travelcircus",
+   "trouve": "2026-12-26",
+   "vu": "2026-12-26",
+   "fin": "2027-01-15",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Dealabs",
+     "points": 1318,
+     "unite": "degres",
+     "avis": 20,
+     "lien": "https://www.dealabs.com/bons-plans/sejour-pour-2-a-stuttgart-2j1n-dans-un-hotel-3-petit-dej-musees-mercedes-benz-et-porsche-6-autres-attractions-49eurp-jan-a-mai-3490509"
+    }
+   ],
+   "plus": [
+    "Très bien notée sur Dealabs",
+    "Vendeur connu",
+    "Fin connue : 15 janv."
+   ],
+   "moins": [
+    "Prix normal non indiqué"
+   ],
+   "score": 70,
+   "controles": {
+    "active": true,
+    "pays": false,
+    "votes": true,
+    "vendeur": true,
+    "prix": false,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [],
+   "savoir": [],
+   "traduit": false,
+   "force": 93,
+   "sorte": "sejour",
+   "lieu": "stuttgart"
+  },
+  {
+   "id": "Dealabs:3480230",
+   "ids": [
+    "Dealabs:3480230",
+    "Promodescuentos:1218802"
+   ],
+   "genre": "appli",
+   "titre": "Logiciels AOMEI offerts",
+   "court": "Logiciels AOMEI offerts",
+   "sous": "Logiciel Windows",
+   "resume": "AOMEI nous encore des softwares pour Noël 2026. Divers logiciels utilitaires en version Pro offerts pour ces Fêtes de fin d'année.",
+   "prix": 0,
+   "normal": null,
+   "environ": false,
+   "pays": [
+    "France",
+    "Mexique"
+   ],
+   "lien": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
+   "direct": "https://www.dealabs.com/visit/threadmain/3480230",
+   "page": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
+    "https://www.promodescuentos.com/ofertas/aomei-el-giveaway-de-este-desarrollados-con-software-en-versiones-pro-gratis-partition-assistant-pro-anyviewer-solo-y-mas-1218802"
+   ],
+   "vendeur": "AOMEI",
+   "trouve": "2026-12-26",
+   "vu": "2026-12-26",
+   "fin": "2027-01-06",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Promodescuentos",
+     "points": 633,
+     "unite": "degres",
+     "avis": 28,
+     "lien": "https://www.promodescuentos.com/ofertas/aomei-el-giveaway-de-este-desarrollados-con-software-en-versiones-pro-gratis-partition-assistant-pro-anyviewer-solo-y-mas-1218802"
+    },
+    {
+     "site": "Dealabs",
+     "points": 77,
+     "unite": "degres",
+     "avis": 10,
+     "lien": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230"
+    }
+   ],
+   "plus": [
+    "Vue dans 2 pays",
+    "Très bien notée sur Promodescuentos",
+    "Vendeur connu"
+   ],
+   "moins": [
+    "Prix normal non indiqué"
+   ],
+   "score": 90,
+   "controles": {
+    "active": true,
+    "pays": true,
+    "votes": true,
+    "vendeur": true,
+    "prix": false,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [],
+   "savoir": [],
+   "traduit": false,
+   "force": 91,
+   "sorte": "appli",
+   "lieu": ""
+  },
+  {
+   "id": "Dealabs:3490083",
+   "ids": [
+    "Dealabs:3490083"
+   ],
+   "genre": "voyage",
+   "titre": "Vol direct Paris – Santorin",
+   "court": "Vol direct Paris – Santorin",
+   "sous": "Voyage · avec Transavia · eDreams",
+   "resume": "Billet aller-retour à partir de 99 €, avec Transavia. Dates : du 29 mars au 5 avril 2027.",
+   "prix": 99.0,
+   "normal": null,
+   "environ": false,
+   "pays": [
+    "France"
+   ],
+   "lien": "https://www.dealabs.com/bons-plans/vol-direct-allerretour-paris-orly-ory-santorin-jtr-grece-du-29-mars-au-5-avril-2027-bagage-inclus-3490083",
+   "direct": "https://www.dealabs.com/visit/threadmain/3490083",
+   "page": "https://www.dealabs.com/bons-plans/vol-direct-allerretour-paris-orly-ory-santorin-jtr-grece-du-29-mars-au-5-avril-2027-bagage-inclus-3490083",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/vol-direct-allerretour-paris-orly-ory-santorin-jtr-grece-du-29-mars-au-5-avril-2027-bagage-inclus-3490083"
+   ],
+   "vendeur": "Transavia",
+   "trouve": "2026-12-26",
+   "vu": "2026-12-26",
+   "fin": "",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Dealabs",
+     "points": 780,
+     "unite": "degres",
+     "avis": 9,
+     "lien": "https://www.dealabs.com/bons-plans/vol-direct-allerretour-paris-orly-ory-santorin-jtr-grece-du-29-mars-au-5-avril-2027-bagage-inclus-3490083"
+    }
+   ],
+   "plus": [
+    "Très bien notée sur Dealabs",
+    "Compagnie connue"
+   ],
+   "moins": [
+    "Prix normal non indiqué",
+    "Fin non annoncée"
+   ],
+   "score": 70,
+   "controles": {
+    "active": true,
+    "pays": false,
+    "votes": true,
+    "vendeur": true,
+    "prix": false,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [
+    "Agence en ligne : compare avec le prix de la compagnie"
+   ],
+   "savoir": [],
+   "traduit": false,
+   "force": 91,
+   "sorte": "vol",
+   "lieu": "santorini"
+  },
+  {
+   "id": "HotUKDeals:5071121",
+   "ids": [
+    "HotUKDeals:5071121"
+   ],
+   "genre": "ia",
+   "titre": "Google AI Plus, 1 an offert",
+   "court": "Google AI Plus, 1 an offert",
+   "sous": "Intelligence artificielle · Google One",
+   "resume": "Google offre aux étudiants éligibles 12 mois de Google AI Plus entièrement gratuits, coûtant normalement 4,49 £ par mois – une économie totale de 53,88 £!",
+   "prix": 0,
+   "normal": 64.36,
+   "environ": true,
+   "pays": [
+    "Royaume-Uni"
+   ],
+   "lien": "https://www.hotukdeals.com/deals/free-12-months-google-ai-plus-gemini-subscription-400gb-cloud-storage-for-students-5071121",
+   "direct": "https://www.hotukdeals.com/visit/threadmain/5071121",
+   "page": "https://www.hotukdeals.com/deals/free-12-months-google-ai-plus-gemini-subscription-400gb-cloud-storage-for-students-5071121",
+   "pages": [
+    "https://www.hotukdeals.com/deals/free-12-months-google-ai-plus-gemini-subscription-400gb-cloud-storage-for-students-5071121"
+   ],
+   "vendeur": "Google One",
+   "trouve": "2026-12-26",
+   "vu": "2026-12-26",
+   "fin": "2026-12-31",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "HotUKDeals",
+     "points": 588,
+     "unite": "degres",
+     "avis": 18,
+     "lien": "https://www.hotukdeals.com/deals/free-12-months-google-ai-plus-gemini-subscription-400gb-cloud-storage-for-students-5071121"
+    }
+   ],
+   "plus": [
+    "Très bien notée sur HotUKDeals",
+    "Vendeur connu",
+    "Rien à payer"
+   ],
+   "moins": [
+    "Vue seulement : Royaume-Uni"
+   ],
+   "score": 80,
+   "controles": {
+    "active": true,
+    "pays": false,
+    "votes": true,
+    "vendeur": true,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [
+    "Réservé aux étudiants",
+    "Peut-être réservé aux nouveaux clients",
+    "Carte bancaire à prévoir",
+    "Se renouvelle seul : pense à résilier"
+   ],
+   "savoir": [
+    "Doit être un étudiant admissible à l'enseignement supérieur.",
+    "Le statut d'étudiant doit être vérifié par SheerID."
+   ],
+   "traduit": true,
+   "force": 43,
+   "sorte": "ia",
+   "lieu": ""
   }
  ],
  "bourse": {
