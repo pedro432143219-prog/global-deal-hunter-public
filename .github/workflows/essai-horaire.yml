@@ -1,0 +1,13 @@
+name: Essai de l'horaire
+# Essai de quelques minutes : vérifie que GitHub lance bien un programme tout seul. Retiré ensuite.
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+      timezone: "Europe/Paris"
+permissions: {}
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: TZ=Europe/Paris date
