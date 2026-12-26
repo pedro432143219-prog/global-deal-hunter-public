@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T13:34:56Z",
+ "at": "2026-12-26T14:34:24Z",
  "sites": [
   "Chollometro",
   "Dealabs",
@@ -10,10 +10,11 @@
   "Promodescuentos",
   "Secret Flying",
   "Techno360",
-  "Travel-Dealz"
+  "Travel-Dealz",
+  "TravelFree"
  ],
  "prevus": 11,
- "lues": 956,
+ "lues": 1009,
  "pepite": null,
  "pepite_le": null,
  "connues": {
@@ -234,7 +235,7 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 163
+   "force": 156
   },
   {
    "id": "Chollometro:2120627",
@@ -310,7 +311,7 @@
     },
     {
      "site": "Promodescuentos",
-     "points": 1723,
+     "points": 1725,
      "avis": 88,
      "lien": "https://www.promodescuentos.com/ofertas/amazon-3-meses-gratis-de-apple-tv-para-dispositivos-fire-tv-1219620"
     }
@@ -410,83 +411,6 @@
    "force": 137
   },
   {
-   "id": "Mydealz:2898467",
-   "ids": [
-    "Mydealz:2898467",
-    "Promodescuentos:1220506"
-   ],
-   "genre": "appli",
-   "titre": "Mindful Body Pro, offert à vie",
-   "sous": "Application iPhone, Mac",
-   "resume": "Mindful Body Pro version gratuite sur l'App Store jusqu'au 3 janvier avec coupon. Sélectionnez \"Accès pour les organisations\".",
-   "prix": 0,
-   "normal": 29.99,
-   "environ": true,
-   "pays": [
-    "Mexique",
-    "Allemagne"
-   ],
-   "lien": "https://apps.apple.com/fr/app/mindful-body-entra%C3%AEne-suis/id6760477510",
-   "direct": "https://www.promodescuentos.com/visit/threadmain/1220506",
-   "page": "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506",
-   "pages": [
-    "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506",
-    "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467"
-   ],
-   "vendeur": "App Store",
-   "trouve": "2026-12-26",
-   "vu": "2026-12-26",
-   "fin": "2027-01-02",
-   "fini": false,
-   "avis": [],
-   "app": {
-    "note": null,
-    "notes": 0,
-    "avis": [],
-    "lien": "https://apps.apple.com/fr/app/mindful-body-entra%C3%AEne-suis/id6760477510",
-    "le": "2026-12-26"
-   },
-   "votes": [
-    {
-     "site": "Mydealz",
-     "points": 2171,
-     "avis": 99,
-     "lien": "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467"
-    },
-    {
-     "site": "Promodescuentos",
-     "points": 1168,
-     "avis": 34,
-     "lien": "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506"
-    }
-   ],
-   "plus": [
-    "Vue dans 2 pays",
-    "Très bien notée sur Mydealz",
-    "Sans carte bancaire"
-   ],
-   "moins": [
-    "Aucun point négatif trouvé"
-   ],
-   "score": 95,
-   "controles": {
-    "active": true,
-    "pays": true,
-    "votes": true,
-    "vendeur": true,
-    "prix": true,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [
-    "Code : GOETHE2027"
-   ],
-   "savoir": [],
-   "traduit": true,
-   "force": 112
-  },
-  {
    "id": "Mydealz:2898191",
    "ids": [
     "Mydealz:2898191"
@@ -552,26 +476,164 @@
    "force": 108
   },
   {
+   "id": "Mydealz:2898467",
+   "ids": [
+    "Mydealz:2898467",
+    "Promodescuentos:1220506"
+   ],
+   "genre": "appli",
+   "titre": "Mindful Body Pro, offert à vie",
+   "sous": "Application iPhone, Mac",
+   "resume": "Mindful Body Pro version gratuite sur l'App Store jusqu'au 3 janvier avec coupon. Sélectionnez \"Accès pour les organisations\".",
+   "prix": 0,
+   "normal": 29.99,
+   "environ": true,
+   "pays": [
+    "Mexique",
+    "Allemagne"
+   ],
+   "lien": "https://apps.apple.com/fr/app/mindful-body-entra%C3%AEne-suis/id6760477510",
+   "direct": "https://www.promodescuentos.com/visit/threadmain/1220506",
+   "page": "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506",
+   "pages": [
+    "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506",
+    "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467"
+   ],
+   "vendeur": "App Store",
+   "trouve": "2026-12-26",
+   "vu": "2026-12-26",
+   "fin": "2027-01-02",
+   "fini": false,
+   "avis": [],
+   "app": {
+    "note": null,
+    "notes": 0,
+    "avis": [],
+    "lien": "https://apps.apple.com/fr/app/mindful-body-entra%C3%AEne-suis/id6760477510",
+    "le": "2026-12-26"
+   },
+   "votes": [
+    {
+     "site": "Mydealz",
+     "points": 2171,
+     "avis": 99,
+     "lien": "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467"
+    },
+    {
+     "site": "Promodescuentos",
+     "points": 1169,
+     "avis": 34,
+     "lien": "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506"
+    }
+   ],
+   "plus": [
+    "Vue dans 2 pays",
+    "Très bien notée sur Mydealz",
+    "Sans carte bancaire"
+   ],
+   "moins": [
+    "Aucun point négatif trouvé"
+   ],
+   "score": 95,
+   "controles": {
+    "active": true,
+    "pays": true,
+    "votes": true,
+    "vendeur": true,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [
+    "Code : GOETHE2027"
+   ],
+   "savoir": [],
+   "traduit": true,
+   "force": 107
+  },
+  {
+   "id": "Fly4free:flights-from-europe-to-seychelles-e486",
+   "ids": [
+    "Fly4free:flights-from-europe-to-seychelles-e486",
+    "Secret Flying:madrid-spain-to-the-seychelles-for-only-e471-roundtrip",
+    "TravelFree:flights-from-madrid-to-seychelles"
+   ],
+   "genre": "voyage",
+   "titre": "Vol Madrid ou Zurich – Seychelles",
+   "sous": "Voyage · avec Ethiopian",
+   "resume": "Billet aller-retour à partir de 486 €, avec Ethiopian. Dates : janvier – mai 2027.",
+   "prix": 486.0,
+   "normal": null,
+   "environ": false,
+   "pays": [
+    "Espagne",
+    "Suisse"
+   ],
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e486/",
+   "direct": "",
+   "page": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e486/",
+   "pages": [
+    "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e486/",
+    "https://www.secretflying.com/posts/madrid-spain-to-the-seychelles-for-only-e471-roundtrip/",
+    "https://travelfree.info/flights-from-madrid-to-seychelles/"
+   ],
+   "vendeur": "Ethiopian",
+   "trouve": "2026-12-26",
+   "vu": "2026-12-26",
+   "fin": "",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [],
+   "plus": [
+    "Même tarif sur 3 sites",
+    "Compagnie connue"
+   ],
+   "moins": [
+    "Prix normal non indiqué",
+    "Fin non annoncée"
+   ],
+   "score": 70,
+   "controles": {
+    "active": true,
+    "pays": true,
+    "votes": false,
+    "vendeur": true,
+    "prix": false,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [],
+   "savoir": [],
+   "traduit": true,
+   "force": 75
+  },
+  {
    "id": "Fly4free:flights-from-europe-to-bangkok-e538",
    "ids": [
     "Fly4free:flights-from-europe-to-bangkok-e538",
     "Fly4free:flights-from-vienna-to-bangkok-e478",
-    "TravelFree:cheap-flights-vienna-bangkok"
+    "TravelFree:cheap-flights-vienna-bangkok",
+    "TravelFree:royal-jordanian-bangkok"
    ],
    "genre": "voyage",
-   "titre": "Vol Vienne – Bangkok",
+   "titre": "Vol Europe – Bangkok",
    "sous": "Voyage · avec Saudia",
-   "resume": "Billet aller-retour à partir de 478 €, avec Saudia. Dates : août – novembre 2027.",
-   "prix": 478.0,
+   "resume": "Billet aller-retour à partir de 490 €, avec Saudia. Dates : juillet 2027.",
+   "prix": 490.0,
    "normal": null,
    "environ": false,
    "pays": [
+    "Europe",
     "Autriche"
    ],
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-bangkok-e478/",
+   "lien": "https://travelfree.info/royal-jordanian-bangkok/",
    "direct": "",
-   "page": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-bangkok-e478/",
+   "page": "https://travelfree.info/royal-jordanian-bangkok/",
    "pages": [
+    "https://travelfree.info/royal-jordanian-bangkok/",
     "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-bangkok-e478/",
     "https://travelfree.info/cheap-flights-vienna-bangkok/",
     "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-bangkok-e538/"
@@ -639,7 +701,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 868,
+     "points": 870,
      "avis": 60,
      "lien": "https://www.dealabs.com/bons-plans/tv-led-hd-24-61-cm-cl24led25bsw-clayton-3491770"
     }
@@ -668,62 +730,6 @@
    "savoir": [],
    "traduit": false,
    "force": 56
-  },
-  {
-   "id": "Fly4free:flights-from-europe-to-seychelles-e486",
-   "ids": [
-    "Fly4free:flights-from-europe-to-seychelles-e486",
-    "Secret Flying:madrid-spain-to-the-seychelles-for-only-e471-roundtrip"
-   ],
-   "genre": "voyage",
-   "titre": "Vol Madrid ou Zurich – Seychelles",
-   "sous": "Voyage · avec Ethiopian",
-   "resume": "Billet aller-retour à partir de 486 €, avec Ethiopian. Dates : janvier – mai 2027.",
-   "prix": 486.0,
-   "normal": null,
-   "environ": false,
-   "pays": [
-    "Espagne",
-    "Suisse"
-   ],
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e486/",
-   "direct": "",
-   "page": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e486/",
-   "pages": [
-    "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e486/",
-    "https://www.secretflying.com/posts/madrid-spain-to-the-seychelles-for-only-e471-roundtrip/"
-   ],
-   "vendeur": "Ethiopian",
-   "trouve": "2026-12-26",
-   "vu": "2026-12-26",
-   "fin": "",
-   "fini": false,
-   "avis": [],
-   "app": null,
-   "votes": [],
-   "plus": [
-    "Même tarif sur 2 sites",
-    "Compagnie connue"
-   ],
-   "moins": [
-    "Prix normal non indiqué",
-    "Fin non annoncée"
-   ],
-   "score": 70,
-   "controles": {
-    "active": true,
-    "pays": true,
-    "votes": false,
-    "vendeur": true,
-    "prix": false,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [],
-   "savoir": [],
-   "traduit": true,
-   "force": 50
   }
  ],
  "bourse": {
