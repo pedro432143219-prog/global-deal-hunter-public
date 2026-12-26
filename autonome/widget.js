@@ -120,7 +120,7 @@ async function actualiser(base) { // le script garde sa dernière version ; un t
   try {
     const r = new Request(base + "widget.js"); r.timeoutInterval = 15; const t = await r.loadString();
     if (!t.startsWith("// " + NOM) || !t.trimEnd().endsWith("// fin")) return;
-    try { new (Object.getPrototypeOf(async function () {}).constructor)(t); } catch (e) { if (e instanceof SyntaxError) return; }
+    try { new Function(t); new (Object.getPrototypeOf(async function () {}).constructor)(t); } catch (e) { if (e instanceof SyntaxError) return; } // comme module, puis comme script
     (F.isFileStoredIniCloud(module.filename) ? FileManager.iCloud() : F).writeString(module.filename, t);
   } catch (e) {}
 }
@@ -132,5 +132,7 @@ async function passage(base) {
   await v.loadHTML(page(d, (args.queryParameters || {}).offre)); await v.present(true); Script.complete();
 }
 let encours = null; module.exports.lancer = base => encours = encours || passage(base); // un seul passage, même lancé et importé à la fois
-if (direct) await module.exports.lancer(ADRESSE);
+if (direct) { // « await » n'existe pas dans un module : là, c'est le texte collé qui appelle lancer()
+  try { await (module.exports.lancer(ADRESSE)); } catch (e) { if (!(e instanceof ReferenceError && /await/.test(e.message))) throw e; }
+}
 // fin

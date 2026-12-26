@@ -11,7 +11,7 @@ export async function lancer(donnees, { famille, ecran = [393, 852], offre, disq
     ListWidget: class extends Pile { constructor() { super(); this.v = true; } }, FileManager: { local: () => ({ libraryDirectory: () => "/d", joinPath: (a, b) => a + "/" + b, readString: p => { if (!(p in disque)) throw Error("absent"); return disque[p]; }, writeString: (p, t) => { disque[p] = t; } }) },
     Request: class { constructor(u) { this.u = u; } async loadJSON() { if (!reseau) throw Error("hors ligne"); return JSON.parse(JSON.stringify(donnees)); } }, Notification: class { async schedule() { sortie.alertes.push({ titre: this.title, texte: this.body, lien: this.openURL }); } }, Safari: { open: u => sortie.ouverts.push(u) }, Script: { name: () => "Untitled Script", setWidget: w => { sortie.widget = w; }, complete: () => { sortie.fini = true; }, name: () => "Global Deal Hunter" },
     Alert: class { addAction() {} async present() { sortie.message = this.title; } }, WebView: class { async loadHTML(h) { sortie.html = h; } async present() { sortie.bloque = !this.shouldAllowRequest({ url: "https://exemple.fr/" }) && this.shouldAllowRequest({ url: "about:blank" }); } } };
-  await vm.runInNewContext("(async () => {" + code + "\n})()", g); await g.module.exports.lancer("https://exemple.fr/"); if (!sortie.fini) fautes.push("Script.complete() oublié"); return sortie;
+  vm.runInNewContext("(function () {" + code + "\n})()", g); await g.module.exports.lancer("https://exemple.fr/"); if (!sortie.fini) fautes.push("Script.complete() oublié"); return sortie;
 }
 const SIGNE = { "checkmark.seal.fill": "✓", "questionmark.circle.fill": "?", "xmark.circle.fill": "×", "chart.line.uptrend.xyaxis": "↗" };
 function html(x, sensV) {
