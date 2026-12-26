@@ -1,5 +1,6 @@
 // Global Deal Hunter : le widget sans Claude, pour l'app gratuite Scriptable.
 // Lit offres.json, réécrit matin et soir sur GitHub par veille.py. Rien d'autre n'est envoyé ni demandé.
+const NOM = "Global Deal Hunter", ADRESSE = "https://raw.githubusercontent.com/pedro432143219-prog/global-deal-hunter-public/main/autonome/";
 const NUIT = "#0E1420", PUITS = "#1B2536", OR = "#FFC938", ENCRE = "#17130A", BLANC = "#FFFFFF", GRIS = "#B9C4D6", MENTHE = "#8FE3B0", CORAIL = "#FFA394";
 const F = FileManager.local(), chemin = n => F.joinPath(F.libraryDirectory(), n), CACHE = chemin("gdh-offres.json"), VU = chemin("gdh-vu.json");
 const lire = (p, sinon) => { try { return JSON.parse(F.readString(p)); } catch (e) { return sinon; } };
@@ -114,10 +115,22 @@ ${b ? `<h2 class="titre">Bourse</h2><details id="bourse"${choix === "bourse" ? "
 <script>var x=document.querySelector("details[open]");if(x)x.scrollIntoView();document.querySelectorAll("details").forEach(function(a){a.addEventListener("toggle",function(){if(a.open)document.querySelectorAll("details[open]").forEach(function(b){if(b!==a)b.open=false})})})</script></html>`;
 }
 
-module.exports.lancer = async base => {
-  const d = await charger(base); if (d) await alerter(d);
+const direct = module.filename.split("/").pop() === Script.name() + ".js"; // choisi dans le réglage du widget, ou lancé par le texte collé (chargeur.js) ?
+async function actualiser(base) { // le script garde sa dernière version ; un texte incomplet ou abîmé est refusé
+  try {
+    const r = new Request(base + "widget.js"); r.timeoutInterval = 15; const t = await r.loadString();
+    if (!t.startsWith("// " + NOM) || !t.trimEnd().endsWith("// fin")) return;
+    try { new (Object.getPrototypeOf(async function () {}).constructor)(t); } catch (e) { if (e instanceof SyntaxError) return; }
+    (F.isFileStoredIniCloud(module.filename) ? FileManager.iCloud() : F).writeString(module.filename, t);
+  } catch (e) {}
+}
+async function passage(base) {
+  const [d] = await Promise.all([charger(base), direct ? actualiser(base) : null]); if (d) await alerter(d);
   if (config.runsInWidget || config.runsInAccessoryWidget) { Script.setWidget(dessiner(d, config.widgetFamily)); Script.complete(); return; }
   if (!d) { const a = new Alert(); a.title = "Pas encore d'offres"; a.message = "Vérifie ta connexion internet, puis réessaie."; a.addAction("OK"); await a.present(); Script.complete(); return; }
   const v = new WebView(); v.shouldAllowRequest = r => { if (!/^https?:/.test(r.url)) return true; Safari.open(r.url); return false; }; // les liens s'ouvrent dans Safari
   await v.loadHTML(page(d, (args.queryParameters || {}).offre)); await v.present(true); Script.complete();
-};
+}
+let encours = null; module.exports.lancer = base => encours = encours || passage(base); // un seul passage, même lancé et importé à la fois
+if (direct) await module.exports.lancer(ADRESSE);
+// fin

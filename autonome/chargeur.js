@@ -1,14 +1,11 @@
-// Global Deal Hunter : prend la dernière version du widget, puis l'affiche.
+// Global Deal Hunter : installe le widget, puis l'ouvre.
 const adresse = "https://raw.githubusercontent.com/pedro432143219-prog/global-deal-hunter-public/main/autonome/";
-let f = FileManager.local();
-const icloud = f.isFileStoredIniCloud(module.filename);
-if (icloud) f = FileManager.iCloud();
-const copie = f.joinPath(f.documentsDirectory(), "gdh-widget.js");
+const icloud = FileManager.local().isFileStoredIniCloud(module.filename);
+const f = icloud ? FileManager.iCloud() : FileManager.local();
+const copie = module.filename.replace(/[^/]+$/, "Global Deal Hunter.js");
 try {
-  const demande = new Request(adresse + "widget.js");
-  demande.timeoutInterval = 15;
-  const texte = await demande.loadString();
+  const texte = await new Request(adresse + "widget.js").loadString();
   if (texte.startsWith("// Global Deal Hunter")) f.writeString(copie, texte);
 } catch (erreur) {} // hors ligne : la copie gardée suffit
 if (icloud) await f.downloadFileFromiCloud(copie);
-await importModule("gdh-widget").lancer(adresse);
+await importModule("Global Deal Hunter").lancer(adresse);

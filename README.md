@@ -9,7 +9,7 @@ Une veille mondiale des bons plans, en français, qui tourne seule. Elle ne dema
 
 1. Installer [Scriptable](https://apps.apple.com/fr/app/scriptable/id1405459188), puis l'ouvrir et toucher **+**.
 2. Coller le texte de [`autonome/chargeur.js`](autonome/chargeur.js), puis toucher **▶** et accepter les notifications.
-3. Ajouter un widget Scriptable à l'écran d'accueil, le toucher longuement, puis **Modifier le widget** et choisir le script.
+3. Ajouter un widget Scriptable à l'écran d'accueil. Le toucher longuement, choisir **Modifier le widget**, puis **Script** et « Global Deal Hunter ».
 
 Le widget prend ensuite tout seul ses nouvelles versions et ses nouvelles offres.
 
@@ -25,7 +25,7 @@ Les textes sont de courts extraits des annonces, avec leur lien. La traduction e
 |---|---|
 | `autonome/offres.json` | Les offres, réécrites à chaque passage |
 | `autonome/veille.py` | La recherche : lecture, tri, contrôles, rédaction |
-| `autonome/widget.js`, `autonome/chargeur.js` | Le widget et sa fiche, puis le texte à coller dans Scriptable |
+| `autonome/widget.js`, `autonome/chargeur.js` | Le widget et sa fiche, puis le texte à coller une fois dans Scriptable : il installe le widget sous son nom |
 | `autonome/traducteur/` | La traduction : le moteur Bergamot de Firefox et les modèles de Mozilla (licence MPL 2.0), téléchargés et contrôlés par `installer.sh`, jamais gardés ici |
 | `autonome/essais.py`, `autonome/essai_widget.mjs`, `autonome/essai_chargeur.mjs` | Les contrôles |
 | `.github/workflows/veille.yml` | L'horaire |
@@ -35,5 +35,5 @@ python3 autonome/essais.py                                         # « Tout est
 sh autonome/traducteur/installer.sh                                # une fois, pour traduire
 python3 -I autonome/veille.py --profond 3 --sortie /tmp/o.json     # une vraie recherche
 node autonome/essai_widget.mjs autonome/offres.json /tmp/images    # dessine le widget et signale ce qui dépasse
-node autonome/essai_chargeur.mjs                                   # « Chargeur juste »
+node autonome/essai_chargeur.mjs                                   # « Installation juste »
 ```
