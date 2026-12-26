@@ -2,7 +2,7 @@
 """Global Deal Hunter, version autonome : aucune IA, aucun compte, aucune clé.
 Lit les communautés de bons plans de 6 pays, recoupe, vérifie, traduit et réécrit offres.json.
 Usage : python3 -I veille.py [--profond 3] [--cache pages.json] [--sortie offres.json]   (pages par rubrique ; pages gardées pour les essais)"""
-import html, json, math, os, re, statistics, subprocess as sp, sys, time, unicodedata
+import html, json, math, os, re, statistics, subprocess as sp, sys, time, traceback, unicodedata
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from email.utils import parsedate_to_datetime
@@ -285,6 +285,7 @@ def compagnie(p, textes):  # la compagnie que les annonces citent le plus
 def depart(p):  # les pays de départ d'un vol
     return list(dict.fromkeys(PAYS[w] for r in p if (m := re.search(VOL, net(r['titre']))) for w in re.findall(r'\w+', m[1] + ' ' + ' '.join(lieux(m[1]))) if w in PAYS))[:3]
 def morceaux(t): return [b.strip(' ,:.') for b in re.split(r'\s*\|\s*|\s+[–—-]\s+', t) if len(b) > 2] or [t]  # le titre entier est traduit, puis découpé : un mot seul se traduit mal
+def mal_notee(app): return bool(app.get('note')) and app['note'] < 3.5 and app.get('notes', 0) >= 20  # les notes de l'App Store l'emportent sur les votes des membres
 def rediger(c, vues, fr):
     chef, k, p, app, n = c['chef'], c['genre'], c['paquet'], c['app'], len(c['pays']); ns = len({r['site'] for r in p}); vol = compagnie(p, [vues.get(r['page'], {}).get('texte', '')[:1500] for r in p]) if k in ('voyage', 'erreur') else ''; c['pays'] = c['pays'] or depart(p); T = lambda l, t: t if l == 'fr' else fr.get((l, t), ''); v = [vues[r['page']] for r in p if r['page'] in vues]; offert, nomm = c['prix'] == 0, c['nom']; brut = '\n'.join([r['titre'] for r in p] + [x['texte'] for x in v])
     duree_ = 'à vie' if c['mois'] == 999 else '%d an%s' % (c['mois'] // 12, 's' if c['mois'] > 12 else '') if c['mois'] and c['mois'] % 12 == 0 else '%d mois' % c['mois'] if c['mois'] > 1 else ''
@@ -297,7 +298,7 @@ def rediger(c, vues, fr):
     if tv:  # un blog de voyages enjolive : on ne garde que les faits
         quand = next(filter(None, (periode(x['texte']) for x in v)), ''); resume = '%s à partir de %s €%s.%s' % ('Aller simple' if re.search(r'(?i)one[- ]way', chef['titre']) else 'Billet aller-retour' if re.search(r'(?i)round[- ]?trip|\breturn\b|both ways', brut) else 'Billet', ('%.2f' % c['prix']).rstrip('0').rstrip('.').replace('.', ','), ', avec ' + vol if vol else '', ' Dates : %s.' % quand if quand else ''); savoir = []
     fins = [f for f in [r['fin'] for r in p] + [x['fin'] for x in v] if f and f > NOW - JOUR] or [f for x in v if (f := fin_lue(x['texte']))]; fin = jour(min(fins)) if fins else ''; connu = bool({re.sub(r'[^a-z]', '', nu(r['vendeur'])) for r in p} & set(VENDEURS)) or any(re.search(r'(^|\.)(%s)\.' % '|'.join(VENDEURS), r['hote']) for r in p) or bool(vol)
-    actives = [x for x in v if x['ouverte'] and not x['fini'] and not x['douteux']]; ok = dict(active=bool(actives), pays=n > 1 or ns > 1, votes=c['chaud'] >= 1, vendeur=connu, prix=bool(c['normal']), lien=c['lien_ok'])
+    actives = [x for x in v if x['ouverte'] and not x['fini'] and not x['douteux']]; ok = dict(active=bool(actives), pays=n > 1 or ns > 1, votes=c['chaud'] >= 1 and not mal_notee(app), vendeur=connu, prix=bool(c['normal']), lien=c['lien_ok'])
     score = min(95, sum(dict(active=25, pays=20, votes=20, vendeur=15, prix=10, lien=10)[x] for x, y in ok.items() if y)); sure = ok['active'] and score >= 60 and (ok['pays'] or ok['votes'] and connu); risque = 3 if k == 'erreur' and not sure or not sure and not connu else 1 if sure and connu and k != 'erreur' else 2
     vie = c['mois'] == 999; dit = {t: lu(m, brut) for m, t in CONDITIONS}; titres = ' '.join(r['titre'] for r in p); cond = [t for t, x in dit.items() if x == 'oui' and not (t.startswith('Argent') and offert) and not (t.startswith('Se renouvelle') and (vie or k not in ('abo', 'ia')))]
     if re.search('(?i)' + NOUVEAU, brut): cond.insert(0, 'Réservé aux nouveaux clients' if re.search('(?i)' + NOUVEAU, titres) else 'Peut-être réservé aux nouveaux clients')
@@ -321,6 +322,16 @@ def bourse():  # l'action de Paris à 1 € ou moins qui bouge le plus : un fait
             m, c, d = re.search(r'href="(/cours/[^"]+)"[^>]*>(.*?)<', x), re.search(r'data-ist-last[^>]*>\s*([\d\s,]+)', x), re.search(r'([+-]\d+[,.]\d+)\s*%', net(x))
             if m and c and d and .01 < (cours := float(re.sub(r'\s', '', c[1]).replace(',', '.'))) <= 1: out.append(dict(nom=net(m[2]), cours=cours, variation=float(d[1].replace(',', '.')), lien='https://www.boursorama.com' + m[1], le=jour(NOW)))
     return max(out, key=lambda x: abs(x['variation']), default=None)
+
+# ---------- la pépite et les pannes
+def instant(t): return time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(t))
+def annoncer(bonnes, frais, ancien):  # une nouvelle offre exceptionnelle passe en premier pendant un jour ; une offre déjà montrée depuis 30 jours n'est jamais nouvelle
+    connues = {i: d for i, d in (ancien.get('connues') or {}).items() if d > jour(NOW - 30 * JOUR)}; connues.update({i: jour(NOW) for o in ancien.get('offres', []) for i in o['ids']})
+    neuves = [o for o in bonnes if ancien.get('offres') and not set(o['ids']) & set(connues) and set(o['ids']) & frais and (o['genre'] == 'erreur' or o['statut'] == 'confirmee' and ((o['normal'] or 0) - (o['prix'] or 0) >= 50 or o['score'] >= 90))]
+    neuve = min(neuves, key=lambda o: o['genre'] != 'erreur', default=None)  # une erreur de prix ne dure pas : elle passe d'abord
+    encore = next((o for o in bonnes if ancien.get('pepite') in o['ids']), None) if (ancien.get('pepite_le') or '') > instant(NOW - JOUR) else None
+    return dict(pepite=(neuve or encore or {}).get('id'), pepite_le=instant(NOW) if neuve else ancien['pepite_le'] if encore else None, connues=connues)
+def en_panne(ancien): return ancien.get('at', '') < instant(NOW - 2 * JOUR)  # un passage manqué n'est pas une panne
 
 def main():
     fichier = OPT.get('--sortie', ICI + 'offres.json'); ancien = json.load(open(fichier, encoding='utf8')) if os.path.exists(fichier) else {}; avant = ancien.get('offres', [])
@@ -378,13 +389,18 @@ def main():
     for o in list({o['genre']: o for o in rang[::-1] if o['genre'] != 'loisir'}.values()) + rang:  # la meilleure de chaque domaine, puis les plus fortes
         if o not in bonnes and par[o['genre']] < 3 and len(bonnes) < 9: bonnes.append(o); par[o['genre']] += 1
     bonnes.sort(key=rang.index)
-    frais = {r['id'] for c in pris for r in c['paquet'] if (r['le'] or NOW) > NOW - 4 * JOUR}; neuves = [o for o in bonnes if not set(o['ids']) & set(connus) and set(o['ids']) & frais and (o['genre'] == 'erreur' or o['statut'] == 'confirmee' and ((o['normal'] or 0) - (o['prix'] or 0) >= 50 or o['score'] >= 90))]
-    out = dict(at=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(NOW)), sites=vifs, lues=len(rows), pepite=neuves[0]['id'] if neuves and avant else None, offres=bonnes + finies[:3], bourse=bourse() or ancien.get('bourse'))
+    frais = {r['id'] for c in pris for r in c['paquet'] if (r['le'] or NOW) > NOW - 4 * JOUR}
+    out = dict(at=instant(NOW), sites=vifs, prevus=len({x[0] for x in SITES.values()} | set(BLOGS.values())) + 1, lues=len(rows), **annoncer(bonnes, frais, ancien), offres=bonnes + finies[:3], bourse=bourse() or ancien.get('bourse'))
     if not bonnes: sys.exit('Aucune offre assez forte : rien n\'est changé')
     json.dump(out, open(fichier, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     for o in out['offres']: print(o['score'], o['statut'], o['genre'], '|', o['titre'], '|', o['prix'], '/', o['normal'], '|', ', '.join(o['pays']), '| fin', o['fin'])
-    print('Nouvelle pépite :' if out['pepite'] else 'Rien de nouveau', (neuves[0]['titre'] if out['pepite'] else ''))
+    print('Pépite annoncée le %s : %s' % (out['pepite_le'], next(o['titre'] for o in bonnes if o['id'] == out['pepite'])) if out['pepite'] else 'Rien de nouveau')
 if __name__ == '__main__':
     try: main()
+    except (Exception, SystemExit) as e:  # GitHub ne signale un échec que si les offres datent de plus de deux jours
+        if not isinstance(e, SystemExit): traceback.print_exc()
+        try: grave = en_panne(json.load(open(OPT.get('--sortie', ICI + 'offres.json'), encoding='utf8')))
+        except (OSError, ValueError): grave = True
+        print('::%s::%s' % ('error' if grave else 'warning', e or 'Passage manqué')); sys.exit(int(grave))
     finally:
         if CACHE: json.dump(PAGES, open(CACHE, 'w', encoding='utf8'))

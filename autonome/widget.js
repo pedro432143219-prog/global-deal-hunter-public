@@ -1,6 +1,6 @@
 // Global Deal Hunter : le widget sans Claude, pour l'app gratuite Scriptable.
-// Lit offres.json, réécrit matin et soir sur GitHub par veille.py. Rien d'autre n'est envoyé ni demandé.
-const NOM = "Global Deal Hunter", ADRESSE = "https://raw.githubusercontent.com/pedro432143219-prog/global-deal-hunter-public/main/autonome/";
+// Lit offres.json, réécrit quatre fois par jour sur GitHub par veille.py. Rien d'autre n'est envoyé ni demandé.
+const NOM = "Global Deal Hunter", ADRESSE = "https://raw.githubusercontent.com/pedro432143219-prog/global-deal-hunter-public/main/autonome/", AIDE = "https://github.com/pedro432143219-prog/global-deal-hunter-public#si-les-offres-ne-se-renouvellent-plus";
 const NUIT = "#0E1420", PUITS = "#1B2536", OR = "#FFC938", ENCRE = "#17130A", BLANC = "#FFFFFF", GRIS = "#B9C4D6", MENTHE = "#8FE3B0", CORAIL = "#FFA394";
 const F = FileManager.local(), chemin = n => F.joinPath(F.libraryDirectory(), n), CACHE = chemin("gdh-offres.json"), VU = chemin("gdh-vu.json");
 const lire = (p, sinon) => { try { return JSON.parse(F.readString(p)); } catch (e) { return sinon; } };
@@ -15,7 +15,7 @@ const RISQUE = ["", ["faible", "Vendeur connu et offre bien recoupée."], ["moye
 async function charger(base) {
   try {
     const r = new Request(base + "offres.json?t=" + Math.floor(Date.now() / 600000)); r.timeoutInterval = 15;
-    const d = await r.loadJSON(); if (Array.isArray(d.offres) && d.offres.length) { F.writeString(CACHE, JSON.stringify(d)); return d; }
+    const d = await r.loadJSON(); if (Array.isArray(d.offres) && d.offres.length) { F.writeString(CACHE, JSON.stringify(d)); d.enLigne = true; return d; }
   } catch (e) {}
   return lire(CACHE, null);
 }
@@ -30,14 +30,16 @@ function fraicheur(at) {
 }
 const adresse = o => { const u = URLScheme.forRunningScript(); return u + (u.includes("?") ? "&" : "?") + "offre=" + encodeURIComponent(o ? o.id : ""); };
 
-// ---------- l'alerte : une seule par pépite
+// ---------- l'alerte : une seule par pépite, une seule si la recherche s'arrête
+const arretee = d => !!d.enLigne && Date.now() - new Date(d.at) > 3 * 864e5; // hors ligne, on ne sait pas
 async function alerter(d) {
-  const vu = lire(VU, null), o = d.offres.find(x => x.id === d.pepite && !x.fini), n = new Notification(); n.sound = "default"; n.openURL = adresse(o);
+  const vu = lire(VU, null), o = d.offres.find(x => x.id === d.pepite && !x.fini), n = new Notification(), arret = arretee(d); n.sound = "default"; n.openURL = adresse(o);
   if (!vu) { // première fois : montre que les alertes marchent (l'iPhone demande alors son accord)
     if (!config.runsInApp) return;
     n.title = "Global Deal Hunter"; n.body = "Les alertes sont activées. Tu seras prévenu dès qu'une offre exceptionnelle apparaît.";
-  } else { if (!o || vu.pepite === o.id) return; n.title = "Pépite : " + o.titre; n.body = [rond(o.prix) + (o.normal ? " au lieu de " + env(o) + rond(o.normal) : ""), "fiabilité " + o.score + "/100", o.fin && "jusqu'au " + jour(o.fin)].filter(Boolean).join(" · "); }
-  try { await n.schedule(); F.writeString(VU, JSON.stringify({ pepite: d.pepite || "" })); } catch (e) {}
+  } else if (arret) { if (vu.arret === d.at) return; n.title = "Global Deal Hunter"; n.body = "Aucune nouvelle offre depuis 3 jours : la recherche automatique s'est arrêtée. Touche ici pour la relancer."; n.openURL = AIDE;
+  } else { if (!o || o.ids.includes(vu.pepite)) return; n.title = "Pépite : " + o.titre; n.body = [rond(o.prix) + (o.normal ? " au lieu de " + env(o) + rond(o.normal) : ""), "fiabilité " + o.score + "/100", o.fin && "jusqu'au " + jour(o.fin)].filter(Boolean).join(" · "); }
+  try { await n.schedule(); F.writeString(VU, JSON.stringify({ pepite: arret && vu ? vu.pepite : d.pepite || "", arret: arret ? d.at : "" })); } catch (e) {}
 }
 
 // ---------- le widget
@@ -64,7 +66,7 @@ function dessiner(d, famille) {
   const w = new ListWidget(); w.backgroundColor = C(NUIT); w.refreshAfterDate = new Date(Date.now() + 36e5); w.url = adresse();
   if (!d) { w.setPadding(16, 16, 16, 16); texte(w, "Global Deal Hunter", 14, OR, true); w.addSpacer(6); texte(w, "Pas encore d'offres. Vérifie ta connexion, puis touche ici.", 13, BLANC, false, 4); w.addSpacer(); return w; }
   const { vives, finies } = trier(d), heure = Math.floor(Date.now() / 36e5), toutes = [...vives, ...finies], [hp, hg] = hauteur();
-  const frais = d.pepite && vives[0] && vives[0].id === d.pepite && Date.now() - new Date(d.at) < 864e5, o = vives.length ? vives[frais ? 0 : heure % vives.length] : toutes[0];
+  const frais = d.pepite && vives[0] && vives[0].id === d.pepite && Date.now() - new Date(d.pepite_le || d.at) < 864e5, o = vives.length ? vives[frais ? 0 : heure % vives.length] : toutes[0];
   if (famille === "accessoryInline") { w.addText(rond(o.prix) + " · " + o.titre); w.url = adresse(o); return w; }
   if (famille === "accessoryCircular") { w.addAccessoryWidgetBackground = true; for (const [t, n, g] of [[String(vives.length), 22, true], ["offres", 11, false]]) { const r = w.addStack(); r.addSpacer(); texte(r, t, n, BLANC, g); r.addSpacer(); } return w; }
   if (famille === "accessoryRectangular") { texte(w, o.titre, 14, BLANC, true, 2); texte(w, rond(o.prix) + (o.normal ? " au lieu de " + env(o) + rond(o.normal) : "") + " · " + o.score + "/100", 12, BLANC); w.url = adresse(o); return w; }
@@ -95,7 +97,7 @@ ${o.fini ? "" : bouton(cible, o.genre === "appli" && /apps\.apple\.com/.test(o.l
 ${bloc("Conditions", liste(cond, "tirets") + o.savoir.map(x => `<blockquote>${e(x)}<cite>Extrait de l'annonce${o.traduit ? ", traduit" : ""}</cite></blockquote>`).join("") || "<p>Aucune condition particulière repérée dans l'annonce.</p>")}
 <div class="deux">${bloc("Points positifs", liste(o.plus.map(e), "plus"))}${bloc("Points négatifs", liste(o.moins.map(e), "moins"))}</div>
 ${bloc("Avis des utilisateurs", o.avis.map(a => `<blockquote>${e(a.texte)}<cite>${e(a.qui)}${a.date ? ", " + jour(a.date) + " " + a.date.slice(0, 4) : ""}${a.vo ? ", traduit" : ""}</cite>${a.vo ? `<small lang="en">${e(a.vo)}</small>` : ""}</blockquote>`).join("") + (o.app && o.app.note ? `<p>${String(o.app.note).replace(".", ",")}/5 sur l'App Store, ${e(o.app.notes.toLocaleString("fr-FR"))} notes.</p>` : "") + (votes.length ? `<p class="votes">${votes.join("<br>")}</p>` : "") || "<p>Pas encore d'avis publié.</p>")}
-${bloc("Fiabilité : " + o.score + " sur 100", `<div class="jauge"><span style="width:${o.score}%"></span></div>` + liste([[k.active, "Annonce ouverte et active"], [k.pays, "Vue dans plusieurs pays ou sites"], [k.votes, "Très bien notée par la communauté"], [k.vendeur, "Vendeur connu"], [k.prix, "Prix normal indiqué"], [k.lien, "Lien ouvert et vérifié"]].map(([x, t]) => `<span class="${x ? "oui" : "non"}">${x ? "✓" : "✕"}</span> ${t}`), "controles"))}
+${bloc("Fiabilité : " + o.score + " sur 100", `<div class="jauge"><span style="width:${o.score}%"></span></div>` + liste([[k.active, "Annonce ouverte et active"], [k.pays, "Vue dans plusieurs pays ou sites"], [k.votes, "Très bien notée par les utilisateurs"], [k.vendeur, "Vendeur connu"], [k.prix, "Prix normal indiqué"], [k.lien, "Lien ouvert et vérifié"]].map(([x, t]) => `<span class="${x ? "oui" : "non"}">${x ? "✓" : "✕"}</span> ${t}`), "controles"))}
 ${bloc("Risque " + RISQUE[o.risque][0], `<p>${e(RISQUE[o.risque][1])}</p>`)}
 <p class="pied">Annonce rouverte et vérifiée le ${jour(o.vu)}</p></details>`;
 }
@@ -108,10 +110,10 @@ details{background:${PUITS};border-radius:20px;margin:0 0 12px;padding:14px;over
 section{margin-top:22px}h3{font-size:15px;color:${OR};margin-bottom:8px}ul{list-style:none;padding:0}li{padding-left:20px;position:relative;margin-bottom:6px;font-size:16px}.tirets li:before{content:"–";position:absolute;left:4px;color:${GRIS}}.plus li:before{content:"+";position:absolute;left:2px;color:${MENTHE};font-weight:700}.moins li:before{content:"−";position:absolute;left:2px;color:${CORAIL};font-weight:700}.deux{display:flex;gap:16px}.deux section{flex:1;min-width:0}
 blockquote{font-size:16px;margin:0 0 12px;padding-left:12px;border-left:3px solid #3A4B66}cite{display:block;font-style:normal;font-size:13px;color:${GRIS};margin-top:3px}blockquote small{display:block;color:${GRIS};font-size:13px;line-height:1.35;margin-top:3px;font-style:italic}.votes a,.maj a{color:${GRIS}}.votes{font-size:15px;line-height:1.7}.jauge{height:8px;border-radius:4px;background:#2C3B52;overflow:hidden;margin:2px 0 12px}.jauge span{display:block;height:100%;border-radius:4px;background:${MENTHE}}.non_verifiee .jauge span{background:${OR}}.controles li{padding:0;font-size:15px}.oui{color:${MENTHE};font-weight:700}.non{color:${CORAIL};font-weight:700}.pied{color:${GRIS};font-size:14px;margin-top:20px}.titre{font-size:20px;margin:28px 0 12px}.note{color:${GRIS};font-size:13px;margin-top:24px}
 @media(max-width:350px){.deux{display:block}.talon{flex-basis:84px}}</style>
-<h1>Global Deal Hunter</h1><p class="maj${f.vieux ? " vieux" : ""}">${vives.length} offre${vives.length > 1 ? "s" : ""}, mises à jour ${f.mot}</p>
+<h1>Global Deal Hunter</h1><p class="maj${f.vieux ? " vieux" : ""}">${vives.length} offre${vives.length > 1 ? "s" : ""}, mises à jour ${f.mot}</p>${arretee(d) ? `<p class="maj"><a href="${AIDE}">La recherche automatique s'est arrêtée. Voir comment la relancer</a></p>` : ""}
 ${vives.map(o => carte(o, o.id === choix)).join("")}${finies.length ? `<h2 class="titre">Expirées</h2>${finies.map(o => carte(o, o.id === choix)).join("")}` : ""}
 ${b ? `<h2 class="titre">Bourse</h2><details id="bourse"${choix === "bourse" ? " open" : ""}><summary><div class="talon"><b>${euro(b.cours)}</b><small>${pourcent(b.variation)}</small></div><div class="tete"><h2>${e(b.nom)}</h2><p>L'action à moins de 1 € qui bouge le plus à Paris</p></div></summary><p class="resume">Tu peux perdre toute ta mise. C'est une information, pas un conseil.</p>${bouton(b.lien, "Voir le cours")}<p class="pied">Cours lu le ${jour(b.le)} sur Boursorama.</p></details>` : ""}
-<p class="note">${e(d.lues.toLocaleString("fr-FR"))} annonces lues sur ${d.sites.length} sites : ${e(d.sites.join(", "))}. Aucune intelligence artificielle : le tri suit des règles fixes et le score additionne les 6 contrôles affichés. Les textes étrangers sont traduits automatiquement.</p>
+<p class="note">${e(d.lues.toLocaleString("fr-FR"))} annonces lues sur ${d.sites.length} site${d.sites.length > 1 ? "s" : ""}${d.prevus > d.sites.length ? " (sur " + d.prevus + ")" : ""} : ${e(d.sites.join(", "))}. Aucune intelligence artificielle : le tri suit des règles fixes et le score additionne les 6 contrôles affichés. Les textes étrangers sont traduits automatiquement.</p>
 <script>var x=document.querySelector("details[open]");if(x)x.scrollIntoView();document.querySelectorAll("details").forEach(function(a){a.addEventListener("toggle",function(){if(a.open)document.querySelectorAll("details[open]").forEach(function(b){if(b!==a)b.open=false})})})</script></html>`;
 }
 

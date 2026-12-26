@@ -2,7 +2,7 @@
 
 Une veille mondiale des bons plans, en français, qui tourne seule. Elle ne demande ni clé, ni compte, ni abonnement.
 
-- **La recherche** : GitHub lance `autonome/veille.py` matin et soir, vers 6 h 23 et 17 h 37 (heure de Paris), avec parfois du retard. Le programme lit 11 sites de bons plans, garde les offres fortes des 30 derniers jours, rouvre leurs pages, traduit et réécrit `autonome/offres.json`.
+- **La recherche** : GitHub lance `autonome/veille.py` quatre fois par jour, vers 6 h 23, 12 h 13, 17 h 37 et 21 h 13 (heure de Paris), avec parfois du retard. Le programme lit 11 sites de bons plans, garde les offres fortes des 30 derniers jours, rouvre leurs pages, traduit et réécrit `autonome/offres.json`.
 - **Le widget** : l'app gratuite [Scriptable](https://apps.apple.com/fr/app/scriptable/id1405459188) l'affiche sur l'iPhone. Un appui ouvre la fiche complète d'une offre. Une notification signale chaque nouvelle offre exceptionnelle.
 
 ## Installer le widget
@@ -15,9 +15,20 @@ Le widget prend ensuite tout seul ses nouvelles versions et ses nouvelles offres
 
 ## Comment une offre est notée
 
-Aucune intelligence artificielle : des règles fixes choisissent les offres. Le score sur 100 additionne six contrôles : annonce active (25), vue dans plusieurs pays ou sites (20), très bien notée (20), vendeur connu (15), prix normal indiqué (10), lien ouvert (10). Il s'arrête à 95. Si moins de quatre sites répondent, rien n'est changé.
+Aucune intelligence artificielle : des règles fixes choisissent les offres. Le score sur 100 additionne six contrôles : annonce active (25), vue dans plusieurs pays ou sites (20), très bien notée par les utilisateurs (20), vendeur connu (15), prix normal indiqué (10), lien ouvert (10). Il s'arrête à 95. « Très bien notée » s'appuie sur les votes des membres ; une app sous 3,5/5 sur l'App Store perd ces points. Le texte des commentaires est montré, mais il ne compte pas : des règles fixes le comprennent mal. Si moins de quatre sites répondent, rien n'est changé.
 
 Les textes sont de courts extraits des annonces, avec leur lien. La traduction est automatique : l'annonce d'origine fait foi. La ligne « Bourse » est une information, pas un conseil.
+
+## Si les offres ne se renouvellent plus
+
+Il n'y a rien à surveiller : l'iPhone prévient si la recherche est arrêtée depuis 3 jours. Dans ce cas :
+
+1. Ouvrir la page [Veille des bons plans](https://github.com/pedro432143219-prog/global-deal-hunter-public/actions/workflows/veille.yml), connecté au compte GitHub de ce projet.
+2. Si un bandeau dit que la veille est désactivée, toucher **Enable workflow**.
+3. Toucher **Run workflow**, puis le bouton vert. Les offres reviennent en quelques minutes.
+4. Si une croix rouge s'affiche, un site a sans doute changé ses pages. Toute personne qui programme peut corriger `autonome/veille.py` : les contrôles ci-dessous disent si tout est juste.
+
+Un site illisible est ignoré, et la recherche continue avec les autres. Un passage manqué est sans effet : le suivant le remplace.
 
 ## Fichiers
 
