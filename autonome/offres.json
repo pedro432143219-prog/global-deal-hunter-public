@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T12:19:55Z",
+ "at": "2026-12-26T13:34:56Z",
  "sites": [
   "Chollometro",
   "Dealabs",
@@ -12,8 +12,30 @@
   "Techno360",
   "Travel-Dealz"
  ],
- "lues": 963,
+ "prevus": 11,
+ "lues": 956,
  "pepite": null,
+ "pepite_le": null,
+ "connues": {
+  "Chollometro:2121522": "2026-12-26",
+  "Promodescuentos:1219766": "2026-12-26",
+  "Chollometro:2108102": "2026-12-26",
+  "Dealabs:3481300": "2026-12-26",
+  "OzBargain:988204": "2026-12-26",
+  "Promodescuentos:1217272": "2026-12-26",
+  "Chollometro:2120627": "2026-12-26",
+  "Promodescuentos:1219620": "2026-12-26",
+  "Dealabs:3483283": "2026-12-26",
+  "Mydealz:2898467": "2026-12-26",
+  "Promodescuentos:1220506": "2026-12-26",
+  "Mydealz:2898191": "2026-12-26",
+  "Fly4free:flights-from-europe-to-bangkok-e538": "2026-12-26",
+  "Fly4free:flights-from-vienna-to-bangkok-e478": "2026-12-26",
+  "TravelFree:cheap-flights-vienna-bangkok": "2026-12-26",
+  "Dealabs:3491770": "2026-12-26",
+  "Fly4free:flights-from-europe-to-seychelles-e486": "2026-12-26",
+  "Secret Flying:madrid-spain-to-the-seychelles-for-only-e471-roundtrip": "2026-12-26"
+ },
  "offres": [
   {
    "id": "Chollometro:2121522",
