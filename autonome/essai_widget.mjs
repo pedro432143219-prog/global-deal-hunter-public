@@ -14,25 +14,35 @@ export async function lancer(donnees, { famille, ecran = [393, 852], offre, disq
   vm.runInNewContext("(function () {" + code + "\n})()", g); await g.module.exports.lancer("https://exemple.fr/"); if (!sortie.fini) fautes.push("Script.complete() oublié"); return sortie;
 }
 const SIGNE = { "checkmark.seal.fill": "✓", "questionmark.circle.fill": "?", "xmark.circle.fill": "×", "chart.line.uptrend.xyaxis": "↗" };
-function html(x, sensV) {
+export function html(x, sensV) {
   if ("t" in x) return `<div class="t" data-l="${x.lineLimit || 9}" data-m="${x.minimumScaleFactor || 1}" style="font:${x.font?.b || 400} ${x.font?.n || 16}px/1.2 Inter,'Liberation Sans',sans-serif;color:${x.textColor?.hex || "#fff"}">${echap(x.t)}</div>`;
   if ("i" in x) return `<div style="flex:none;width:${x.imageSize.w}px;height:${x.imageSize.h}px;border-radius:50%;background:${x.tintColor.hex};color:#0E1420;font:700 ${x.imageSize.h * .8}px/${x.imageSize.h}px sans-serif;text-align:center">${SIGNE[x.i] || "•"}</div>`;
   if ("s" in x) return `<div style="flex:${x.s === null ? "1 0 0" : "none"};${sensV ? "height" : "width"}:${x.s === null ? 0 : x.s}px"></div>`;
-  const souple = x.k.some(k => k.s === null || (k instanceof Pile && !k.size && k.k.some(q => q.s === null))), taille = x.size ? `flex:none;width:${x.size.w}px;height:${x.size.h}px;` : sensV ? "width:100%;" : `flex:${souple ? "1 1 auto" : "0 1 auto"};`;
+  const aLarge = x.size?.w > 0, aHaute = x.size?.h > 0; // 0 : l'app choisit
+  const souple = x.k.some(k => k.s === null || (k instanceof Pile && !(k.size?.w > 0) && k.k.some(q => q.s === null))), taille = (aLarge ? `flex:none;width:${x.size.w}px;` : sensV ? "flex:none;width:100%;" : `flex:${souple ? "1 1 auto" : "0 1 auto"};`) + (aHaute ? `height:${x.size.h}px;` : "");
   return `<div style="display:flex;min-width:0;box-sizing:border-box;flex-direction:${x.v ? "column" : "row"};align-items:${x.v ? "stretch" : x.c ? "center" : "flex-start"};${taille}border-radius:${x.cornerRadius || 0}px;background:${x.backgroundColor?.hex || "none"};overflow:hidden">${x.k.map(k => html(k, x.v)).join("")}</div>`;
+}
+// l'iPhone rapetisse un texte dont la hauteur n'est pas réservée (vu sur un vrai iPhone) : chaque texte est dans une pile de hauteur fixe, assez haute
+function hauteurs(x, libre, nom) {
+  if ("t" in x) { if (libre === null) fautes.push("hauteur non réservée (" + nom + ") : " + x.t); return (x.lineLimit || 1) * 1.195 * (x.font?.n || 16); }
+  if ("i" in x) return x.imageSize.h; if ("s" in x) return x.s || 0;
+  const fixe = x.size?.h > 0 ? x.size.h : null, k = x.k.map(y => "s" in y && !x.v ? 0 : hauteurs(y, fixe ?? libre, nom)), besoin = x.v ? k.reduce((a, b) => a + b, 0) : Math.max(0, ...k);
+  if (fixe && besoin > fixe + .3) fautes.push(`hauteur trop juste (${nom}) : ${besoin.toFixed(1)} points pour ${fixe}`); return fixe ?? besoin;
 }
 if (process.argv[1] === import.meta.filename) {
   const nav = await chromium.launch(), p = await nav.newPage({ viewport: { width: 1180, height: 1300 }, deviceScaleFactor: 2 }), t0 = Date.parse(donnees.at) + 36e5;
-  const tailles = { "iPhone 16": [[393, 852], { small: [158, 158], medium: [338, 158], large: [338, 354], accessoryRectangular: [160, 72], accessoryCircular: [72, 72] }], "iPhone SE": [[375, 667], { small: [148, 148], medium: [321, 148], large: [321, 324] }], "iPhone Pro Max": [[430, 932], { small: [170, 170], medium: [364, 170], large: [364, 382] }] };
+  const tailles = { "iPhone 16": [[393, 852], { small: [158, 158], medium: [338, 158], large: [338, 354], accessoryRectangular: [160, 72], accessoryCircular: [72, 72] }], "iPhone SE": [[375, 667], { small: [148, 148], medium: [321, 148], large: [321, 324] }], "iPhone Plus": [[430, 932], { small: [170, 170], medium: [364, 170], large: [364, 382] }], "iPhone Pro Max": [[440, 956], { small: [176, 176], medium: [377, 176], large: [377, 394] }] };
   let corps = "";
   for (const [nom, [ecran, fs_]] of Object.entries(tailles)) { corps += `<h4>${nom}</h4><div style="display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start">`;
-    for (const [famille, [l, h]] of Object.entries(fs_)) for (const dh of famille === "small" ? [0, 1, 2, 3] : famille === "medium" ? [0, 1] : [0]) {
-      const { widget: w } = await lancer(donnees, { famille, ecran, maintenant: t0 + dh * 36e5 }), q = w.p || [0, 0, 0, 0]; if (!w.url) fautes.push(nom + " " + famille + " sans lien");
+    for (const [famille, [l, h]] of Object.entries(fs_)) for (const dh of famille === "small" ? [0, 1, 2, 3] : famille === "medium" ? [0, 1, 2] : [0]) {
+      const { widget: w } = await lancer(donnees, { famille, ecran, maintenant: t0 + dh * 36e5 }), q = w.p || [0, 0, 0, 0]; if (!w.url) fautes.push(nom + " " + famille + " sans lien"); w.k.forEach(k => hauteurs(k, null, nom + " " + famille));
       corps += `<div class="w" data-n="${nom} ${famille} ${dh}" style="width:${l}px;height:${h}px;background:${w.backgroundColor?.hex || "#333"};border-radius:${famille.startsWith("acc") ? 12 : 22}px;padding:${q.map(x => x + "px").join(" ")}"><div class="c">${w.k.map(k => html(k, true)).join("")}</div></div>`; }
     corps += "</div>"; }
   await p.setContent(`<style>body{background:#7d8796;font:14px sans-serif;margin:16px}h4{margin:14px 0 8px}.w{box-sizing:border-box;overflow:hidden}.c{display:flex;flex-direction:column;height:100%;min-width:0}.t{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden;min-width:0;word-break:break-word}</style>${corps}`);
   fautes.push(...await p.evaluate(() => { const f = []; for (const t of document.querySelectorAll(".t")) { const l = +t.dataset.l, m = +t.dataset.m, n = parseFloat(t.style.fontSize); if (l === 1) t.style.whiteSpace = "nowrap"; let k = 1; const trop = () => l === 1 ? t.scrollWidth > t.clientWidth + 1 : t.scrollHeight > l * 1.2 * n * k + 2;
-      while (trop() && k > m) { k -= .05; t.style.fontSize = n * k + "px"; } if (trop()) { if (l === 1) { t.style.display = "block"; t.style.textOverflow = "ellipsis"; } else t.style.webkitLineClamp = l; f.push("coupé (" + t.closest(".w").dataset.n + ") : " + t.textContent); } }
+      while (trop() && k > m) { k -= .02; t.style.fontSize = n * k + "px"; } if (k < .78) f.push("petit (" + t.closest(".w").dataset.n + ", " + k.toFixed(2) + ") : " + t.textContent); if (trop()) { if (l === 1) { t.style.display = "block"; t.style.textOverflow = "ellipsis"; } else t.style.webkitLineClamp = l; f.push("coupé (" + t.closest(".w").dataset.n + ") : " + t.textContent); } }
+    const cadre = x => x.getBoundingClientRect(), milieu = r => (r.top + r.bottom) / 2; // deux textes voisins ne se touchent pas
+    for (const w of document.querySelectorAll(".w")) for (const a of w.querySelectorAll(".t")) for (const b of w.querySelectorAll(".t")) { const r = cadre(a), q = cadre(b); if (a !== b && q.left > r.left + 2 && Math.abs(milieu(r) - milieu(q)) < 5 && q.left - r.right < 6) f.push("trop proches (" + w.dataset.n + ") : " + a.textContent + " | " + b.textContent); }
     for (const w of document.querySelectorAll(".w")) { const c = w.firstChild; if (c.scrollHeight > c.clientHeight + 1) f.push("dépasse de " + (c.scrollHeight - c.clientHeight) + " points : " + w.dataset.n); } return f; }));
   await p.screenshot({ path: dir + "/widgets.png", fullPage: true });
   const premier = donnees.offres[0].id, vu = await lancer(donnees, { offre: premier, maintenant: t0 }); if (!vu.bloque) fautes.push("les liens ne sortent pas vers Safari"); fs.writeFileSync(dir + "/fiche.html", vu.html);

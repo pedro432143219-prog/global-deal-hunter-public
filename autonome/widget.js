@@ -44,40 +44,47 @@ async function alerter(d) {
 
 // ---------- le widget
 const C = (h, a = 1) => new Color(h, a);
-function texte(s, t, taille, couleur, gras, lignes = 1) { const x = s.addText(t); x.font = gras ? Font.boldSystemFont(taille) : Font.systemFont(taille); x.textColor = C(couleur); x.lineLimit = lignes; x.minimumScaleFactor = 0.75; return x; }
+let mini = 0.75; // un texte trop long rapetisse jusque-là ; presque pas sur un grand iPhone, où il y a la place
+const haute = (s, h) => { s.size = new Size(0, h); s.centerAlignContent(); return s; }; // sans hauteur réservée, l'iPhone rapetisse tous les textes
+function texte(s, t, taille, couleur, gras, lignes = 1) { const x = s.addText(t); x.font = gras ? Font.boldSystemFont(taille) : Font.systemFont(taille); x.textColor = C(couleur); x.lineLimit = lignes; x.minimumScaleFactor = mini; return x; }
 function signe(s, nom, taille, couleur) { const i = s.addImage(SFSymbol.named(nom).image); i.imageSize = new Size(taille, taille); i.tintColor = C(couleur); return i; }
 function talon(s, o, l, h, taille, bas) { // le ticket doré qui porte le prix
   const t = s.addStack(); t.layoutVertically(); t.size = new Size(l, h); t.cornerRadius = Math.min(16, h / 3); t.backgroundColor = C(o.fini ? PUITS : OR); t.addSpacer();
-  for (const [m, n, g] of [[rond(o.prix), taille, true], bas && o.normal ? ["au lieu de " + env(o) + rond(o.normal), 11, false] : null].filter(Boolean)) { const r = t.addStack(); r.addSpacer(); texte(r, m, n, o.fini ? GRIS : ENCRE, g); r.addSpacer(); }
+  for (const [m, n, g] of [[rond(o.prix), taille, true], bas && o.normal ? ["au lieu de " + env(o) + rond(o.normal), 11, false] : null].filter(Boolean)) { const r = t.addStack(); r.addSpacer(); texte(r, m, n, o.fini ? GRIS : ENCRE, g).minimumScaleFactor = 0.6; r.addSpacer(); }
   t.addSpacer();
 }
 const suite = (o, long) => o.fini ? "Expirée" : o.statut === "confirmee" ? o.score + "/100" + (o.fin ? " · jusqu'au " + jour(o.fin) : long ? " · fin non annoncée" : "") : (long ? "Non vérifiée · " : "À vérifier · ") + o.score + "/100";
 function etat(s, o, taille, long) { const m = s.addStack(); m.centerAlignContent(); const e = ETAT[o.statut]; signe(m, e.signe, taille + 1, e.teinte); m.addSpacer(4); texte(m, suite(o, long), taille, GRIS); }
-function rangee(w, o, h) {
-  const r = w.addStack(); r.centerAlignContent(); r.url = adresse(o); talon(r, o, 66, h, 15); r.addSpacer(10);
-  const c = r.addStack(); c.layoutVertically(); texte(c, o.titre, 14, o.fini ? GRIS : BLANC, true); c.addSpacer(1); etat(c, o, 11.5, true); r.addSpacer();
+const economie = o => !o.fini && o.normal > o.prix ? "−" + rond(o.normal - o.prix) : "";
+const chez = o => { const v = o.vendeur || ""; return v.includes(".") || v.length + o.titre.length > 34 || o.fini || o.titre.toLowerCase().includes(v.toLowerCase()) ? "" : v; };
+const ou = (o, large) => { const p = o.pays, t = p.join(", "); return p.length < 2 || t.length <= (large ? 19 : 10) ? t : p.includes("France") ? "France +" + (large ? "\u00A0" + (p.length - 1) + "\u00A0pays" : p.length - 1) : p.length + " pays"; };
+function rangee(w, o, h, large) { // le prix, l'offre, et à droite ce qu'on gagne (sinon chez qui) puis le pays
+  const r = haute(w.addStack(), h); r.url = adresse(o); talon(r, o, 66, h, 15); r.addSpacer(10);
+  const c = r.addStack(); c.layoutVertically(); const a = haute(c.addStack(), 17); c.addSpacer(Math.min(3, h - 31)); const b = haute(c.addStack(), 14), gain = economie(o), qui = large ? chez(o) : "";
+  texte(a, o.titre, 14, o.fini ? GRIS : BLANC, true).minimumScaleFactor = o.titre.length > 34 ? 0.75 : mini; a.addSpacer(); a.addSpacer(8); if (gain) texte(a, gain, 14, MENTHE, true); else if (qui) texte(a, qui, 12, GRIS);
+  etat(b, o, 11.5, true); b.addSpacer(); b.addSpacer(8); texte(b, ou(o, large), 11.5, GRIS);
 }
 function entete(w, d, reste) {
-  const f = fraicheur(d.at), t = w.addStack(); t.centerAlignContent(); texte(t, "Offres du jour", 13, OR, true); t.addSpacer();
+  const f = fraicheur(d.at), t = haute(w.addStack(), 16); texte(t, "Offres du jour", 13, OR, true); t.addSpacer();
   texte(t, f.vieux ? "Données de " + f.mot.replace("il y a", "") : reste > 0 ? "+" + reste + " autre" + (reste > 1 ? "s" : "") : "", 11.5, f.vieux ? CORAIL : GRIS);
 }
-function hauteur() { const e = Device.screenSize(), h = Math.max(e.width, e.height); return h >= 926 ? [170, 382] : h >= 896 ? [169, 379] : h >= 844 ? [158, 354] : h >= 780 ? [155, 345] : h >= 736 ? [157, 357] : h >= 667 ? [148, 324] : [141, 311]; }
+function hauteur() { const e = Device.screenSize(), h = Math.max(e.width, e.height); return h >= 956 ? [176, 394] : h >= 926 ? [170, 382] : h >= 896 ? [169, 379] : h >= 844 ? [158, 354] : h >= 780 ? [155, 345] : h >= 736 ? [157, 357] : h >= 667 ? [148, 324] : [141, 311]; }
 function dessiner(d, famille) {
   const w = new ListWidget(); w.backgroundColor = C(NUIT); w.refreshAfterDate = new Date(Date.now() + 36e5); w.url = adresse();
   if (!d) { w.setPadding(16, 16, 16, 16); texte(w, "Global Deal Hunter", 14, OR, true); w.addSpacer(6); texte(w, "Pas encore d'offres. Vérifie ta connexion, puis touche ici.", 13, BLANC, false, 4); w.addSpacer(); return w; }
-  const { vives, finies } = trier(d), heure = Math.floor(Date.now() / 36e5), toutes = [...vives, ...finies], [hp, hg] = hauteur();
+  const { vives, finies } = trier(d), heure = Math.floor(Date.now() / 36e5), toutes = [...vives, ...finies], [hp, hg] = hauteur(), large = hg >= 379; mini = large ? 0.9 : 0.75;
   const frais = d.pepite && vives[0] && vives[0].id === d.pepite && Date.now() - new Date(d.pepite_le || d.at) < 864e5, o = vives.length ? vives[frais ? 0 : heure % vives.length] : toutes[0];
   if (famille === "accessoryInline") { w.addText(rond(o.prix) + " · " + o.titre); w.url = adresse(o); return w; }
-  if (famille === "accessoryCircular") { w.addAccessoryWidgetBackground = true; for (const [t, n, g] of [[String(vives.length), 22, true], ["offres", 11, false]]) { const r = w.addStack(); r.addSpacer(); texte(r, t, n, BLANC, g); r.addSpacer(); } return w; }
-  if (famille === "accessoryRectangular") { texte(w, o.titre, 14, BLANC, true, 2); texte(w, rond(o.prix) + (o.normal ? " au lieu de " + env(o) + rond(o.normal) : "") + " · " + o.score + "/100", 12, BLANC); w.url = adresse(o); return w; }
+  if (famille === "accessoryCircular") { w.addAccessoryWidgetBackground = true; for (const [t, n, g] of [[String(vives.length), 22, true], ["offres", 11, false]]) { const r = haute(w.addStack(), Math.ceil(n * 1.2)); r.addSpacer(); texte(r, t, n, BLANC, g); r.addSpacer(); } return w; }
+  if (famille === "accessoryRectangular") { texte(haute(w.addStack(), 34), o.titre, 14, BLANC, true, 2); texte(haute(w.addStack(), 15), rond(o.prix) + (o.normal ? " au lieu de " + env(o) + rond(o.normal) : "") + " · " + o.score + "/100", 12, BLANC); w.url = adresse(o); return w; }
   if (famille === "small") { // une offre, une autre chaque heure
-    w.setPadding(12, 12, 12, 12); w.url = adresse(o); talon(w, o, hp - 24, 62, 27, true); w.addSpacer(8); texte(w, o.titre, 14, BLANC, true, 2); w.addSpacer(); etat(w, o, 11.5); return w;
+    w.setPadding(12, 12, 12, 12); w.url = adresse(o); talon(w, o, hp - 24, 62, 27, true); w.addSpacer(8); texte(haute(w.addStack(), 34), o.titre, 14, BLANC, true, 2); w.addSpacer(); etat(haute(w.addStack(), 14), o, 11.5); return w;
   }
-  const grand = famille !== "medium", n = grand ? (hg < 340 ? 5 : 6) : 3, titre = grand || hp >= 150, pages = grand ? 1 : Math.ceil(vives.length / n) || 1, debut = grand || frais ? 0 : (heure % pages) * n;
-  const vus = (grand ? toutes : vives.length ? vives : toutes).slice(debut, debut + n), marge = grand ? 16 : 12, h = grand ? 38 : Math.floor((hp - 24 - (titre ? 22 : 0) - 12) / 3); w.setPadding(marge, 14, marge, 14);
-  if (titre) { entete(w, d, vives.length - vus.filter(x => !x.fini).length); w.addSpacer(grand ? 10 : 6); }
-  vus.forEach((x, i) => { if (i) grand ? w.addSpacer() : w.addSpacer(6); rangee(w, x, h); });
-  if (grand && d.bourse) { const b = d.bourse; w.addSpacer(); const r = w.addStack(); r.centerAlignContent(); r.url = adresse({ id: "bourse" }); signe(r, "chart.line.uptrend.xyaxis", 13, GRIS); r.addSpacer(6); texte(r, "Bourse : " + b.nom + ", " + euro(b.cours) + " (" + pourcent(b.variation) + ")", 12, GRIS); r.addSpacer(); } else w.addSpacer();
+  const grand = famille !== "medium", n = grand ? (hg >= 379 ? 7 : hg >= 340 ? 6 : 5) : 3, titre = grand || hp >= 150, liste = grand || !vives.length ? toutes : vives, pages = grand ? 1 : Math.ceil(liste.length / n);
+  const debut = grand || frais ? 0 : Math.max(0, Math.min((heure % pages) * n, liste.length - n)), vus = liste.slice(debut, debut + n), plein = vus.length === n, marge = grand ? 16 : 12, h = grand ? 38 : Math.floor((hp - 24 - (titre ? 34 : 12)) / 3); w.setPadding(marge, 14, marge, 14);
+  if (titre) entete(w, d, vives.length - vus.filter(x => !x.fini).length);
+  vus.forEach((x, i) => { if (i || titre) plein ? w.addSpacer() : w.addSpacer(6); rangee(w, x, h, large); }); // les lignes se répartissent sur toute la hauteur
+  if (grand && d.bourse) { const b = d.bourse; w.addSpacer(); const r = haute(w.addStack(), 16); r.url = adresse({ id: "bourse" }); signe(r, "chart.line.uptrend.xyaxis", 13, GRIS); r.addSpacer(6); texte(r, "Bourse : " + b.nom + ", " + euro(b.cours) + " (" + pourcent(b.variation) + ")", 12, GRIS); r.addSpacer(); } else if (!plein) w.addSpacer();
   return w;
 }
 const pourcent = x => (x > 0 ? "+" : "−") + String(Math.abs(x)).replace(".", ",") + "\u00A0%";
@@ -86,7 +93,7 @@ const pourcent = x => (x > 0 ? "+" : "−") + String(Math.abs(x)).replace(".", "
 const e = t => String(t == null ? "" : t).replace(/ ([:;!?%€»])/g, "\u00A0$1").replace(/« /g, "«\u00A0").replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";"), sur = u => /^https:\/\//.test(u || "") ? e(u) : "";
 const bouton = (u, mot, fort) => sur(u) ? `<a class="b${fort ? " fort" : ""}" href="${sur(u)}">${e(mot)}</a>` : "", bloc = (t, x) => x ? `<section><h3>${t}</h3>${x}</section>` : "", liste = (l, c) => l.length ? `<ul class="${c}">${l.map(x => `<li>${x}</li>`).join("")}</ul>` : "";
 function carte(o, ouverte) {
-  const m = ETAT[o.statut], gain = o.normal ? o.normal - o.prix : 0, k = o.controles, cible = o.lien !== o.page ? o.lien : o.direct || o.lien, votes = o.votes.map(v => `<a href="${sur(v.lien)}">${e(v.points.toLocaleString("fr-FR"))} votes et ${e(v.avis)} commentaire${v.avis > 1 ? "s" : ""} sur ${e(v.site)}</a>`);
+  const m = ETAT[o.statut], gain = o.normal ? o.normal - o.prix : 0, k = o.controles, cible = o.lien !== o.page ? o.lien : o.direct || o.lien, votes = o.votes.map(v => `<a href="${sur(v.lien)}">${v.site === "OzBargain" ? e(v.points) + " vote" + (v.points > 1 ? "s" : "") : "Popularité " + e(v.points.toLocaleString("fr-FR")) + "°"} et ${e(v.avis)} commentaire${v.avis > 1 ? "s" : ""} sur ${e(v.site)}</a>`);
   const code = (o.conditions.find(x => x.startsWith("Code : ")) || "").slice(7), cond = o.conditions.filter(x => !x.startsWith("Code : ")).map(e);
   return `<details id="${e(o.id)}" class="${o.statut}"${ouverte ? " open" : ""}><summary><div class="talon"><b>${rond(o.prix)}</b>${o.normal ? `<small>au lieu de ${env(o)}${rond(o.normal)}</small>` : ""}</div>
 <div class="tete"><h2>${e(o.titre)}</h2><p>${e(o.sous)}</p><p class="etat"><i>${o.fini ? "✕" : o.statut === "confirmee" ? "✓" : "?"}</i> ${m.mot} · ${o.score}/100${o.fini ? "" : o.fin ? " · jusqu'au " + jour(o.fin) : ""}</p></div></summary>
