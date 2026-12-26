@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T11:59:53Z",
+ "at": "2026-12-26T12:19:55Z",
  "sites": [
   "Chollometro",
   "Dealabs",
@@ -10,10 +10,9 @@
   "Promodescuentos",
   "Secret Flying",
   "Techno360",
-  "Travel-Dealz",
-  "TravelFree"
+  "Travel-Dealz"
  ],
- "lues": 1014,
+ "lues": 963,
  "pepite": null,
  "offres": [
   {
@@ -428,7 +427,7 @@
    "votes": [
     {
      "site": "Mydealz",
-     "points": 2170,
+     "points": 2171,
      "avis": 99,
      "lien": "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467"
     },
@@ -496,7 +495,7 @@
    "votes": [
     {
      "site": "Mydealz",
-     "points": 3403,
+     "points": 3404,
      "avis": 142,
      "lien": "https://www.mydealz.de/deals/mini-kreuzfahrt-fur-355eur-statt-60eur-kabine-fur-2-178eur-pp-23-std-ostsee-ab-stockholm-schweden-mit-viking-line-januar-2027-2898191"
     }
@@ -529,64 +528,6 @@
    ],
    "traduit": true,
    "force": 108
-  },
-  {
-   "id": "Fly4free:flights-from-europe-to-seychelles-e486",
-   "ids": [
-    "Fly4free:flights-from-europe-to-seychelles-e486",
-    "Secret Flying:madrid-spain-to-the-seychelles-for-only-e471-roundtrip",
-    "TravelFree:flights-from-madrid-to-seychelles"
-   ],
-   "genre": "voyage",
-   "titre": "Vol Madrid ou Zurich – Seychelles",
-   "sous": "Voyage · avec Ethiopian",
-   "resume": "Billet aller-retour à partir de 486 €, avec Ethiopian. Dates : janvier – mai 2027.",
-   "prix": 486.0,
-   "normal": null,
-   "environ": false,
-   "pays": [
-    "Espagne",
-    "Suisse"
-   ],
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e486/",
-   "direct": "",
-   "page": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e486/",
-   "pages": [
-    "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e486/",
-    "https://www.secretflying.com/posts/madrid-spain-to-the-seychelles-for-only-e471-roundtrip/",
-    "https://travelfree.info/flights-from-madrid-to-seychelles/"
-   ],
-   "vendeur": "Ethiopian",
-   "trouve": "2026-12-26",
-   "vu": "2026-12-26",
-   "fin": "",
-   "fini": false,
-   "avis": [],
-   "app": null,
-   "votes": [],
-   "plus": [
-    "Même tarif sur 3 sites",
-    "Compagnie connue"
-   ],
-   "moins": [
-    "Prix normal non indiqué",
-    "Fin non annoncée"
-   ],
-   "score": 70,
-   "controles": {
-    "active": true,
-    "pays": true,
-    "votes": false,
-    "vendeur": true,
-    "prix": false,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [],
-   "savoir": [],
-   "traduit": true,
-   "force": 75
   },
   {
    "id": "Fly4free:flights-from-europe-to-bangkok-e538",
@@ -705,6 +646,62 @@
    "savoir": [],
    "traduit": false,
    "force": 56
+  },
+  {
+   "id": "Fly4free:flights-from-europe-to-seychelles-e486",
+   "ids": [
+    "Fly4free:flights-from-europe-to-seychelles-e486",
+    "Secret Flying:madrid-spain-to-the-seychelles-for-only-e471-roundtrip"
+   ],
+   "genre": "voyage",
+   "titre": "Vol Madrid ou Zurich – Seychelles",
+   "sous": "Voyage · avec Ethiopian",
+   "resume": "Billet aller-retour à partir de 486 €, avec Ethiopian. Dates : janvier – mai 2027.",
+   "prix": 486.0,
+   "normal": null,
+   "environ": false,
+   "pays": [
+    "Espagne",
+    "Suisse"
+   ],
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e486/",
+   "direct": "",
+   "page": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e486/",
+   "pages": [
+    "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e486/",
+    "https://www.secretflying.com/posts/madrid-spain-to-the-seychelles-for-only-e471-roundtrip/"
+   ],
+   "vendeur": "Ethiopian",
+   "trouve": "2026-12-26",
+   "vu": "2026-12-26",
+   "fin": "",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [],
+   "plus": [
+    "Même tarif sur 2 sites",
+    "Compagnie connue"
+   ],
+   "moins": [
+    "Prix normal non indiqué",
+    "Fin non annoncée"
+   ],
+   "score": 70,
+   "controles": {
+    "active": true,
+    "pays": true,
+    "votes": false,
+    "vendeur": true,
+    "prix": false,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [],
+   "savoir": [],
+   "traduit": true,
+   "force": 50
   }
  ],
  "bourse": {
