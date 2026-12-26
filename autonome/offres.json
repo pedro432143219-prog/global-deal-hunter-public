@@ -1,46 +1,70 @@
 {
- "at": "2026-12-26T15:18:48Z",
+ "at": "2026-12-26T15:45:35Z",
  "sites": [
+  "AppSales",
+  "Cheapies",
   "Chollometro",
   "Dealabs",
   "Fly4free",
+  "Giveaway of the Day",
   "HotUKDeals",
   "Mydealz",
   "OzBargain",
+  "PartirOù",
+  "Pepper.com",
+  "Pepper.pl",
+  "Preisjäger",
   "Promodescuentos",
+  "RedFlagDeals",
   "Secret Flying",
+  "SharewareOnSale",
   "Slickdeals",
   "Techno360",
   "Travel-Dealz",
   "TravelFree",
   "Voyages Pirates"
  ],
- "prevus": 13,
+ "prevus": 22,
  "sources": [
   {
    "nom": "Dealabs",
    "pays": "France",
-   "lues": 321
+   "lues": 322
   },
   {
    "nom": "Mydealz",
    "pays": "Allemagne",
-   "lues": 275
+   "lues": 273
   },
   {
    "nom": "HotUKDeals",
    "pays": "Royaume-Uni",
-   "lues": 257
+   "lues": 258
   },
   {
    "nom": "Chollometro",
    "pays": "Espagne",
-   "lues": 322
+   "lues": 321
   },
   {
    "nom": "Promodescuentos",
    "pays": "Mexique",
-   "lues": 167
+   "lues": 169
+  },
+  {
+   "nom": "Preisjäger",
+   "pays": "Autriche",
+   "lues": 78
+  },
+  {
+   "nom": "Pepper.pl",
+   "pays": "Pologne",
+   "lues": 251
+  },
+  {
+   "nom": "Pepper.com",
+   "pays": "Pays-Bas",
+   "lues": 113
   },
   {
    "nom": "Voyages Pirates",
@@ -53,9 +77,24 @@
    "lues": 90
   },
   {
+   "nom": "Cheapies",
+   "pays": "Nouvelle-Zélande",
+   "lues": 49
+  },
+  {
+   "nom": "PartirOù",
+   "pays": "France",
+   "lues": 94
+  },
+  {
    "nom": "Slickdeals",
    "pays": "États-Unis",
    "lues": 56
+  },
+  {
+   "nom": "RedFlagDeals",
+   "pays": "Canada",
+   "lues": 15
   },
   {
    "nom": "Fly4free",
@@ -81,9 +120,24 @@
    "nom": "Secret Flying",
    "pays": "Monde",
    "lues": 9
+  },
+  {
+   "nom": "Giveaway of the Day",
+   "pays": "Monde",
+   "lues": 1
+  },
+  {
+   "nom": "SharewareOnSale",
+   "pays": "Monde",
+   "lues": 3
+  },
+  {
+   "nom": "AppSales",
+   "pays": "Monde",
+   "lues": 20
   }
  ],
- "lues": 1652,
+ "lues": 2277,
  "pepite": null,
  "pepite_le": null,
  "connues": {
@@ -106,7 +160,18 @@
   "Fly4free:flights-from-europe-to-seychelles-e486": "2026-12-26",
   "Secret Flying:madrid-spain-to-the-seychelles-for-only-e471-roundtrip": "2026-12-26",
   "TravelFree:flights-from-madrid-to-seychelles": "2026-12-26",
-  "TravelFree:royal-jordanian-bangkok": "2026-12-26"
+  "TravelFree:royal-jordanian-bangkok": "2026-12-26",
+  "HotUKDeals:5059490": "2026-12-26",
+  "HotUKDeals:5057155": "2026-12-26",
+  "Mydealz:2897026": "2026-12-26",
+  "Dealabs:3484588": "2026-12-26",
+  "Dealabs:3481618": "2026-12-26",
+  "Dealabs:3476164": "2026-12-26",
+  "Dealabs:3490509": "2026-12-26",
+  "Dealabs:3480230": "2026-12-26",
+  "Promodescuentos:1218802": "2026-12-26",
+  "Dealabs:3490083": "2026-12-26",
+  "HotUKDeals:5071121": "2026-12-26"
  },
  "offres": [
   {
@@ -116,6 +181,7 @@
     "Dealabs:3481300",
     "HotUKDeals:5059490",
     "OzBargain:988204",
+    "Pepper.pl:1418583",
     "Promodescuentos:1217272"
    ],
    "genre": "abo",
@@ -131,6 +197,7 @@
     "Mexique",
     "Espagne",
     "Royaume-Uni",
+    "Pologne",
     "Australie"
    ],
    "lien": "https://www.dealabs.com/bons-plans/profitez-dapple-music-gratuitement-pendant-3-mois-3481300",
@@ -205,15 +272,15 @@
      "lien": "https://www.chollometro.com/ofertas/gratis-3-meses-de-apple-music-2108102"
     },
     {
-     "site": "Dealabs",
-     "points": 1325,
+     "site": "Pepper.pl",
+     "points": 800,
      "unite": "degres",
-     "avis": 21,
-     "lien": "https://www.dealabs.com/bons-plans/profitez-dapple-music-gratuitement-pendant-3-mois-3481300"
+     "avis": 24,
+     "lien": "https://www.pepper.pl/promocje/apple-music-na-3-miesiace-za-0-zl-dla-nowych-takze-rodzinnie-do-6-osob-iphone-ipad-lub-mac-1418583"
     }
    ],
    "plus": [
-    "Vue dans 5 pays",
+    "Vue dans 6 pays",
     "4,8/5 sur l'App Store",
     "Très bien notée sur Chollometro"
    ],
@@ -236,7 +303,7 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 192,
+   "force": 219,
    "sorte": "abo",
    "lieu": ""
   },
@@ -245,6 +312,7 @@
    "ids": [
     "Chollometro:2121522",
     "HotUKDeals:5057155",
+    "Pepper.pl:1409600",
     "Promodescuentos:1219766"
    ],
    "genre": "ia",
@@ -258,7 +326,8 @@
    "pays": [
     "Royaume-Uni",
     "Mexique",
-    "Espagne"
+    "Espagne",
+    "Pologne"
    ],
    "lien": "https://www.hotukdeals.com/deals/chromebook-perks-12-months-of-google-ai-pro-geforce-now-youtube-premium-more-new-or-existing-customer-5057155",
    "direct": "https://www.hotukdeals.com/visit/threadmain/5057155",
@@ -266,7 +335,8 @@
    "pages": [
     "https://www.hotukdeals.com/deals/chromebook-perks-12-months-of-google-ai-pro-geforce-now-youtube-premium-more-new-or-existing-customer-5057155",
     "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766",
-    "https://www.chollometro.com/ofertas/si-tienes-un-chromebook-google-ai-pro-gratis-hasta-12-meses-3-meses-de-youtube-premium-12-meses-de-geforce-now-y-100-gb-de-google-one-2121522"
+    "https://www.chollometro.com/ofertas/si-tienes-un-chromebook-google-ai-pro-gratis-hasta-12-meses-3-meses-de-youtube-premium-12-meses-de-geforce-now-y-100-gb-de-google-one-2121522",
+    "https://www.pepper.pl/promocje/specjalne-bonusy-tylko-na-chromebookach-google-ai-pro-za-darmo-na-12-miesiecy-gemini-1409600"
    ],
    "vendeur": "Google Store",
    "trouve": "2026-12-26",
@@ -284,22 +354,22 @@
      "lien": "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766"
     },
     {
+     "site": "Pepper.pl",
+     "points": 2394,
+     "unite": "degres",
+     "avis": 195,
+     "lien": "https://www.pepper.pl/promocje/specjalne-bonusy-tylko-na-chromebookach-google-ai-pro-za-darmo-na-12-miesiecy-gemini-1409600"
+    },
+    {
      "site": "HotUKDeals",
      "points": 3397,
      "unite": "degres",
      "avis": 127,
      "lien": "https://www.hotukdeals.com/deals/chromebook-perks-12-months-of-google-ai-pro-geforce-now-youtube-premium-more-new-or-existing-customer-5057155"
-    },
-    {
-     "site": "Chollometro",
-     "points": 618,
-     "unite": "degres",
-     "avis": 7,
-     "lien": "https://www.chollometro.com/ofertas/si-tienes-un-chromebook-google-ai-pro-gratis-hasta-12-meses-3-meses-de-youtube-premium-12-meses-de-geforce-now-y-100-gb-de-google-one-2121522"
     }
    ],
    "plus": [
-    "Vue dans 3 pays",
+    "Vue dans 4 pays",
     "Très bien notée sur Promodescuentos",
     "Passe par Google Store"
    ],
@@ -325,8 +395,119 @@
    ],
    "savoir": [],
    "traduit": true,
-   "force": 192,
+   "force": 217,
    "sorte": "ia",
+   "lieu": ""
+  },
+  {
+   "id": "HotUKDeals:5051594",
+   "ids": [
+    "HotUKDeals:5051594",
+    "Mydealz:2887360",
+    "Pepper.com:430255",
+    "Pepper.pl:1404473"
+   ],
+   "genre": "appli",
+   "titre": "Homsy, offert à vie",
+   "court": "Homsy, offert à vie",
+   "sous": "Application iPhone, Android · Google Play",
+   "resume": "Homsy — Organisateur de gestion et de famille. Homsy est l'application de gestion de maison tout-en-un qui maintient l'ensemble de votre ménage organisé.",
+   "prix": 0,
+   "normal": 49.99,
+   "environ": true,
+   "pays": [
+    "Royaume-Uni",
+    "Allemagne",
+    "Pays-Bas",
+    "Pologne"
+   ],
+   "lien": "https://www.hotukdeals.com/deals/homsy-home-and-family-organizer-free-lifetime-pro-android-ios-5051594",
+   "direct": "https://www.hotukdeals.com/visit/threadmain/5051594",
+   "page": "https://www.hotukdeals.com/deals/homsy-home-and-family-organizer-free-lifetime-pro-android-ios-5051594",
+   "pages": [
+    "https://www.hotukdeals.com/deals/homsy-home-and-family-organizer-free-lifetime-pro-android-ios-5051594",
+    "https://www.mydealz.de/deals/homsy-haus-familienplaner-pro-lifetime-kostenlos-ios-android-web-statt-5999-eur-2887360",
+    "https://nl.pepper.com/aanbiedingen/gratis-lifetime-licentie-voor-homsy-home-family-organizer-android-ios-web-430255",
+    "https://www.pepper.pl/promocje/rodzinny-organizer-homsy-aplikacja-rodzinna-za-darmo-na-android-i-ios-w-appstore-1404473"
+   ],
+   "vendeur": "Google Play",
+   "trouve": "2026-12-26",
+   "vu": "2026-12-26",
+   "fin": "",
+   "fini": false,
+   "avis": [
+    {
+     "texte": "Je viens de commencer à utiliser l’application c’est vraiment top maintenant chacun sait ce qu’il doit faire dans la maison plus besoin de se répéter et surtout fini les…",
+     "qui": "App Store, 5/5",
+     "date": "2026-10-09",
+     "vo": ""
+    }
+   ],
+   "app": {
+    "note": null,
+    "notes": 4,
+    "avis": [
+     {
+      "texte": "Je viens de commencer à utiliser l’application c’est vraiment top maintenant chacun sait ce qu’il doit faire dans la maison plus besoin de se répéter et surtout fini les oublie et les excuse!",
+      "qui": "App Store, 5/5",
+      "date": "2026-10-09",
+      "lang": "fr",
+      "points": 5
+     }
+    ],
+    "lien": "https://apps.apple.com/fr/app/homsy-organisateur-familial/id6758137627",
+    "le": "2026-12-26"
+   },
+   "votes": [
+    {
+     "site": "Pepper.com",
+     "points": 2012,
+     "unite": "degres",
+     "avis": 78,
+     "lien": "https://nl.pepper.com/aanbiedingen/gratis-lifetime-licentie-voor-homsy-home-family-organizer-android-ios-web-430255"
+    },
+    {
+     "site": "Pepper.pl",
+     "points": 977,
+     "unite": "degres",
+     "avis": 70,
+     "lien": "https://www.pepper.pl/promocje/rodzinny-organizer-homsy-aplikacja-rodzinna-za-darmo-na-android-i-ios-w-appstore-1404473"
+    },
+    {
+     "site": "Mydealz",
+     "points": 961,
+     "unite": "degres",
+     "avis": 50,
+     "lien": "https://www.mydealz.de/deals/homsy-haus-familienplaner-pro-lifetime-kostenlos-ios-android-web-statt-5999-eur-2887360"
+    }
+   ],
+   "plus": [
+    "Vue dans 4 pays",
+    "Très bien notée sur Pepper.com",
+    "Rien à payer"
+   ],
+   "moins": [
+    "Vendeur peu connu",
+    "Fin non annoncée"
+   ],
+   "score": 85,
+   "controles": {
+    "active": true,
+    "pays": true,
+    "votes": true,
+    "vendeur": false,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 2,
+   "conditions": [
+    "Code : LIFETIME"
+   ],
+   "savoir": [],
+   "traduit": true,
+   "force": 196,
+   "sorte": "appli",
    "lieu": ""
   },
   {
@@ -334,6 +515,7 @@
    "ids": [
     "Chollometro:2120627",
     "Mydealz:2897026",
+    "Preisjäger:374641",
     "Promodescuentos:1219620"
    ],
    "genre": "abo",
@@ -343,11 +525,12 @@
    "resume": "Apple TV Plus est actuellement disponible gratuitement pour Amazon Fire TV Sticks pendant 3 mois. Habituellement, un mois coûte 9,99 €.",
    "prix": 0,
    "normal": 29.97,
-   "environ": true,
+   "environ": false,
    "pays": [
     "Allemagne",
     "Espagne",
-    "Mexique"
+    "Mexique",
+    "Autriche"
    ],
    "lien": "https://www.mydealz.de/deals/apple-tv-plus-3-monate-kostenlos-fur-fire-tv-sticks-neukunden-2897026",
    "direct": "https://www.mydealz.de/visit/threadmain/2897026",
@@ -355,7 +538,8 @@
    "pages": [
     "https://www.mydealz.de/deals/apple-tv-plus-3-monate-kostenlos-fur-fire-tv-sticks-neukunden-2897026",
     "https://www.chollometro.com/ofertas/3-meses-gratis-de-apple-tv-propietarios-dispositivos-2120627",
-    "https://www.promodescuentos.com/ofertas/amazon-3-meses-gratis-de-apple-tv-para-dispositivos-fire-tv-1219620"
+    "https://www.promodescuentos.com/ofertas/amazon-3-meses-gratis-de-apple-tv-para-dispositivos-fire-tv-1219620",
+    "https://www.preisjaeger.at/deals/amazon-fire-tv-3-monate-apple-tv-gratis-statt-2997-eur-374641"
    ],
    "vendeur": "Amazon",
    "trouve": "2026-12-26",
@@ -422,7 +606,7 @@
     }
    ],
    "plus": [
-    "Vue dans 3 pays",
+    "Vue dans 4 pays",
     "4,7/5 sur l'App Store",
     "Très bien notée sur Mydealz"
    ],
@@ -448,8 +632,100 @@
     "Après avoir téléchargé et ouvert l'application, vous devrez créer un compte Apple TV dans les 14 jours pour utiliser votre abonnement."
    ],
    "traduit": true,
-   "force": 168,
+   "force": 193,
    "sorte": "abo",
+   "lieu": ""
+  },
+  {
+   "id": "Mydealz:2898467",
+   "ids": [
+    "Mydealz:2898467",
+    "Pepper.pl:1418831",
+    "Promodescuentos:1220506"
+   ],
+   "genre": "appli",
+   "titre": "Mindful Body Pro, offert à vie",
+   "court": "Mindful Body Pro, offert à vie",
+   "sous": "Application iPhone, Mac",
+   "resume": "Mindful Body Pro version gratuite sur l'App Store jusqu'au 3 janvier avec coupon. Sélectionnez \"Accès pour les organisations\".",
+   "prix": 0,
+   "normal": 29.16,
+   "environ": true,
+   "pays": [
+    "Mexique",
+    "Allemagne",
+    "Pologne"
+   ],
+   "lien": "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506",
+   "direct": "https://www.promodescuentos.com/visit/threadmain/1220506",
+   "page": "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506",
+   "pages": [
+    "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506",
+    "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467",
+    "https://www.pepper.pl/promocje/mindful-body-train-track-kompleksowa-aplikacja-fitness-dziennik-treningowy-monitorowanie-nawykow-suplementacji-oraz-skladu-ciala-1418831"
+   ],
+   "vendeur": "App Store",
+   "trouve": "2026-12-26",
+   "vu": "2026-12-26",
+   "fin": "2027-01-02",
+   "fini": false,
+   "avis": [],
+   "app": {
+    "note": null,
+    "notes": 0,
+    "avis": [],
+    "lien": "https://apps.apple.com/fr/app/mindful-body-entra%C3%AEne-suis/id6760477510",
+    "le": "2026-12-26"
+   },
+   "votes": [
+    {
+     "site": "Mydealz",
+     "points": 2171,
+     "unite": "degres",
+     "avis": 99,
+     "lien": "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467"
+    },
+    {
+     "site": "Promodescuentos",
+     "points": 1169,
+     "unite": "degres",
+     "avis": 34,
+     "lien": "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506"
+    },
+    {
+     "site": "Pepper.pl",
+     "points": 172,
+     "unite": "degres",
+     "avis": 17,
+     "lien": "https://www.pepper.pl/promocje/mindful-body-train-track-kompleksowa-aplikacja-fitness-dziennik-treningowy-monitorowanie-nawykow-suplementacji-oraz-skladu-ciala-1418831"
+    }
+   ],
+   "plus": [
+    "Vue dans 3 pays",
+    "Très bien notée sur Mydealz",
+    "Sans carte bancaire"
+   ],
+   "moins": [
+    "Aucun point négatif trouvé"
+   ],
+   "score": 95,
+   "controles": {
+    "active": true,
+    "pays": true,
+    "votes": true,
+    "vendeur": true,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [
+    "Code : GOETHE2027"
+   ],
+   "savoir": [],
+   "traduit": true,
+   "force": 142,
+   "sorte": "appli",
    "lieu": ""
   },
   {
@@ -583,7 +859,7 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 134,
+   "force": 135,
    "sorte": "trajet",
    "lieu": ""
   },
@@ -649,90 +925,6 @@
    "traduit": false,
    "force": 123,
    "sorte": "tech",
-   "lieu": ""
-  },
-  {
-   "id": "Mydealz:2898467",
-   "ids": [
-    "Mydealz:2898467",
-    "Promodescuentos:1220506"
-   ],
-   "genre": "appli",
-   "titre": "Mindful Body Pro, offert à vie",
-   "court": "Mindful Body Pro, offert à vie",
-   "sous": "Application iPhone, Mac",
-   "resume": "Conformément aux bonnes résolutions pour la nouvelle année, la version Lifetime de Mindful Body Pro est actuellement disponible gratuitement au lieu de 29,99 €.",
-   "prix": 0,
-   "normal": 29.99,
-   "environ": true,
-   "pays": [
-    "Allemagne",
-    "Mexique"
-   ],
-   "lien": "https://apps.apple.com/fr/app/mindful-body-entra%C3%AEne-suis/id6760477510",
-   "direct": "https://www.mydealz.de/visit/threadmain/2898467",
-   "page": "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467",
-   "pages": [
-    "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467",
-    "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506"
-   ],
-   "vendeur": "App Store",
-   "trouve": "2026-12-26",
-   "vu": "2026-12-26",
-   "fin": "2027-01-02",
-   "fini": false,
-   "avis": [],
-   "app": {
-    "note": null,
-    "notes": 0,
-    "avis": [],
-    "lien": "https://apps.apple.com/fr/app/mindful-body-entra%C3%AEne-suis/id6760477510",
-    "le": "2026-12-26"
-   },
-   "votes": [
-    {
-     "site": "Mydealz",
-     "points": 2171,
-     "unite": "degres",
-     "avis": 99,
-     "lien": "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467"
-    },
-    {
-     "site": "Promodescuentos",
-     "points": 1169,
-     "unite": "degres",
-     "avis": 34,
-     "lien": "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506"
-    }
-   ],
-   "plus": [
-    "Vue dans 2 pays",
-    "Très bien notée sur Mydealz",
-    "Sans carte bancaire"
-   ],
-   "moins": [
-    "Aucun point négatif trouvé"
-   ],
-   "score": 95,
-   "controles": {
-    "active": true,
-    "pays": true,
-    "votes": true,
-    "vendeur": true,
-    "prix": true,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [
-    "Code : GOETHE2027"
-   ],
-   "savoir": [
-    "L'application est disponible en allemand, sans publicité et ne nécessite pas son propre compte utilisateur."
-   ],
-   "traduit": true,
-   "force": 116,
-   "sorte": "appli",
    "lieu": ""
   },
   {
@@ -832,7 +1024,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 1318,
+     "points": 1320,
      "unite": "degres",
      "avis": 20,
      "lien": "https://www.dealabs.com/bons-plans/sejour-pour-2-a-stuttgart-2j1n-dans-un-hotel-3-petit-dej-musees-mercedes-benz-et-porsche-6-autres-attractions-49eurp-jan-a-mai-3490509"
@@ -863,80 +1055,6 @@
    "force": 93,
    "sorte": "sejour",
    "lieu": "stuttgart"
-  },
-  {
-   "id": "Dealabs:3480230",
-   "ids": [
-    "Dealabs:3480230",
-    "Promodescuentos:1218802"
-   ],
-   "genre": "appli",
-   "titre": "Logiciels AOMEI offerts",
-   "court": "Logiciels AOMEI offerts",
-   "sous": "Logiciel Windows",
-   "resume": "AOMEI nous encore des softwares pour Noël 2026. Divers logiciels utilitaires en version Pro offerts pour ces Fêtes de fin d'année.",
-   "prix": 0,
-   "normal": null,
-   "environ": false,
-   "pays": [
-    "France",
-    "Mexique"
-   ],
-   "lien": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
-   "direct": "https://www.dealabs.com/visit/threadmain/3480230",
-   "page": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
-   "pages": [
-    "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
-    "https://www.promodescuentos.com/ofertas/aomei-el-giveaway-de-este-desarrollados-con-software-en-versiones-pro-gratis-partition-assistant-pro-anyviewer-solo-y-mas-1218802"
-   ],
-   "vendeur": "AOMEI",
-   "trouve": "2026-12-26",
-   "vu": "2026-12-26",
-   "fin": "2027-01-06",
-   "fini": false,
-   "avis": [],
-   "app": null,
-   "votes": [
-    {
-     "site": "Promodescuentos",
-     "points": 633,
-     "unite": "degres",
-     "avis": 28,
-     "lien": "https://www.promodescuentos.com/ofertas/aomei-el-giveaway-de-este-desarrollados-con-software-en-versiones-pro-gratis-partition-assistant-pro-anyviewer-solo-y-mas-1218802"
-    },
-    {
-     "site": "Dealabs",
-     "points": 77,
-     "unite": "degres",
-     "avis": 10,
-     "lien": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230"
-    }
-   ],
-   "plus": [
-    "Vue dans 2 pays",
-    "Très bien notée sur Promodescuentos",
-    "Vendeur connu"
-   ],
-   "moins": [
-    "Prix normal non indiqué"
-   ],
-   "score": 90,
-   "controles": {
-    "active": true,
-    "pays": true,
-    "votes": true,
-    "vendeur": true,
-    "prix": false,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [],
-   "savoir": [],
-   "traduit": false,
-   "force": 91,
-   "sorte": "appli",
-   "lieu": ""
   },
   {
    "id": "Dealabs:3490083",
@@ -1005,76 +1123,61 @@
    "lieu": "santorini"
   },
   {
-   "id": "HotUKDeals:5071121",
+   "id": "PartirOù:10388930",
    "ids": [
-    "HotUKDeals:5071121"
+    "PartirOù:10388930"
    ],
-   "genre": "ia",
-   "titre": "Google AI Plus, 1 an offert",
-   "court": "Google AI Plus, 1 an offert",
-   "sous": "Intelligence artificielle · Google One",
-   "resume": "Google offre aux étudiants éligibles 12 mois de Google AI Plus entièrement gratuits, coûtant normalement 4,49 £ par mois – une économie totale de 53,88 £!",
-   "prix": 0,
-   "normal": 64.36,
-   "environ": true,
+   "genre": "voyage",
+   "titre": "Vol Paris – Fès",
+   "court": "Vol Paris – Fès",
+   "sous": "Voyage · du 13 au 21 janvier 2027",
+   "resume": "Billet aller-retour à partir de 33 €. Dates : du 13 au 21 janvier 2027. En janvier, le prix moyen est de 91 €, selon PartirOù.",
+   "prix": 33.0,
+   "normal": 91.0,
+   "environ": false,
    "pays": [
-    "Royaume-Uni"
+    "France"
    ],
-   "lien": "https://www.hotukdeals.com/deals/free-12-months-google-ai-plus-gemini-subscription-400gb-cloud-storage-for-students-5071121",
-   "direct": "https://www.hotukdeals.com/visit/threadmain/5071121",
-   "page": "https://www.hotukdeals.com/deals/free-12-months-google-ai-plus-gemini-subscription-400gb-cloud-storage-for-students-5071121",
+   "lien": "https://www.partirou.com/bons-plans/vols/destination/maroc/#bp-offre-10388930",
+   "direct": "",
+   "page": "https://www.partirou.com/bons-plans/vols/destination/maroc/#bp-offre-10388930",
    "pages": [
-    "https://www.hotukdeals.com/deals/free-12-months-google-ai-plus-gemini-subscription-400gb-cloud-storage-for-students-5071121"
+    "https://www.partirou.com/bons-plans/vols/destination/maroc/#bp-offre-10388930"
    ],
-   "vendeur": "Google One",
+   "vendeur": "partirou.com",
    "trouve": "2026-12-26",
    "vu": "2026-12-26",
-   "fin": "2026-12-31",
+   "fin": "",
    "fini": false,
    "avis": [],
    "app": null,
-   "votes": [
-    {
-     "site": "HotUKDeals",
-     "points": 588,
-     "unite": "degres",
-     "avis": 18,
-     "lien": "https://www.hotukdeals.com/deals/free-12-months-google-ai-plus-gemini-subscription-400gb-cloud-storage-for-students-5071121"
-    }
-   ],
+   "votes": [],
    "plus": [
-    "Très bien notée sur HotUKDeals",
-    "Vendeur connu",
-    "Rien à payer"
+    "64 % de moins que le prix moyen"
    ],
    "moins": [
-    "Vue seulement : Royaume-Uni"
+    "Compagnie non précisée",
+    "Fin non annoncée"
    ],
-   "score": 80,
+   "score": 45,
    "controles": {
     "active": true,
     "pays": false,
-    "votes": true,
-    "vendeur": true,
+    "votes": false,
+    "vendeur": false,
     "prix": true,
     "lien": true
    },
-   "statut": "confirmee",
-   "risque": 1,
+   "statut": "non_verifiee",
+   "risque": 2,
    "conditions": [
-    "Réservé aux étudiants",
-    "Peut-être réservé aux nouveaux clients",
-    "Carte bancaire à prévoir",
-    "Se renouvelle seul : pense à résilier"
+    "Le prix peut changer vite"
    ],
-   "savoir": [
-    "Doit être un étudiant admissible à l'enseignement supérieur.",
-    "Le statut d'étudiant doit être vérifié par SheerID."
-   ],
-   "traduit": true,
-   "force": 43,
-   "sorte": "ia",
-   "lieu": ""
+   "savoir": [],
+   "traduit": false,
+   "force": 74,
+   "sorte": "depart",
+   "lieu": "fes"
   }
  ],
  "bourse": {
