@@ -1,8 +1,8 @@
 name: Essai de l'horaire
-# Essai de quelques minutes : vérifie que GitHub lance bien un programme tout seul. Retiré ensuite.
+# Essai de quelques minutes : vérifie que GitHub lance bien un programme tout seul. S'arrête de lui-même ce soir, retiré ensuite.
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '*/5 * 26 12 *'
       timezone: "Europe/Paris"
 permissions: {}
 jobs:
