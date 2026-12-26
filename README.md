@@ -2,7 +2,7 @@
 
 Une veille mondiale des bons plans, en français, qui tourne seule. Elle ne demande ni clé, ni compte, ni abonnement.
 
-- **La recherche** : GitHub lance `autonome/veille.py` quatre fois par jour, vers 6 h 23, 12 h 13, 17 h 37 et 21 h 13 (heure de Paris), avec parfois du retard. Le programme lit 11 sites de bons plans, garde les offres fortes des 30 derniers jours, rouvre leurs pages, traduit et réécrit `autonome/offres.json`.
+- **La recherche** : quatre fois par jour, à partir de 6 h, 12 h, 17 h et 21 h (heure de Paris), GitHub lance `autonome/veille.py`. GitHub démarre parfois avec des heures de retard : un contrôle passe donc toutes les heures, et le premier qui trouve une recherche due la lance. Le programme lit 11 sites de bons plans, garde les offres fortes des 30 derniers jours, rouvre leurs pages, traduit et réécrit `autonome/offres.json`.
 - **Le widget** : l'app gratuite [Scriptable](https://apps.apple.com/fr/app/scriptable/id1405459188) l'affiche sur l'iPhone. Un appui ouvre la fiche complète d'une offre. Une notification signale chaque nouvelle offre exceptionnelle.
 
 ## Installer le widget

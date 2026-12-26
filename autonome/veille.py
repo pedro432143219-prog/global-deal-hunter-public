@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 """Global Deal Hunter, version autonome : aucune IA, aucun compte, aucune clé.
 Lit les communautés de bons plans de 6 pays, recoupe, vérifie, traduit et réécrit offres.json.
-Usage : python3 -I veille.py [--profond 3] [--cache pages.json] [--sortie offres.json]   (pages par rubrique ; pages gardées pour les essais)"""
+Usage : python3 -I veille.py [--profond 3] [--cache pages.json] [--sortie offres.json]   (pages par rubrique ; pages gardées pour les essais)
+        python3 -I veille.py --depart schedule   (dit si une recherche est due, sans rien lire)"""
 import html, json, math, os, re, statistics, subprocess as sp, sys, time, traceback, unicodedata
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta
 from email.utils import parsedate_to_datetime
+from zoneinfo import ZoneInfo
 ICI, NOW, JOUR = os.path.dirname(os.path.abspath(__file__)) + '/', time.time(), 86400
 OPT = dict(zip(sys.argv[1::2], sys.argv[2::2])); CACHE = OPT.get('--cache'); PAGES = json.load(open(CACHE, encoding='utf8')) if CACHE and os.path.exists(CACHE) else {}
 
@@ -323,6 +326,13 @@ def bourse():  # l'action de Paris à 1 € ou moins qui bouge le plus : un fait
             if m and c and d and .01 < (cours := float(re.sub(r'\s', '', c[1]).replace(',', '.'))) <= 1: out.append(dict(nom=net(m[2]), cours=cours, variation=float(d[1].replace(',', '.')), lien='https://www.boursorama.com' + m[1], le=jour(NOW)))
     return max(out, key=lambda x: abs(x['variation']), default=None)
 
+# ---------- l'heure des recherches : quatre par jour, dues à partir de 6 h, 12 h, 17 h et 21 h de Paris
+def creneau(t):  # la nuit compte avec la veille
+    d = datetime.fromtimestamp(t, ZoneInfo('Europe/Paris')); n = sum(d.hour >= h for h in (6, 12, 17, 21))
+    return d.date() - timedelta(days=not n), n or 4
+def due(ancien, t):  # GitHub part souvent en retard : le premier départ qui passe fait la recherche due, les suivants ne font rien
+    return not ancien.get('at') or creneau(datetime.fromisoformat(ancien['at'].replace('Z', '+00:00')).timestamp()) < creneau(t)
+
 # ---------- la pépite et les pannes
 def instant(t): return time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(t))
 def annoncer(bonnes, frais, ancien):  # une nouvelle offre exceptionnelle passe en premier pendant un jour ; une offre déjà montrée depuis 30 jours n'est jamais nouvelle
@@ -395,7 +405,9 @@ def main():
     json.dump(out, open(fichier, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     for o in out['offres']: print(o['score'], o['statut'], o['genre'], '|', o['titre'], '|', o['prix'], '/', o['normal'], '|', ', '.join(o['pays']), '| fin', o['fin'])
     print('Pépite annoncée le %s : %s' % (out['pepite_le'], next(o['titre'] for o in bonnes if o['id'] == out['pepite'])) if out['pepite'] else 'Rien de nouveau')
-if __name__ == '__main__':
+if __name__ == '__main__' and '--depart' in OPT:  # demandé à la main ou par un changement du programme : toujours due
+    print('due=' + ('non' if OPT['--depart'] == 'schedule' and not due(json.load(open(OPT.get('--sortie', ICI + 'offres.json'), encoding='utf8')), NOW) else 'oui'))
+elif __name__ == '__main__':
     try: main()
     except (Exception, SystemExit) as e:  # GitHub ne signale un échec que si les offres datent de plus de deux jours
         if not isinstance(e, SystemExit): traceback.print_exc()

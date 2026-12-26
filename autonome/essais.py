@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Contrôle des règles de veille.py sur de vrais titres. Usage : python3 essais.py"""
 import importlib.util as iu, os, re, sys, time
+from datetime import datetime
 sys.dont_write_bytecode = True; sys.argv = ['x']; sp = iu.spec_from_file_location('v', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'veille.py')); v = iu.module_from_spec(sp); sp.loader.exec_module(v)
 R = lambda titre, lang='fr', **k: v.ligne(titre=titre, lang=lang, site='x', pays={'fr': 'France', 'de': 'Allemagne', 'es': 'Espagne', 'en': 'Royaume-Uni'}[lang], id=titre, page='', **k)
 faux = []
@@ -36,4 +37,9 @@ egal('pépite gardée', [v.annoncer(l, {'b'}, dict(suite, **k))['pepite'] for l,
 egal('pépite revenue', [v.annoncer([O('b')], {'b'}, dict(hier, connues={'b': v.jour(v.NOW - j * v.JOUR)}))['pepite'] for j in (3, 40)], [None, 'b']); egal('premier passage', v.annoncer([O('a')], {'a'}, {})['pepite'], None)
 egal('erreur de prix devant', v.annoncer([O('c'), O('d', 'erreur', statut='non_verifiee')], {'c', 'd'}, hier)['pepite'], 'd'); egal('ancienne annonce', v.annoncer([O('c')], set(), hier)['pepite'], None)
 egal('panne', [v.en_panne(x) for x in (dict(at=il_y_a(.5)), dict(at=il_y_a(3)), {})], [False, True, True]); egal('mal notée', [v.mal_notee(x) for x in (dict(note=2.1, notes=500), dict(note=2.1, notes=5), dict(note=4.8, notes=900), dict(note=None, notes=0), {})], [True, False, False, False, False])
+# quatre recherches par jour : un départ en retard rattrape la recherche due, un départ de trop ne fait rien (heures de Paris, en hiver puis en été)
+T = lambda s, z='+01:00': datetime.fromisoformat(s + z).timestamp()
+for a, b, x in [('26T14:34', '26T16:23', False), ('26T14:34', '26T17:23', True), ('26T17:24', '26T20:23', False), ('26T17:24', '26T21:23', True), ('26T21:24', '27T00:23', False), ('26T21:24', '27T05:23', False), ('26T21:24', '27T06:23', True),
+        ('26T12:24', '27T02:23', True), ('27T02:24', '27T05:23', False), ('27T02:24', '27T06:23', True), ('26T21:24', '28T21:23', True), ('26T16:59', '26T17:00', True)]: egal('due %s, départ %s' % (a, b), v.due(dict(at=v.instant(T('2026-12-' + a))), T('2026-12-' + b)), x)
+egal('due en été', [v.due(dict(at=v.instant(T('2026-06-30T21:30', '+02:00'))), T('2026-07-01T0%d:23' % h, '+02:00')) for h in (5, 6)], [False, True]); egal('due au début', v.due({}, v.NOW), True)
 print('%d faux' % len(faux) if faux else 'Tout est juste'); sys.exit(bool(faux))
