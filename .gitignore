@@ -1,0 +1,9 @@
+# Téléchargé par autonome/traducteur/installer.sh
+/autonome/traducteur/modeles/
+/autonome/traducteur/moteur.*
+# Jamais dans le dépôt
+.env*
+*.pem
+*.key
+node_modules/
+__pycache__/
