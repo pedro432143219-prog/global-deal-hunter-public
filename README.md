@@ -2,7 +2,7 @@
 
 Une veille mondiale des bons plans, en français, qui tourne seule. Elle ne demande ni clé, ni compte, ni abonnement.
 
-- **La recherche** : quatre fois par jour, à partir de 6 h, 12 h, 17 h et 21 h (heure de Paris), GitHub lance `autonome/veille.py`. GitHub démarre parfois avec des heures de retard : un contrôle passe donc toutes les heures, et le premier qui trouve une recherche due la lance. Le programme lit les communautés de bons plans de plusieurs pays et des sites de voyages et de logiciels (la liste est au pied de la fiche), garde les offres fortes des 30 derniers jours, rouvre leurs pages, traduit et réécrit `autonome/offres.json`.
+- **La recherche** : quatre fois par jour, à partir de 6 h, 12 h, 17 h et 21 h (heure de Paris), GitHub lance `autonome/veille.py`. GitHub démarre parfois avec des heures de retard : un contrôle passe donc toutes les heures, et le premier qui trouve une recherche due la lance. Le programme lit les communautés de bons plans de douze pays et des sites de voyages et de logiciels (la liste est au pied de la fiche), garde les offres fortes des 30 derniers jours, rouvre leurs pages, traduit et réécrit `autonome/offres.json`.
 - **Le widget** : l'app gratuite [Scriptable](https://apps.apple.com/fr/app/scriptable/id1405459188) l'affiche sur l'iPhone. Un appui ouvre la fiche complète d'une offre. Une notification signale chaque nouvelle offre exceptionnelle.
 
 ## Installer le widget
@@ -15,9 +15,13 @@ Le widget prend ensuite tout seul ses nouvelles versions et ses nouvelles offres
 
 ## Comment une offre est notée
 
-Aucune intelligence artificielle : des règles fixes choisissent les offres. Le score sur 100 additionne six contrôles : annonce active (25), vue dans plusieurs pays ou sites (20), très bien notée par les utilisateurs (20), vendeur connu (15), prix normal indiqué (10), lien ouvert (10). Il s'arrête à 95. « Très bien notée » s'appuie sur la popularité donnée par les votes des membres (en degrés, ou en votes sur OzBargain et Slickdeals) ; une app sous 3,5/5 sur l'App Store perd ces points. Le texte des commentaires est montré, mais il ne compte pas : des règles fixes le comprennent mal. YouTube n'est pas lu : [ses règles](https://developers.google.com/youtube/terms/developer-policies-guide) interdisent de calculer une note à partir de ses données. Si moins de quatre sites répondent, rien n'est changé.
+Aucune intelligence artificielle : des règles fixes choisissent les offres. Le score sur 100 additionne six contrôles : annonce active (25), vue dans plusieurs pays ou sites (20), très bien notée par les utilisateurs (20), vendeur connu (15), prix normal indiqué (10), lien ouvert (10). Il s'arrête à 95. « Très bien notée » s'appuie sur la popularité donnée par les votes des membres (en degrés, ou en votes sur OzBargain, Cheapies et Slickdeals) ; une app sous 3,5/5 sur l'App Store perd ces points. Le texte des commentaires est montré, mais il ne compte pas : des règles fixes le comprennent mal. YouTube n'est pas lu : [ses règles](https://developers.google.com/youtube/terms/developer-policies-guide) interdisent de calculer une note à partir de ses données. Si moins de six sites répondent, rien n'est changé.
 
-Un voyage dont le prix normal n'est pas connu n'est gardé que dans deux cas : les membres d'un site français l'ont plébiscité, ou deux sites annoncent le même tarif. Un vol annoncé bien moins cher ailleurs est écarté. Une offre vue seulement à l'étranger doit pouvoir servir depuis la France.
+Un voyage dont le prix normal n'est pas connu n'est gardé que dans deux cas : les membres d'un site français l'ont plébiscité, ou deux sites annoncent le même tarif. Un vol annoncé bien moins cher ailleurs pour la même période laisse sa place. Une offre vue seulement à l'étranger doit pouvoir servir depuis la France.
+
+PartirOù donne le prix moyen de ses vols au départ de France. Un de ces vols est gardé s'il coûte au plus la moitié de ce prix et s'il est proche du plus bas prix relevé pour ce mois. Il reste « non vérifié » tant qu'un second site n'annonce pas le même tarif.
+
+Certains sites ne servent qu'à confirmer les offres des autres : ceux dont le traducteur ne connaît pas la langue (Pologne, Pays-Bas), et les simples listes de logiciels offerts. Deux sites de la même maison comptent pour un seul.
 
 Les règles que chaque site donne aux robots (`robots.txt`) sont relues à chaque recherche : si un site ne veut plus être lu, il ne l'est plus.
 
