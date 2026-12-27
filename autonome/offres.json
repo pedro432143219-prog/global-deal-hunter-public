@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T18:59:19Z",
+ "at": "2026-12-27T23:02:00Z",
  "sites": [
   "AppSales",
   "Cheapies",
@@ -19,7 +19,6 @@
   "Secret Flying",
   "SharewareOnSale",
   "Slickdeals",
-  "Techno360",
   "Travel-Dealz",
   "TravelFree",
   "Voyages Pirates"
@@ -29,17 +28,17 @@
   {
    "nom": "Dealabs",
    "pays": "France",
-   "lues": 318
+   "lues": 316
   },
   {
    "nom": "Mydealz",
    "pays": "Allemagne",
-   "lues": 276
+   "lues": 277
   },
   {
    "nom": "HotUKDeals",
    "pays": "Royaume-Uni",
-   "lues": 265
+   "lues": 264
   },
   {
    "nom": "Chollometro",
@@ -49,22 +48,22 @@
   {
    "nom": "Promodescuentos",
    "pays": "Mexique",
-   "lues": 155
+   "lues": 157
   },
   {
    "nom": "Preisjäger",
    "pays": "Autriche",
-   "lues": 78
+   "lues": 77
   },
   {
    "nom": "Pepper.pl",
    "pays": "Pologne",
-   "lues": 248
+   "lues": 249
   },
   {
    "nom": "Pepper.com",
    "pays": "Pays-Bas",
-   "lues": 115
+   "lues": 111
   },
   {
    "nom": "Voyages Pirates",
@@ -74,22 +73,22 @@
   {
    "nom": "OzBargain",
    "pays": "Australie",
-   "lues": 90
+   "lues": 89
   },
   {
    "nom": "Cheapies",
    "pays": "Nouvelle-Zélande",
-   "lues": 46
+   "lues": 48
   },
   {
    "nom": "PartirOù",
    "pays": "France",
-   "lues": 100
+   "lues": 102
   },
   {
    "nom": "Slickdeals",
    "pays": "États-Unis",
-   "lues": 54
+   "lues": 53
   },
   {
    "nom": "RedFlagDeals",
@@ -114,7 +113,7 @@
   {
    "nom": "Techno360",
    "pays": "Monde",
-   "lues": 10
+   "lues": 0
   },
   {
    "nom": "Secret Flying",
@@ -124,7 +123,7 @@
   {
    "nom": "Giveaway of the Day",
    "pays": "Monde",
-   "lues": 1
+   "lues": 0
   },
   {
    "nom": "SharewareOnSale",
@@ -137,7 +136,7 @@
    "lues": 20
   }
  ],
- "lues": 2246,
+ "lues": 2233,
  "pepite": null,
  "pepite_le": null,
  "connues": {
@@ -193,7 +192,8 @@
   "Secret Flying:brussels-belgium-cancun-mexico-e349-roundtrip": "2026-12-27",
   "TravelFree:flights-from-brussels-to-cancun-mexico": "2026-12-27",
   "Secret Flying:error-fare-saskatoon-canada-to-copenhagen-denmark-178-cad-roundtrip": "2026-12-27",
-  "Dealabs:3493416": "2026-12-27"
+  "Dealabs:3493416": "2026-12-27",
+  "Dealabs:3491705": "2026-12-27"
  },
  "offres": [
   {
@@ -305,7 +305,7 @@
    ],
    "savoir": [],
    "traduit": true,
-   "force": 222,
+   "force": 221,
    "sorte": "appli",
    "lieu": ""
   },
@@ -350,7 +350,7 @@
    "votes": [
     {
      "site": "Promodescuentos",
-     "points": 3501,
+     "points": 3502,
      "unite": "degres",
      "avis": 251,
      "lien": "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766"
@@ -443,9 +443,9 @@
    "fini": false,
    "avis": [
     {
-     "texte": "Je KIFFE vraiment c’est super mais dans la chanson TATTOO(version française) ce n’est pas les même paroles que quand le mode traducteur est activer quand je suis en…",
+     "texte": "Super application de musique pour les iPhone ou autres appareils d’Apple Je mis retrouve bien dans mes playlist et autres musiques Grand choix de musiques: Musique du…",
      "qui": "App Store, 5/5",
-     "date": "2026-12-24",
+     "date": "2026-12-26",
      "vo": ""
     },
     {
@@ -463,12 +463,12 @@
    ],
    "app": {
     "note": 4.8,
-    "notes": 205603,
+    "notes": 205879,
     "avis": [
      {
-      "texte": "Je KIFFE vraiment c’est super mais dans la chanson TATTOO(version française) ce n’est pas les même paroles que quand le mode traducteur est activer quand je suis en version anglaise mais sinon c trop bien vraiment continuer et mes parents se plaignent que quand l’appli a un font blanc on la voit moins mais à par ça c’est trop cool (deso c’est un peu long)",
+      "texte": "Super application de musique pour les iPhone ou autres appareils d’Apple Je mis retrouve bien dans mes playlist et autres musiques Grand choix de musiques: Musique du moment,ancienne ou bien la radio Je recommande",
       "qui": "App Store, 5/5",
-      "date": "2026-12-24",
+      "date": "2026-12-26",
       "lang": "fr",
       "points": 5
      },
@@ -531,7 +531,7 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 209,
+   "force": 210,
    "sorte": "abo",
    "lieu": ""
   },
@@ -587,7 +587,7 @@
    ],
    "app": {
     "note": 4.7,
-    "notes": 88145,
+    "notes": 88194,
     "avis": [
      {
       "texte": "Apple TV et mon premier est officiellement l’application divertissement,de vidéos série et films que j’achète de + de 10 ans je suis en accord avec les conditions de politique, d’utilisation avec Apple et c’est garantie bah oui merci Apple j’espère qu’il n’y aura pas de mauvais surprises plus tard.",
@@ -610,9 +610,9 @@
    "votes": [
     {
      "site": "Mydealz",
-     "points": 8662,
+     "points": 8694,
      "unite": "degres",
-     "avis": 562,
+     "avis": 564,
      "lien": "https://www.mydealz.de/deals/apple-tv-plus-3-monate-kostenlos-fur-fire-tv-sticks-neukunden-2897026"
     },
     {
@@ -705,14 +705,14 @@
    "votes": [
     {
      "site": "Mydealz",
-     "points": 2192,
+     "points": 2217,
      "unite": "degres",
-     "avis": 100,
+     "avis": 102,
      "lien": "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467"
     },
     {
      "site": "Promodescuentos",
-     "points": 1183,
+     "points": 1186,
      "unite": "degres",
      "avis": 34,
      "lien": "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506"
@@ -751,7 +751,7 @@
     "L'application est disponible en allemand, sans publicité et ne nécessite pas son propre compte utilisateur."
    ],
    "traduit": true,
-   "force": 140,
+   "force": 141,
    "sorte": "appli",
    "lieu": ""
   },
@@ -883,7 +883,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 2858,
+     "points": 2861,
      "unite": "degres",
      "avis": 65,
      "lien": "https://www.dealabs.com/bons-plans/lidl-3-mois-dabonnement-uber-one-offerts-3483283"
@@ -923,6 +923,136 @@
    "lieu": ""
   },
   {
+   "id": "Dealabs:3493508",
+   "ids": [
+    "Dealabs:3493508"
+   ],
+   "genre": "tech",
+   "titre": "Routeur Gaming MSI Radix AXE6600 WiFi 6E",
+   "court": "MSI Radix AXE6600 WiFi 6E",
+   "sous": "High-tech · Amazon · Tri-bande, RGB, jusqu'à 6600 Mbps, MU-MIMO, WAN/LAN 2.5G &…",
+   "resume": "Bon prix de retour pour ce Routeur Gaming MSI Radix AXE6600 WiFi 6E - Tri-bande, RGB, jusqu'à 6600 Mbps, MU-MIMO, WAN/LAN 2.5G & 4 x Ports LAN 1G.",
+   "prix": 79.99,
+   "normal": 157.93,
+   "environ": false,
+   "pays": [
+    "France"
+   ],
+   "lien": "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508",
+   "direct": "https://www.dealabs.com/visit/threadmain/3493508",
+   "page": "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508"
+   ],
+   "vendeur": "Amazon",
+   "trouve": "2026-12-27",
+   "vu": "2026-12-27",
+   "fin": "",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Dealabs",
+     "points": 2414,
+     "unite": "degres",
+     "avis": 169,
+     "lien": "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508"
+    }
+   ],
+   "plus": [
+    "Très bien notée sur Dealabs",
+    "Vendeur connu"
+   ],
+   "moins": [
+    "Fin non annoncée"
+   ],
+   "score": 80,
+   "controles": {
+    "active": true,
+    "pays": false,
+    "votes": true,
+    "vendeur": true,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [],
+   "savoir": [],
+   "traduit": false,
+   "force": 136,
+   "sorte": "tech",
+   "lieu": ""
+  },
+  {
+   "id": "Dealabs:3493416",
+   "ids": [
+    "Dealabs:3493416"
+   ],
+   "genre": "voyage",
+   "titre": "Sélection de Vols Ryanair vers Dublin, Londres, Porto…",
+   "court": "Sélection de Vols Ryanair",
+   "sous": "Voyage · avec Ryanair",
+   "resume": "Enfin une promo pour une période de vols étendue sur toute l'année 2027. Réservez avant 21/01/27 pour un voyage entre le 01/01/27 et le 31/12/27.",
+   "prix": 14.99,
+   "normal": null,
+   "environ": false,
+   "pays": [
+    "France"
+   ],
+   "lien": "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416",
+   "direct": "https://www.dealabs.com/visit/threadmain/3493416",
+   "page": "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416"
+   ],
+   "vendeur": "Ryanair",
+   "trouve": "2026-12-27",
+   "vu": "2026-12-27",
+   "fin": "",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Dealabs",
+     "points": 2288,
+     "unite": "degres",
+     "avis": 65,
+     "lien": "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416"
+    }
+   ],
+   "plus": [
+    "Très bien notée sur Dealabs",
+    "Compagnie connue"
+   ],
+   "moins": [
+    "Prix normal non indiqué",
+    "Fin non annoncée"
+   ],
+   "score": 70,
+   "controles": {
+    "active": true,
+    "pays": false,
+    "votes": true,
+    "vendeur": true,
+    "prix": false,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [],
+   "savoir": [
+    "Tarif Basic = 1 petit bagage sous le siège uniquement (40x30x20 cm), bagage cabine 10 kg en supplément.",
+    "Les conditions générales s’appliquent et les tarifs promotionnels sont soumis à disponibilité."
+   ],
+   "traduit": false,
+   "force": 128,
+   "sorte": "vol",
+   "lieu": ""
+  },
+  {
    "id": "Mydealz:2898191",
    "ids": [
     "Mydealz:2898191"
@@ -954,9 +1084,9 @@
    "votes": [
     {
      "site": "Mydealz",
-     "points": 3417,
+     "points": 3420,
      "unite": "degres",
-     "avis": 143,
+     "avis": 144,
      "lien": "https://www.mydealz.de/deals/mini-kreuzfahrt-fur-355eur-statt-60eur-kabine-fur-2-178eur-pp-23-std-ostsee-ab-stockholm-schweden-mit-viking-line-januar-2027-2898191"
     }
    ],
@@ -1040,7 +1170,7 @@
    ],
    "app": {
     "note": 4.7,
-    "notes": 535445,
+    "notes": 535560,
     "avis": [
      {
       "texte": "Il y a plein de pub. Et on peut même pas passer les musique qu’on ne veut pas écouter et les musiques que tu veux écouter en entier et bas tu peux pas. J’espère qu’ils vont enlever sa.",
@@ -1079,7 +1209,7 @@
      "site": "Chollometro",
      "points": 701,
      "unite": "degres",
-     "avis": 10,
+     "avis": 11,
      "lien": "https://www.chollometro.com/ofertas/3-meses-gratis-de-deezer-premium-duo-family-2100709"
     }
    ],
@@ -1144,7 +1274,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 4164,
+     "points": 4166,
      "unite": "degres",
      "avis": 388,
      "lien": "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-4k-nouvelle-generation-streaming-4k-simple-nouvelle-telecommande-fire-tv-alexa-3481618"
@@ -1174,138 +1304,6 @@
    "traduit": false,
    "force": 123,
    "sorte": "tech",
-   "lieu": ""
-  },
-  {
-   "id": "Dealabs:3491705",
-   "ids": [
-    "Dealabs:3491705"
-   ],
-   "genre": "tech",
-   "titre": "Ecouteurs sans fil Apple AirPods Pro",
-   "court": "Apple AirPods Pro",
-   "sous": "High-tech · Carrefour · 2ème Génération, Blanc, MTJV3ZM/A",
-   "resume": "Il faut bien sélectionner retrait au magasin pour avoir le prix. Pour les lyonnais disponible dans le magasin Ecully.",
-   "prix": 114.99,
-   "normal": 229.0,
-   "environ": false,
-   "pays": [
-    "France"
-   ],
-   "lien": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705",
-   "direct": "https://www.dealabs.com/visit/threadmain/3491705",
-   "page": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705",
-   "pages": [
-    "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705"
-   ],
-   "vendeur": "Carrefour",
-   "trouve": "2026-12-27",
-   "vu": "2026-12-27",
-   "fin": "",
-   "fini": false,
-   "avis": [],
-   "app": null,
-   "votes": [
-    {
-     "site": "Dealabs",
-     "points": 3498,
-     "unite": "degres",
-     "avis": 242,
-     "lien": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705"
-    }
-   ],
-   "plus": [
-    "Très bien notée sur Dealabs",
-    "Vendeur connu"
-   ],
-   "moins": [
-    "Fin non annoncée"
-   ],
-   "score": 80,
-   "controles": {
-    "active": true,
-    "pays": false,
-    "votes": true,
-    "vendeur": true,
-    "prix": true,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [
-    "Argent à avancer, rendu ensuite"
-   ],
-   "savoir": [],
-   "traduit": false,
-   "force": 118,
-   "sorte": "tech",
-   "lieu": ""
-  },
-  {
-   "id": "Dealabs:3493416",
-   "ids": [
-    "Dealabs:3493416"
-   ],
-   "genre": "voyage",
-   "titre": "Sélection de Vols Ryanair vers Dublin, Londres, Porto…",
-   "court": "Sélection de Vols Ryanair",
-   "sous": "Voyage · avec Ryanair",
-   "resume": "Enfin une promo pour une période de vols étendue sur toute l'année 2027. Réservez avant 21/01/27 pour un voyage entre le 01/01/27 et le 31/12/27.",
-   "prix": 14.99,
-   "normal": null,
-   "environ": false,
-   "pays": [
-    "France"
-   ],
-   "lien": "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416",
-   "direct": "https://www.dealabs.com/visit/threadmain/3493416",
-   "page": "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416",
-   "pages": [
-    "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416"
-   ],
-   "vendeur": "Ryanair",
-   "trouve": "2026-12-27",
-   "vu": "2026-12-27",
-   "fin": "2027-01-21",
-   "fini": false,
-   "avis": [],
-   "app": null,
-   "votes": [
-    {
-     "site": "Dealabs",
-     "points": 1861,
-     "unite": "degres",
-     "avis": 55,
-     "lien": "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416"
-    }
-   ],
-   "plus": [
-    "Très bien notée sur Dealabs",
-    "Compagnie connue",
-    "Fin connue : 21 janv."
-   ],
-   "moins": [
-    "Prix normal non indiqué"
-   ],
-   "score": 70,
-   "controles": {
-    "active": true,
-    "pays": false,
-    "votes": true,
-    "vendeur": true,
-    "prix": false,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [],
-   "savoir": [
-    "Tarif Basic = 1 petit bagage sous le siège uniquement (40x30x20 cm), bagage cabine 10 kg en supplément.",
-    "Les conditions générales s’appliquent et les tarifs promotionnels sont soumis à disponibilité."
-   ],
-   "traduit": false,
-   "force": 112,
-   "sorte": "vol",
    "lieu": ""
   },
   {
@@ -1340,7 +1338,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 5290,
+     "points": 5297,
      "unite": "degres",
      "avis": 121,
      "lien": "https://www.dealabs.com/bons-plans/multiprise-parafoudres-belkin-8-prises-2-usb-via-odr-11eur-3476164"
@@ -1433,7 +1431,7 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 90,
+   "force": 89,
    "sorte": "sejour",
    "lieu": "stuttgart"
   },
@@ -1559,6 +1557,71 @@
    "force": 74,
    "sorte": "depart",
    "lieu": "fes"
+  },
+  {
+   "id": "Dealabs:3491705",
+   "ids": [
+    "Dealabs:3491705"
+   ],
+   "genre": "tech",
+   "titre": "Ecouteurs sans fil Apple AirPods Pro",
+   "court": "Apple AirPods Pro",
+   "sous": "High-tech · Carrefour · 2ème Génération, Blanc, MTJV3ZM/A",
+   "resume": "Il faut bien sélectionner retrait au magasin pour avoir le prix. Pour les lyonnais disponible dans le magasin Ecully.",
+   "prix": 114.99,
+   "normal": 229.0,
+   "environ": false,
+   "pays": [
+    "France"
+   ],
+   "lien": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705",
+   "direct": "https://www.dealabs.com/visit/threadmain/3491705",
+   "page": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705"
+   ],
+   "vendeur": "Carrefour",
+   "trouve": "2026-12-27",
+   "vu": "2026-12-27",
+   "fin": "2026-12-27",
+   "fini": true,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Dealabs",
+     "points": 3498,
+     "unite": "degres",
+     "avis": 242,
+     "lien": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705"
+    }
+   ],
+   "plus": [
+    "Très bien notée sur Dealabs",
+    "Vendeur connu"
+   ],
+   "moins": [
+    "Fin non annoncée"
+   ],
+   "score": 80,
+   "controles": {
+    "active": true,
+    "pays": false,
+    "votes": true,
+    "vendeur": true,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "finie",
+   "risque": 1,
+   "conditions": [
+    "Argent à avancer, rendu ensuite"
+   ],
+   "savoir": [],
+   "traduit": false,
+   "force": 118,
+   "sorte": "tech",
+   "lieu": ""
   },
   {
    "id": "Secret Flying:error-fare-saskatoon-canada-to-copenhagen-denmark-178-cad-roundtrip",
