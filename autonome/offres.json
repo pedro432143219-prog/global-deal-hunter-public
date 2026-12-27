@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T06:09:01Z",
+ "at": "2026-12-27T13:43:48Z",
  "sites": [
   "AppSales",
   "Cheapies",
@@ -29,22 +29,22 @@
   {
    "nom": "Dealabs",
    "pays": "France",
-   "lues": 321
+   "lues": 318
   },
   {
    "nom": "Mydealz",
    "pays": "Allemagne",
-   "lues": 269
+   "lues": 274
   },
   {
    "nom": "HotUKDeals",
    "pays": "Royaume-Uni",
-   "lues": 263
+   "lues": 265
   },
   {
    "nom": "Chollometro",
    "pays": "Espagne",
-   "lues": 323
+   "lues": 304
   },
   {
    "nom": "Promodescuentos",
@@ -54,17 +54,17 @@
   {
    "nom": "Preisjäger",
    "pays": "Autriche",
-   "lues": 78
+   "lues": 79
   },
   {
    "nom": "Pepper.pl",
    "pays": "Pologne",
-   "lues": 254
+   "lues": 252
   },
   {
    "nom": "Pepper.com",
    "pays": "Pays-Bas",
-   "lues": 112
+   "lues": 113
   },
   {
    "nom": "Voyages Pirates",
@@ -74,17 +74,17 @@
   {
    "nom": "OzBargain",
    "pays": "Australie",
-   "lues": 92
+   "lues": 91
   },
   {
    "nom": "Cheapies",
    "pays": "Nouvelle-Zélande",
-   "lues": 50
+   "lues": 47
   },
   {
    "nom": "PartirOù",
    "pays": "France",
-   "lues": 97
+   "lues": 96
   },
   {
    "nom": "Slickdeals",
@@ -94,7 +94,7 @@
   {
    "nom": "RedFlagDeals",
    "pays": "Canada",
-   "lues": 14
+   "lues": 15
   },
   {
    "nom": "Fly4free",
@@ -119,17 +119,17 @@
   {
    "nom": "Secret Flying",
    "pays": "Monde",
-   "lues": 10
+   "lues": 9
   },
   {
    "nom": "Giveaway of the Day",
    "pays": "Monde",
-   "lues": 0
+   "lues": 1
   },
   {
    "nom": "SharewareOnSale",
    "pays": "Monde",
-   "lues": 3
+   "lues": 2
   },
   {
    "nom": "AppSales",
@@ -137,9 +137,9 @@
    "lues": 20
   }
  ],
- "lues": 2275,
- "pepite": "Secret Flying:error-fare-saskatoon-canada-to-copenhagen-denmark-178-cad-roundtrip",
- "pepite_le": "2026-12-27T06:09:01Z",
+ "lues": 2255,
+ "pepite": null,
+ "pepite_le": null,
  "connues": {
   "Chollometro:2121522": "2026-12-27",
   "Promodescuentos:1219766": "2026-12-27",
@@ -191,7 +191,8 @@
   "Dealabs:3492789": "2026-12-26",
   "Fly4free:flights-from-brussels-munich-to-cancun-e486": "2026-12-27",
   "Secret Flying:brussels-belgium-cancun-mexico-e349-roundtrip": "2026-12-27",
-  "TravelFree:flights-from-brussels-to-cancun-mexico": "2026-12-27"
+  "TravelFree:flights-from-brussels-to-cancun-mexico": "2026-12-27",
+  "Secret Flying:error-fare-saskatoon-canada-to-copenhagen-denmark-178-cad-roundtrip": "2026-12-27"
  },
  "offres": [
   {
@@ -258,7 +259,7 @@
    "votes": [
     {
      "site": "Pepper.com",
-     "points": 2012,
+     "points": 2013,
      "unite": "degres",
      "avis": 78,
      "lien": "https://nl.pepper.com/aanbiedingen/gratis-lifetime-licentie-voor-homsy-home-family-organizer-android-ios-web-430255"
@@ -357,7 +358,7 @@
      "site": "Pepper.pl",
      "points": 2399,
      "unite": "degres",
-     "avis": 196,
+     "avis": 178,
      "lien": "https://www.pepper.pl/promocje/specjalne-bonusy-tylko-na-chromebookach-google-ai-pro-za-darmo-na-12-miesiecy-gemini-1409600"
     },
     {
@@ -461,7 +462,7 @@
    ],
    "app": {
     "note": 4.8,
-    "notes": 205603,
+    "notes": 205790,
     "avis": [
      {
       "texte": "Je KIFFE vraiment c’est super mais dans la chanson TATTOO(version française) ce n’est pas les même paroles que quand le mode traducteur est activer quand je suis en version anglaise mais sinon c trop bien vraiment continuer et mes parents se plaignent que quand l’appli a un font blanc on la voit moins mais à par ça c’est trop cool (deso c’est un peu long)",
@@ -498,7 +499,7 @@
     },
     {
      "site": "Pepper.pl",
-     "points": 811,
+     "points": 812,
      "unite": "degres",
      "avis": 24,
      "lien": "https://www.pepper.pl/promocje/apple-music-na-3-miesiace-za-0-zl-dla-nowych-takze-rodzinnie-do-6-osob-iphone-ipad-lub-mac-1418583"
@@ -529,7 +530,7 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 213,
+   "force": 212,
    "sorte": "abo",
    "lieu": ""
   },
@@ -608,14 +609,14 @@
    "votes": [
     {
      "site": "Mydealz",
-     "points": 8580,
+     "points": 8638,
      "unite": "degres",
-     "avis": 556,
+     "avis": 557,
      "lien": "https://www.mydealz.de/deals/apple-tv-plus-3-monate-kostenlos-fur-fire-tv-sticks-neukunden-2897026"
     },
     {
      "site": "Chollometro",
-     "points": 8450,
+     "points": 8471,
      "unite": "degres",
      "avis": 197,
      "lien": "https://www.chollometro.com/ofertas/3-meses-gratis-de-apple-tv-propietarios-dispositivos-2120627"
@@ -751,7 +752,7 @@
     "Valable jusqu'au 1er mars 2027, alors que les stocks durent."
    ],
    "traduit": true,
-   "force": 142,
+   "force": 141,
    "sorte": "appli",
    "lieu": ""
   },
@@ -799,14 +800,14 @@
    "votes": [
     {
      "site": "Mydealz",
-     "points": 2174,
+     "points": 2183,
      "unite": "degres",
      "avis": 99,
      "lien": "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467"
     },
     {
      "site": "Promodescuentos",
-     "points": 1173,
+     "points": 1176,
      "unite": "degres",
      "avis": 34,
      "lien": "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506"
@@ -881,7 +882,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 2853,
+     "points": 2858,
      "unite": "degres",
      "avis": 65,
      "lien": "https://www.dealabs.com/bons-plans/lidl-3-mois-dabonnement-uber-one-offerts-3483283"
@@ -916,7 +917,7 @@
     "À la fin de la période d’essai, votre abonnement se renouvellera automatiquement au tarif standard Uber One en vigueur."
    ],
    "traduit": false,
-   "force": 137,
+   "force": 136,
    "sorte": "abo",
    "lieu": ""
   },
@@ -952,9 +953,9 @@
    "votes": [
     {
      "site": "Mydealz",
-     "points": 3414,
+     "points": 3417,
      "unite": "degres",
-     "avis": 142,
+     "avis": 143,
      "lien": "https://www.mydealz.de/deals/mini-kreuzfahrt-fur-355eur-statt-60eur-kabine-fur-2-178eur-pp-23-std-ostsee-ab-stockholm-schweden-mit-viking-line-januar-2027-2898191"
     }
    ],
@@ -1038,7 +1039,7 @@
    ],
    "app": {
     "note": 4.7,
-    "notes": 535445,
+    "notes": 535504,
     "avis": [
      {
       "texte": "Il y a plein de pub. Et on peut même pas passer les musique qu’on ne veut pas écouter et les musiques que tu veux écouter en entier et bas tu peux pas. J’espère qu’ils vont enlever sa.",
@@ -1142,9 +1143,9 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 4158,
+     "points": 4161,
      "unite": "degres",
-     "avis": 386,
+     "avis": 387,
      "lien": "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-4k-nouvelle-generation-streaming-4k-simple-nouvelle-telecommande-fire-tv-alexa-3481618"
     }
    ],
@@ -1206,7 +1207,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 5284,
+     "points": 5288,
      "unite": "degres",
      "avis": 121,
      "lien": "https://www.dealabs.com/bons-plans/multiprise-parafoudres-belkin-8-prises-2-usb-via-odr-11eur-3476164"
@@ -1271,7 +1272,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 1330,
+     "points": 1332,
      "unite": "degres",
      "avis": 20,
      "lien": "https://www.dealabs.com/bons-plans/sejour-pour-2-a-stuttgart-2j1n-dans-un-hotel-3-petit-dej-musees-mercedes-benz-et-porsche-6-autres-attractions-49eurp-jan-a-mai-3490509"
@@ -1299,7 +1300,7 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 93,
+   "force": 91,
    "sorte": "sejour",
    "lieu": "stuttgart"
   },
@@ -1335,7 +1336,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 783,
+     "points": 781,
      "unite": "degres",
      "avis": 9,
      "lien": "https://www.dealabs.com/bons-plans/vol-direct-allerretour-paris-orly-ory-santorin-jtr-grece-du-29-mars-au-5-avril-2027-bagage-inclus-3490083"
@@ -1365,7 +1366,7 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 90,
+   "force": 89,
    "sorte": "vol",
    "lieu": "santorini"
   },
@@ -1441,6 +1442,73 @@
    "traduit": false,
    "force": 89,
    "sorte": "appli",
+   "lieu": ""
+  },
+  {
+   "id": "Dealabs:3493416",
+   "ids": [
+    "Dealabs:3493416"
+   ],
+   "genre": "voyage",
+   "titre": "Sélection de Vols Ryanair vers Dublin, Londres, Porto…",
+   "court": "Sélection de Vols Ryanair",
+   "sous": "Voyage · avec Ryanair",
+   "resume": "Enfin une promo pour une période de vols étendue sur toute l'année 2027. Réservez avant 21/01/27 pour un voyage entre le 01/01/27 et le 31/12/27.",
+   "prix": 14.99,
+   "normal": null,
+   "environ": false,
+   "pays": [
+    "France"
+   ],
+   "lien": "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416",
+   "direct": "https://www.dealabs.com/visit/threadmain/3493416",
+   "page": "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416"
+   ],
+   "vendeur": "Ryanair",
+   "trouve": "2026-12-27",
+   "vu": "2026-12-27",
+   "fin": "2027-01-21",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Dealabs",
+     "points": 1191,
+     "unite": "degres",
+     "avis": 40,
+     "lien": "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416"
+    }
+   ],
+   "plus": [
+    "Très bien notée sur Dealabs",
+    "Compagnie connue",
+    "Fin connue : 21 janv."
+   ],
+   "moins": [
+    "Prix normal non indiqué"
+   ],
+   "score": 70,
+   "controles": {
+    "active": true,
+    "pays": false,
+    "votes": true,
+    "vendeur": true,
+    "prix": false,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [],
+   "savoir": [
+    "Tarif Basic = 1 petit bagage sous le siège uniquement (40x30x20 cm), bagage cabine 10 kg en supplément.",
+    "Les conditions générales s’appliquent et les tarifs promotionnels sont soumis à disponibilité."
+   ],
+   "traduit": false,
+   "force": 87,
+   "sorte": "vol",
    "lieu": ""
   },
   {
@@ -1525,8 +1593,8 @@
    "vendeur": "WestJet",
    "trouve": "2026-12-27",
    "vu": "2026-12-27",
-   "fin": "",
-   "fini": false,
+   "fin": "2026-12-27",
+   "fini": true,
    "avis": [],
    "app": null,
    "votes": [],
@@ -1547,7 +1615,7 @@
     "prix": false,
     "lien": true
    },
-   "statut": "non_verifiee",
+   "statut": "finie",
    "risque": 3,
    "conditions": [],
    "savoir": [],
