@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T23:02:00Z",
+ "at": "2026-12-28T11:58:57Z",
  "sites": [
   "AppSales",
   "Cheapies",
@@ -19,6 +19,7 @@
   "Secret Flying",
   "SharewareOnSale",
   "Slickdeals",
+  "Techno360",
   "Travel-Dealz",
   "TravelFree",
   "Voyages Pirates"
@@ -33,37 +34,37 @@
   {
    "nom": "Mydealz",
    "pays": "Allemagne",
-   "lues": 277
+   "lues": 279
   },
   {
    "nom": "HotUKDeals",
    "pays": "Royaume-Uni",
-   "lues": 264
+   "lues": 259
   },
   {
    "nom": "Chollometro",
    "pays": "Espagne",
-   "lues": 299
+   "lues": 306
   },
   {
    "nom": "Promodescuentos",
    "pays": "Mexique",
-   "lues": 157
+   "lues": 153
   },
   {
    "nom": "Preisjäger",
    "pays": "Autriche",
-   "lues": 77
+   "lues": 79
   },
   {
    "nom": "Pepper.pl",
    "pays": "Pologne",
-   "lues": 249
+   "lues": 251
   },
   {
    "nom": "Pepper.com",
    "pays": "Pays-Bas",
-   "lues": 111
+   "lues": 110
   },
   {
    "nom": "Voyages Pirates",
@@ -73,22 +74,22 @@
   {
    "nom": "OzBargain",
    "pays": "Australie",
-   "lues": 89
+   "lues": 91
   },
   {
    "nom": "Cheapies",
    "pays": "Nouvelle-Zélande",
-   "lues": 48
+   "lues": 47
   },
   {
    "nom": "PartirOù",
    "pays": "France",
-   "lues": 102
+   "lues": 104
   },
   {
    "nom": "Slickdeals",
    "pays": "États-Unis",
-   "lues": 53
+   "lues": 50
   },
   {
    "nom": "RedFlagDeals",
@@ -113,22 +114,22 @@
   {
    "nom": "Techno360",
    "pays": "Monde",
-   "lues": 0
+   "lues": 10
   },
   {
    "nom": "Secret Flying",
    "pays": "Monde",
-   "lues": 9
+   "lues": 8
   },
   {
    "nom": "Giveaway of the Day",
    "pays": "Monde",
-   "lues": 0
+   "lues": 1
   },
   {
    "nom": "SharewareOnSale",
    "pays": "Monde",
-   "lues": 2
+   "lues": 1
   },
   {
    "nom": "AppSales",
@@ -136,22 +137,22 @@
    "lues": 20
   }
  ],
- "lues": 2233,
+ "lues": 2245,
  "pepite": null,
  "pepite_le": null,
  "connues": {
-  "Chollometro:2121522": "2026-12-27",
-  "Promodescuentos:1219766": "2026-12-27",
-  "Chollometro:2108102": "2026-12-27",
-  "Dealabs:3481300": "2026-12-27",
-  "OzBargain:988204": "2026-12-27",
-  "Promodescuentos:1217272": "2026-12-27",
-  "Chollometro:2120627": "2026-12-27",
-  "Promodescuentos:1219620": "2026-12-27",
-  "Dealabs:3483283": "2026-12-27",
-  "Mydealz:2898467": "2026-12-27",
-  "Promodescuentos:1220506": "2026-12-27",
-  "Mydealz:2898191": "2026-12-27",
+  "Chollometro:2121522": "2026-12-28",
+  "Promodescuentos:1219766": "2026-12-28",
+  "Chollometro:2108102": "2026-12-28",
+  "Dealabs:3481300": "2026-12-28",
+  "OzBargain:988204": "2026-12-28",
+  "Promodescuentos:1217272": "2026-12-28",
+  "Chollometro:2120627": "2026-12-28",
+  "Promodescuentos:1219620": "2026-12-28",
+  "Dealabs:3483283": "2026-12-28",
+  "Mydealz:2898467": "2026-12-28",
+  "Promodescuentos:1220506": "2026-12-28",
+  "Mydealz:2898191": "2026-12-28",
   "Fly4free:flights-from-europe-to-bangkok-e538": "2026-12-26",
   "Fly4free:flights-from-vienna-to-bangkok-e478": "2026-12-26",
   "TravelFree:cheap-flights-vienna-bangkok": "2026-12-26",
@@ -160,40 +161,41 @@
   "Secret Flying:madrid-spain-to-the-seychelles-for-only-e471-roundtrip": "2026-12-26",
   "TravelFree:flights-from-madrid-to-seychelles": "2026-12-26",
   "TravelFree:royal-jordanian-bangkok": "2026-12-26",
-  "HotUKDeals:5059490": "2026-12-27",
-  "HotUKDeals:5057155": "2026-12-27",
-  "Mydealz:2897026": "2026-12-27",
+  "HotUKDeals:5059490": "2026-12-28",
+  "HotUKDeals:5057155": "2026-12-28",
+  "Mydealz:2897026": "2026-12-28",
   "Dealabs:3484588": "2026-12-26",
-  "Dealabs:3481618": "2026-12-27",
-  "Dealabs:3476164": "2026-12-27",
-  "Dealabs:3490509": "2026-12-27",
+  "Dealabs:3481618": "2026-12-28",
+  "Dealabs:3476164": "2026-12-28",
+  "Dealabs:3490509": "2026-12-28",
   "Dealabs:3480230": "2026-12-27",
   "Promodescuentos:1218802": "2026-12-27",
-  "Dealabs:3490083": "2026-12-27",
+  "Dealabs:3490083": "2026-12-28",
   "HotUKDeals:5071121": "2026-12-26",
-  "Pepper.pl:1418583": "2026-12-27",
-  "Pepper.pl:1409600": "2026-12-27",
-  "HotUKDeals:5051594": "2026-12-27",
-  "Mydealz:2887360": "2026-12-27",
-  "Pepper.com:430255": "2026-12-27",
-  "Pepper.pl:1404473": "2026-12-27",
-  "Preisjäger:374641": "2026-12-27",
-  "Pepper.pl:1418831": "2026-12-27",
-  "PartirOù:10388930": "2026-12-27",
-  "Chollometro:2096049": "2026-12-27",
-  "HotUKDeals:5055306": "2026-12-27",
-  "Pepper.com:430780": "2026-12-27",
-  "Pepper.pl:1404337": "2026-12-27",
-  "Chollometro:2100709": "2026-12-27",
-  "Dealabs:3477254": "2026-12-27",
-  "HotUKDeals:5055436": "2026-12-27",
+  "Pepper.pl:1418583": "2026-12-28",
+  "Pepper.pl:1409600": "2026-12-28",
+  "HotUKDeals:5051594": "2026-12-28",
+  "Mydealz:2887360": "2026-12-28",
+  "Pepper.com:430255": "2026-12-28",
+  "Pepper.pl:1404473": "2026-12-28",
+  "Preisjäger:374641": "2026-12-28",
+  "Pepper.pl:1418831": "2026-12-28",
+  "PartirOù:10388930": "2026-12-28",
+  "Chollometro:2096049": "2026-12-28",
+  "HotUKDeals:5055306": "2026-12-28",
+  "Pepper.com:430780": "2026-12-28",
+  "Pepper.pl:1404337": "2026-12-28",
+  "Chollometro:2100709": "2026-12-28",
+  "Dealabs:3477254": "2026-12-28",
+  "HotUKDeals:5055436": "2026-12-28",
   "Dealabs:3492789": "2026-12-26",
   "Fly4free:flights-from-brussels-munich-to-cancun-e486": "2026-12-27",
   "Secret Flying:brussels-belgium-cancun-mexico-e349-roundtrip": "2026-12-27",
   "TravelFree:flights-from-brussels-to-cancun-mexico": "2026-12-27",
-  "Secret Flying:error-fare-saskatoon-canada-to-copenhagen-denmark-178-cad-roundtrip": "2026-12-27",
-  "Dealabs:3493416": "2026-12-27",
-  "Dealabs:3491705": "2026-12-27"
+  "Secret Flying:error-fare-saskatoon-canada-to-copenhagen-denmark-178-cad-roundtrip": "2026-12-28",
+  "Dealabs:3493416": "2026-12-28",
+  "Dealabs:3491705": "2026-12-28",
+  "Dealabs:3493508": "2026-12-28"
  },
  "offres": [
   {
@@ -231,7 +233,7 @@
    ],
    "vendeur": "gethomsy.com",
    "trouve": "2026-12-26",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "fin": "",
    "fini": false,
    "avis": [
@@ -255,7 +257,7 @@
      }
     ],
     "lien": "https://apps.apple.com/fr/app/homsy-organisateur-familial/id6758137627",
-    "le": "2026-12-27"
+    "le": "2026-12-28"
    },
    "votes": [
     {
@@ -342,7 +344,7 @@
    ],
    "vendeur": "Google Store",
    "trouve": "2026-12-26",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "fin": "2027-01-31",
    "fini": false,
    "avis": [],
@@ -350,7 +352,7 @@
    "votes": [
     {
      "site": "Promodescuentos",
-     "points": 3502,
+     "points": 3504,
      "unite": "degres",
      "avis": 251,
      "lien": "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766"
@@ -366,7 +368,7 @@
      "site": "HotUKDeals",
      "points": 3397,
      "unite": "degres",
-     "avis": 127,
+     "avis": 128,
      "lien": "https://www.hotukdeals.com/deals/chromebook-perks-12-months-of-google-ai-pro-geforce-now-youtube-premium-more-new-or-existing-customer-5057155"
     }
    ],
@@ -438,12 +440,12 @@
    ],
    "vendeur": "Apple Music",
    "trouve": "2026-12-26",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "fin": "2027-01-06",
    "fini": false,
    "avis": [
     {
-     "texte": "Super application de musique pour les iPhone ou autres appareils d’Apple Je mis retrouve bien dans mes playlist et autres musiques Grand choix de musiques: Musique du…",
+     "texte": "Musique est une application permettant d’écouter la plupart des musiques existantes de toutes sortes !",
      "qui": "App Store, 5/5",
      "date": "2026-12-26",
      "vo": ""
@@ -466,7 +468,7 @@
     "notes": 205879,
     "avis": [
      {
-      "texte": "Super application de musique pour les iPhone ou autres appareils d’Apple Je mis retrouve bien dans mes playlist et autres musiques Grand choix de musiques: Musique du moment,ancienne ou bien la radio Je recommande",
+      "texte": "Musique est une application permettant d’écouter la plupart des musiques existantes de toutes sortes ! Applications d’écoute totalement complètes franchement je conseille avec ses centaines de millions de sons nous pouvons bien profiter !",
       "qui": "App Store, 5/5",
       "date": "2026-12-26",
       "lang": "fr",
@@ -481,7 +483,7 @@
      }
     ],
     "lien": "https://apps.apple.com/fr/app/apple-music/id1108187390",
-    "le": "2026-12-27"
+    "le": "2026-12-28"
    },
    "votes": [
     {
@@ -531,7 +533,7 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 210,
+   "force": 212,
    "sorte": "abo",
    "lieu": ""
   },
@@ -568,7 +570,7 @@
    ],
    "vendeur": "Amazon",
    "trouve": "2026-12-26",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "fin": "2027-01-25",
    "fini": false,
    "avis": [
@@ -587,7 +589,7 @@
    ],
    "app": {
     "note": 4.7,
-    "notes": 88194,
+    "notes": 88218,
     "avis": [
      {
       "texte": "Apple TV et mon premier est officiellement l’application divertissement,de vidéos série et films que j’achète de + de 10 ans je suis en accord avec les conditions de politique, d’utilisation avec Apple et c’est garantie bah oui merci Apple j’espère qu’il n’y aura pas de mauvais surprises plus tard.",
@@ -605,19 +607,19 @@
      }
     ],
     "lien": "https://apps.apple.com/fr/app/apple-tv/id1174078549",
-    "le": "2026-12-27"
+    "le": "2026-12-28"
    },
    "votes": [
     {
      "site": "Mydealz",
-     "points": 8694,
+     "points": 8723,
      "unite": "degres",
      "avis": 564,
      "lien": "https://www.mydealz.de/deals/apple-tv-plus-3-monate-kostenlos-fur-fire-tv-sticks-neukunden-2897026"
     },
     {
      "site": "Chollometro",
-     "points": 8485,
+     "points": 8545,
      "unite": "degres",
      "avis": 197,
      "lien": "https://www.chollometro.com/ofertas/3-meses-gratis-de-apple-tv-propietarios-dispositivos-2120627"
@@ -657,7 +659,7 @@
     "Après avoir téléchargé et ouvert l'application, vous devrez créer un compte Apple TV dans les 14 jours pour utiliser votre abonnement."
    ],
    "traduit": true,
-   "force": 193,
+   "force": 192,
    "sorte": "abo",
    "lieu": ""
   },
@@ -691,7 +693,7 @@
    ],
    "vendeur": "App Store",
    "trouve": "2026-12-26",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "fin": "2027-01-02",
    "fini": false,
    "avis": [],
@@ -700,19 +702,19 @@
     "notes": 0,
     "avis": [],
     "lien": "https://apps.apple.com/fr/app/mindful-body-entra%C3%AEne-suis/id6760477510",
-    "le": "2026-12-27"
+    "le": "2026-12-28"
    },
    "votes": [
     {
      "site": "Mydealz",
-     "points": 2217,
+     "points": 2237,
      "unite": "degres",
-     "avis": 102,
+     "avis": 104,
      "lien": "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467"
     },
     {
      "site": "Promodescuentos",
-     "points": 1186,
+     "points": 1190,
      "unite": "degres",
      "avis": 34,
      "lien": "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506"
@@ -785,7 +787,7 @@
    ],
    "vendeur": "App Store",
    "trouve": "2026-12-26",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "fin": "2027-03-01",
    "fini": false,
    "avis": [],
@@ -794,7 +796,7 @@
     "notes": 1,
     "avis": [],
     "lien": "https://apps.apple.com/fr/app/nod-bruit-blanc-pour-dormir/id6818187290",
-    "le": "2026-12-27"
+    "le": "2026-12-28"
    },
    "votes": [
     {
@@ -847,7 +849,7 @@
     "Valable jusqu'au 1er mars 2027, alors que les stocks durent."
    ],
    "traduit": true,
-   "force": 140,
+   "force": 137,
    "sorte": "appli",
    "lieu": ""
   },
@@ -875,7 +877,7 @@
    ],
    "vendeur": "Lidl",
    "trouve": "2026-12-26",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "fin": "2027-03-10",
    "fini": false,
    "avis": [],
@@ -883,7 +885,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 2861,
+     "points": 2863,
      "unite": "degres",
      "avis": 65,
      "lien": "https://www.dealabs.com/bons-plans/lidl-3-mois-dabonnement-uber-one-offerts-3483283"
@@ -946,7 +948,7 @@
    ],
    "vendeur": "Amazon",
    "trouve": "2026-12-27",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -954,9 +956,9 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 2414,
+     "points": 2906,
      "unite": "degres",
-     "avis": 169,
+     "avis": 190,
      "lien": "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508"
     }
    ],
@@ -1009,7 +1011,7 @@
    ],
    "vendeur": "Ryanair",
    "trouve": "2026-12-27",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -1017,9 +1019,9 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 2288,
+     "points": 3224,
      "unite": "degres",
-     "avis": 65,
+     "avis": 86,
      "lien": "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416"
     }
    ],
@@ -1048,7 +1050,7 @@
     "Les conditions générales s’appliquent et les tarifs promotionnels sont soumis à disponibilité."
    ],
    "traduit": false,
-   "force": 128,
+   "force": 129,
    "sorte": "vol",
    "lieu": ""
   },
@@ -1076,27 +1078,27 @@
    ],
    "vendeur": "vikingline.se",
    "trouve": "2026-12-26",
-   "vu": "2026-12-27",
-   "fin": "2026-12-27",
+   "vu": "2026-12-28",
+   "fin": "",
    "fini": false,
    "avis": [],
    "app": null,
    "votes": [
     {
      "site": "Mydealz",
-     "points": 3420,
+     "points": 3422,
      "unite": "degres",
-     "avis": 144,
+     "avis": 143,
      "lien": "https://www.mydealz.de/deals/mini-kreuzfahrt-fur-355eur-statt-60eur-kabine-fur-2-178eur-pp-23-std-ostsee-ab-stockholm-schweden-mit-viking-line-januar-2027-2898191"
     }
    ],
    "plus": [
     "Très bien notée sur Mydealz",
-    "Vendeur connu",
-    "Fin connue : 27 déc."
+    "Vendeur connu"
    ],
    "moins": [
-    "Vue seulement : Allemagne"
+    "Vue seulement : Allemagne",
+    "Fin non annoncée"
    ],
    "score": 80,
    "controles": {
@@ -1151,7 +1153,7 @@
    ],
    "vendeur": "Deezer",
    "trouve": "2026-12-26",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "fin": "",
    "fini": false,
    "avis": [
@@ -1188,7 +1190,7 @@
      }
     ],
     "lien": "https://apps.apple.com/fr/app/deezer-musique-podcast/id292738169",
-    "le": "2026-12-27"
+    "le": "2026-12-28"
    },
    "votes": [
     {
@@ -1266,7 +1268,7 @@
    ],
    "vendeur": "Amazon",
    "trouve": "2026-12-26",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "fin": "2026-12-29",
    "fini": false,
    "avis": [],
@@ -1274,7 +1276,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 4166,
+     "points": 4176,
      "unite": "degres",
      "avis": 388,
      "lien": "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-4k-nouvelle-generation-streaming-4k-simple-nouvelle-telecommande-fire-tv-alexa-3481618"
@@ -1307,71 +1309,6 @@
    "lieu": ""
   },
   {
-   "id": "Dealabs:3476164",
-   "ids": [
-    "Dealabs:3476164"
-   ],
-   "genre": "tech",
-   "titre": "Multiprise parafoudres Belkin",
-   "court": "Multiprise parafoudres Belkin",
-   "sous": "High-tech · Boulanger · 8 prises + 2 USB",
-   "resume": "ODR signifie offre de remboursement. Vous allez payer 27,99 puis Belkin vous rembourse la différence pour tomber à 16€.",
-   "prix": 16.79,
-   "normal": 44.99,
-   "environ": false,
-   "pays": [
-    "France"
-   ],
-   "lien": "https://www.dealabs.com/bons-plans/multiprise-parafoudres-belkin-8-prises-2-usb-via-odr-11eur-3476164",
-   "direct": "https://www.dealabs.com/visit/threadmain/3476164",
-   "page": "https://www.dealabs.com/bons-plans/multiprise-parafoudres-belkin-8-prises-2-usb-via-odr-11eur-3476164",
-   "pages": [
-    "https://www.dealabs.com/bons-plans/multiprise-parafoudres-belkin-8-prises-2-usb-via-odr-11eur-3476164"
-   ],
-   "vendeur": "Boulanger",
-   "trouve": "2026-12-26",
-   "vu": "2026-12-27",
-   "fin": "",
-   "fini": false,
-   "avis": [],
-   "app": null,
-   "votes": [
-    {
-     "site": "Dealabs",
-     "points": 5297,
-     "unite": "degres",
-     "avis": 121,
-     "lien": "https://www.dealabs.com/bons-plans/multiprise-parafoudres-belkin-8-prises-2-usb-via-odr-11eur-3476164"
-    }
-   ],
-   "plus": [
-    "Très bien notée sur Dealabs",
-    "Vendeur connu"
-   ],
-   "moins": [
-    "Fin non annoncée"
-   ],
-   "score": 80,
-   "controles": {
-    "active": true,
-    "pays": false,
-    "votes": true,
-    "vendeur": true,
-    "prix": true,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [
-    "Argent à avancer, rendu ensuite"
-   ],
-   "savoir": [],
-   "traduit": false,
-   "force": 100,
-   "sorte": "tech",
-   "lieu": ""
-  },
-  {
    "id": "Dealabs:3490509",
    "ids": [
     "Dealabs:3490509"
@@ -1395,7 +1332,7 @@
    ],
    "vendeur": "Travelcircus",
    "trouve": "2026-12-26",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "fin": "2027-01-15",
    "fini": false,
    "avis": [],
@@ -1403,7 +1340,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 1332,
+     "points": 1335,
      "unite": "degres",
      "avis": 20,
      "lien": "https://www.dealabs.com/bons-plans/sejour-pour-2-a-stuttgart-2j1n-dans-un-hotel-3-petit-dej-musees-mercedes-benz-et-porsche-6-autres-attractions-49eurp-jan-a-mai-3490509"
@@ -1431,9 +1368,83 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 89,
+   "force": 90,
    "sorte": "sejour",
    "lieu": "stuttgart"
+  },
+  {
+   "id": "Dealabs:3480230",
+   "ids": [
+    "Dealabs:3480230",
+    "Promodescuentos:1218802"
+   ],
+   "genre": "appli",
+   "titre": "Logiciels AOMEI offerts",
+   "court": "Logiciels AOMEI offerts",
+   "sous": "Logiciel Windows",
+   "resume": "AOMEI nous encore des softwares pour Noël 2026. Divers logiciels utilitaires en version Pro offerts pour ces Fêtes de fin d'année.",
+   "prix": 0,
+   "normal": null,
+   "environ": false,
+   "pays": [
+    "France",
+    "Mexique"
+   ],
+   "lien": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
+   "direct": "https://www.dealabs.com/visit/threadmain/3480230",
+   "page": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
+    "https://www.promodescuentos.com/ofertas/aomei-el-giveaway-de-este-desarrollados-con-software-en-versiones-pro-gratis-partition-assistant-pro-anyviewer-solo-y-mas-1218802"
+   ],
+   "vendeur": "AOMEI",
+   "trouve": "2026-12-28",
+   "vu": "2026-12-28",
+   "fin": "2027-01-06",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Promodescuentos",
+     "points": 633,
+     "unite": "degres",
+     "avis": 28,
+     "lien": "https://www.promodescuentos.com/ofertas/aomei-el-giveaway-de-este-desarrollados-con-software-en-versiones-pro-gratis-partition-assistant-pro-anyviewer-solo-y-mas-1218802"
+    },
+    {
+     "site": "Dealabs",
+     "points": 77,
+     "unite": "degres",
+     "avis": 10,
+     "lien": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230"
+    }
+   ],
+   "plus": [
+    "Vue dans 2 pays",
+    "Vendeur connu",
+    "Rien à payer"
+   ],
+   "moins": [
+    "Prix normal non indiqué"
+   ],
+   "score": 70,
+   "controles": {
+    "active": true,
+    "pays": true,
+    "votes": false,
+    "vendeur": true,
+    "prix": false,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [],
+   "savoir": [],
+   "traduit": false,
+   "force": 89,
+   "sorte": "appli",
+   "lieu": ""
   },
   {
    "id": "Dealabs:3490083",
@@ -1459,7 +1470,7 @@
    ],
    "vendeur": "Transavia",
    "trouve": "2026-12-26",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -1525,7 +1536,7 @@
    ],
    "vendeur": "partirou.com",
    "trouve": "2026-12-26",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -1554,9 +1565,74 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 74,
+   "force": 73,
    "sorte": "depart",
    "lieu": "fes"
+  },
+  {
+   "id": "Dealabs:3476164",
+   "ids": [
+    "Dealabs:3476164"
+   ],
+   "genre": "tech",
+   "titre": "Multiprise parafoudres Belkin",
+   "court": "Multiprise parafoudres Belkin",
+   "sous": "High-tech · Boulanger · 8 prises + 2 USB",
+   "resume": "ODR signifie offre de remboursement. Vous allez payer 27,99 puis Belkin vous rembourse la différence pour tomber à 16€.",
+   "prix": 16.79,
+   "normal": 44.99,
+   "environ": false,
+   "pays": [
+    "France"
+   ],
+   "lien": "https://www.dealabs.com/bons-plans/multiprise-parafoudres-belkin-8-prises-2-usb-via-odr-11eur-3476164",
+   "direct": "https://www.dealabs.com/visit/threadmain/3476164",
+   "page": "https://www.dealabs.com/bons-plans/multiprise-parafoudres-belkin-8-prises-2-usb-via-odr-11eur-3476164",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/multiprise-parafoudres-belkin-8-prises-2-usb-via-odr-11eur-3476164"
+   ],
+   "vendeur": "Boulanger",
+   "trouve": "2026-12-26",
+   "vu": "2026-12-27",
+   "fin": "2026-12-28",
+   "fini": true,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Dealabs",
+     "points": 5297,
+     "unite": "degres",
+     "avis": 121,
+     "lien": "https://www.dealabs.com/bons-plans/multiprise-parafoudres-belkin-8-prises-2-usb-via-odr-11eur-3476164"
+    }
+   ],
+   "plus": [
+    "Très bien notée sur Dealabs",
+    "Vendeur connu"
+   ],
+   "moins": [
+    "Fin non annoncée"
+   ],
+   "score": 80,
+   "controles": {
+    "active": true,
+    "pays": false,
+    "votes": true,
+    "vendeur": true,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "finie",
+   "risque": 1,
+   "conditions": [
+    "Argent à avancer, rendu ensuite"
+   ],
+   "savoir": [],
+   "traduit": false,
+   "force": 100,
+   "sorte": "tech",
+   "lieu": ""
   },
   {
    "id": "Dealabs:3491705",
@@ -1681,10 +1757,10 @@
   }
  ],
  "bourse": {
-  "nom": "ETHERO",
-  "cours": 0.38,
-  "variation": 26.67,
-  "lien": "https://www.boursorama.com/cours/1rPALENT/",
-  "le": "2026-12-27"
+  "nom": "CASINO GUICHARD",
+  "cours": 0.131,
+  "variation": 47.36,
+  "lien": "https://www.boursorama.com/cours/1rPCO/",
+  "le": "2026-12-28"
  }
 }
