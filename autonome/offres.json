@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T11:58:57Z",
+ "at": "2026-12-28T22:48:28Z",
  "sites": [
   "AppSales",
   "Cheapies",
@@ -29,67 +29,67 @@
   {
    "nom": "Dealabs",
    "pays": "France",
-   "lues": 316
+   "lues": 322
   },
   {
    "nom": "Mydealz",
    "pays": "Allemagne",
-   "lues": 279
+   "lues": 276
   },
   {
    "nom": "HotUKDeals",
    "pays": "Royaume-Uni",
-   "lues": 259
+   "lues": 256
   },
   {
    "nom": "Chollometro",
    "pays": "Espagne",
-   "lues": 306
+   "lues": 299
   },
   {
    "nom": "Promodescuentos",
    "pays": "Mexique",
-   "lues": 153
+   "lues": 157
   },
   {
    "nom": "Preisjäger",
    "pays": "Autriche",
-   "lues": 79
+   "lues": 82
   },
   {
    "nom": "Pepper.pl",
    "pays": "Pologne",
-   "lues": 251
+   "lues": 250
   },
   {
    "nom": "Pepper.com",
    "pays": "Pays-Bas",
-   "lues": 110
+   "lues": 113
   },
   {
    "nom": "Voyages Pirates",
    "pays": "France",
-   "lues": 25
+   "lues": 21
   },
   {
    "nom": "OzBargain",
    "pays": "Australie",
-   "lues": 91
+   "lues": 87
   },
   {
    "nom": "Cheapies",
    "pays": "Nouvelle-Zélande",
-   "lues": 47
+   "lues": 49
   },
   {
    "nom": "PartirOù",
    "pays": "France",
-   "lues": 104
+   "lues": 106
   },
   {
    "nom": "Slickdeals",
    "pays": "États-Unis",
-   "lues": 50
+   "lues": 48
   },
   {
    "nom": "RedFlagDeals",
@@ -124,7 +124,7 @@
   {
    "nom": "Giveaway of the Day",
    "pays": "Monde",
-   "lues": 1
+   "lues": 0
   },
   {
    "nom": "SharewareOnSale",
@@ -137,7 +137,7 @@
    "lues": 20
   }
  ],
- "lues": 2245,
+ "lues": 2240,
  "pepite": null,
  "pepite_le": null,
  "connues": {
@@ -168,8 +168,8 @@
   "Dealabs:3481618": "2026-12-28",
   "Dealabs:3476164": "2026-12-28",
   "Dealabs:3490509": "2026-12-28",
-  "Dealabs:3480230": "2026-12-27",
-  "Promodescuentos:1218802": "2026-12-27",
+  "Dealabs:3480230": "2026-12-28",
+  "Promodescuentos:1218802": "2026-12-28",
   "Dealabs:3490083": "2026-12-28",
   "HotUKDeals:5071121": "2026-12-26",
   "Pepper.pl:1418583": "2026-12-28",
@@ -325,7 +325,7 @@
    "sous": "Intelligence artificielle",
    "resume": "Des avantages spéciaux, juste pour les Chromebooks. Toute personne ayant un Chromebook ou un Chromebook Plus à la maison peut actuellement obtenir un paquet gratuit décent via la page officielle Google Perks.",
    "prix": 0,
-   "normal": 222.31,
+   "normal": 222.44,
    "environ": true,
    "pays": [
     "Royaume-Uni",
@@ -352,14 +352,14 @@
    "votes": [
     {
      "site": "Promodescuentos",
-     "points": 3504,
+     "points": 3509,
      "unite": "degres",
      "avis": 251,
      "lien": "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766"
     },
     {
      "site": "Pepper.pl",
-     "points": 2399,
+     "points": 2398,
      "unite": "degres",
      "avis": 178,
      "lien": "https://www.pepper.pl/promocje/specjalne-bonusy-tylko-na-chromebookach-google-ai-pro-za-darmo-na-12-miesiecy-gemini-1409600"
@@ -465,7 +465,7 @@
    ],
    "app": {
     "note": 4.8,
-    "notes": 205879,
+    "notes": 206021,
     "avis": [
      {
       "texte": "Musique est une application permettant d’écouter la plupart des musiques existantes de toutes sortes ! Applications d’écoute totalement complètes franchement je conseille avec ses centaines de millions de sons nous pouvons bien profiter !",
@@ -488,7 +488,7 @@
    "votes": [
     {
      "site": "Promodescuentos",
-     "points": 1466,
+     "points": 1464,
      "unite": "degres",
      "avis": 125,
      "lien": "https://www.promodescuentos.com/ofertas/apple-music-3-meses-gratis-plan-individual-y-familiar-1217272"
@@ -504,7 +504,7 @@
      "site": "Pepper.pl",
      "points": 812,
      "unite": "degres",
-     "avis": 24,
+     "avis": 25,
      "lien": "https://www.pepper.pl/promocje/apple-music-na-3-miesiace-za-0-zl-dla-nowych-takze-rodzinnie-do-6-osob-iphone-ipad-lub-mac-1418583"
     }
    ],
@@ -533,7 +533,7 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 212,
+   "force": 215,
    "sorte": "abo",
    "lieu": ""
   },
@@ -589,7 +589,7 @@
    ],
    "app": {
     "note": 4.7,
-    "notes": 88218,
+    "notes": 88231,
     "avis": [
      {
       "texte": "Apple TV et mon premier est officiellement l’application divertissement,de vidéos série et films que j’achète de + de 10 ans je suis en accord avec les conditions de politique, d’utilisation avec Apple et c’est garantie bah oui merci Apple j’espère qu’il n’y aura pas de mauvais surprises plus tard.",
@@ -612,16 +612,16 @@
    "votes": [
     {
      "site": "Mydealz",
-     "points": 8723,
+     "points": 8761,
      "unite": "degres",
-     "avis": 564,
+     "avis": 561,
      "lien": "https://www.mydealz.de/deals/apple-tv-plus-3-monate-kostenlos-fur-fire-tv-sticks-neukunden-2897026"
     },
     {
      "site": "Chollometro",
-     "points": 8545,
+     "points": 8583,
      "unite": "degres",
-     "avis": 197,
+     "avis": 198,
      "lien": "https://www.chollometro.com/ofertas/3-meses-gratis-de-apple-tv-propietarios-dispositivos-2120627"
     },
     {
@@ -707,7 +707,7 @@
    "votes": [
     {
      "site": "Mydealz",
-     "points": 2237,
+     "points": 2248,
      "unite": "degres",
      "avis": 104,
      "lien": "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467"
@@ -716,7 +716,7 @@
      "site": "Promodescuentos",
      "points": 1190,
      "unite": "degres",
-     "avis": 34,
+     "avis": 35,
      "lien": "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506"
     },
     {
@@ -753,8 +753,142 @@
     "L'application est disponible en allemand, sans publicité et ne nécessite pas son propre compte utilisateur."
    ],
    "traduit": true,
-   "force": 141,
+   "force": 142,
    "sorte": "appli",
+   "lieu": ""
+  },
+  {
+   "id": "Dealabs:3493508",
+   "ids": [
+    "Dealabs:3493508"
+   ],
+   "genre": "tech",
+   "titre": "Routeur Gaming MSI Radix AXE6600 WiFi 6E",
+   "court": "MSI Radix AXE6600 WiFi 6E",
+   "sous": "High-tech · Amazon · Tri-bande, RGB, jusqu'à 6600 Mbps, MU-MIMO, WAN/LAN 2.5G &…",
+   "resume": "Bon prix de retour pour ce Routeur Gaming MSI Radix AXE6600 WiFi 6E - Tri-bande, RGB, jusqu'à 6600 Mbps, MU-MIMO, WAN/LAN 2.5G & 4 x Ports LAN 1G.",
+   "prix": 79.99,
+   "normal": 157.93,
+   "environ": false,
+   "pays": [
+    "France"
+   ],
+   "lien": "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508",
+   "direct": "https://www.dealabs.com/visit/threadmain/3493508",
+   "page": "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508"
+   ],
+   "vendeur": "Amazon",
+   "trouve": "2026-12-27",
+   "vu": "2026-12-28",
+   "fin": "",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Dealabs",
+     "points": 3230,
+     "unite": "degres",
+     "avis": 222,
+     "lien": "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508"
+    }
+   ],
+   "plus": [
+    "Très bien notée sur Dealabs",
+    "Vendeur connu"
+   ],
+   "moins": [
+    "Fin non annoncée"
+   ],
+   "score": 80,
+   "controles": {
+    "active": true,
+    "pays": false,
+    "votes": true,
+    "vendeur": true,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [],
+   "savoir": [],
+   "traduit": false,
+   "force": 136,
+   "sorte": "tech",
+   "lieu": ""
+  },
+  {
+   "id": "Dealabs:3483283",
+   "ids": [
+    "Dealabs:3483283"
+   ],
+   "genre": "abo",
+   "titre": "Uber One, 3 mois offerts",
+   "court": "Uber One, 3 mois offerts",
+   "sous": "Abonnement · Lidl",
+   "resume": "Jusqu'au 10 mars 2027, 3 mois Uber One offert grâce à Lidl+. Se rendre dans votre profil > Onglet Uber One > Gérer > Se désabonner.",
+   "prix": 0,
+   "normal": null,
+   "environ": false,
+   "pays": [
+    "France"
+   ],
+   "lien": "https://www.dealabs.com/bons-plans/lidl-3-mois-dabonnement-uber-one-offerts-3483283",
+   "direct": "https://www.dealabs.com/visit/threadmain/3483283",
+   "page": "https://www.dealabs.com/bons-plans/lidl-3-mois-dabonnement-uber-one-offerts-3483283",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/lidl-3-mois-dabonnement-uber-one-offerts-3483283"
+   ],
+   "vendeur": "Lidl",
+   "trouve": "2026-12-26",
+   "vu": "2026-12-28",
+   "fin": "2027-03-10",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Dealabs",
+     "points": 2863,
+     "unite": "degres",
+     "avis": 65,
+     "lien": "https://www.dealabs.com/bons-plans/lidl-3-mois-dabonnement-uber-one-offerts-3483283"
+    }
+   ],
+   "plus": [
+    "Très bien notée sur Dealabs",
+    "Vendeur connu",
+    "Rien à payer"
+   ],
+   "moins": [
+    "Prix normal non indiqué"
+   ],
+   "score": 70,
+   "controles": {
+    "active": true,
+    "pays": false,
+    "votes": true,
+    "vendeur": true,
+    "prix": false,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [
+    "Avec l'appli gratuite Lidl Plus",
+    "Se renouvelle seul : pense à résilier",
+    "Quantité limitée"
+   ],
+   "savoir": [
+    "L’essai gratuit est réservé aux clients Lidl qui ne disposent pas d’un abonnement Uber One actif.",
+    "À la fin de la période d’essai, votre abonnement se renouvellera automatiquement au tarif standard Uber One en vigueur."
+   ],
+   "traduit": false,
+   "force": 136,
+   "sorte": "abo",
    "lieu": ""
   },
   {
@@ -849,142 +983,8 @@
     "Valable jusqu'au 1er mars 2027, alors que les stocks durent."
    ],
    "traduit": true,
-   "force": 137,
+   "force": 135,
    "sorte": "appli",
-   "lieu": ""
-  },
-  {
-   "id": "Dealabs:3483283",
-   "ids": [
-    "Dealabs:3483283"
-   ],
-   "genre": "abo",
-   "titre": "Uber One, 3 mois offerts",
-   "court": "Uber One, 3 mois offerts",
-   "sous": "Abonnement · Lidl",
-   "resume": "Jusqu'au 10 mars 2027, 3 mois Uber One offert grâce à Lidl+. Se rendre dans votre profil > Onglet Uber One > Gérer > Se désabonner.",
-   "prix": 0,
-   "normal": null,
-   "environ": false,
-   "pays": [
-    "France"
-   ],
-   "lien": "https://www.dealabs.com/bons-plans/lidl-3-mois-dabonnement-uber-one-offerts-3483283",
-   "direct": "https://www.dealabs.com/visit/threadmain/3483283",
-   "page": "https://www.dealabs.com/bons-plans/lidl-3-mois-dabonnement-uber-one-offerts-3483283",
-   "pages": [
-    "https://www.dealabs.com/bons-plans/lidl-3-mois-dabonnement-uber-one-offerts-3483283"
-   ],
-   "vendeur": "Lidl",
-   "trouve": "2026-12-26",
-   "vu": "2026-12-28",
-   "fin": "2027-03-10",
-   "fini": false,
-   "avis": [],
-   "app": null,
-   "votes": [
-    {
-     "site": "Dealabs",
-     "points": 2863,
-     "unite": "degres",
-     "avis": 65,
-     "lien": "https://www.dealabs.com/bons-plans/lidl-3-mois-dabonnement-uber-one-offerts-3483283"
-    }
-   ],
-   "plus": [
-    "Très bien notée sur Dealabs",
-    "Vendeur connu",
-    "Rien à payer"
-   ],
-   "moins": [
-    "Prix normal non indiqué"
-   ],
-   "score": 70,
-   "controles": {
-    "active": true,
-    "pays": false,
-    "votes": true,
-    "vendeur": true,
-    "prix": false,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [
-    "Avec l'appli gratuite Lidl Plus",
-    "Se renouvelle seul : pense à résilier",
-    "Quantité limitée"
-   ],
-   "savoir": [
-    "L’essai gratuit est réservé aux clients Lidl qui ne disposent pas d’un abonnement Uber One actif.",
-    "À la fin de la période d’essai, votre abonnement se renouvellera automatiquement au tarif standard Uber One en vigueur."
-   ],
-   "traduit": false,
-   "force": 136,
-   "sorte": "abo",
-   "lieu": ""
-  },
-  {
-   "id": "Dealabs:3493508",
-   "ids": [
-    "Dealabs:3493508"
-   ],
-   "genre": "tech",
-   "titre": "Routeur Gaming MSI Radix AXE6600 WiFi 6E",
-   "court": "MSI Radix AXE6600 WiFi 6E",
-   "sous": "High-tech · Amazon · Tri-bande, RGB, jusqu'à 6600 Mbps, MU-MIMO, WAN/LAN 2.5G &…",
-   "resume": "Bon prix de retour pour ce Routeur Gaming MSI Radix AXE6600 WiFi 6E - Tri-bande, RGB, jusqu'à 6600 Mbps, MU-MIMO, WAN/LAN 2.5G & 4 x Ports LAN 1G.",
-   "prix": 79.99,
-   "normal": 157.93,
-   "environ": false,
-   "pays": [
-    "France"
-   ],
-   "lien": "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508",
-   "direct": "https://www.dealabs.com/visit/threadmain/3493508",
-   "page": "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508",
-   "pages": [
-    "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508"
-   ],
-   "vendeur": "Amazon",
-   "trouve": "2026-12-27",
-   "vu": "2026-12-28",
-   "fin": "",
-   "fini": false,
-   "avis": [],
-   "app": null,
-   "votes": [
-    {
-     "site": "Dealabs",
-     "points": 2906,
-     "unite": "degres",
-     "avis": 190,
-     "lien": "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508"
-    }
-   ],
-   "plus": [
-    "Très bien notée sur Dealabs",
-    "Vendeur connu"
-   ],
-   "moins": [
-    "Fin non annoncée"
-   ],
-   "score": 80,
-   "controles": {
-    "active": true,
-    "pays": false,
-    "votes": true,
-    "vendeur": true,
-    "prix": true,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [],
-   "savoir": [],
-   "traduit": false,
-   "force": 136,
-   "sorte": "tech",
    "lieu": ""
   },
   {
@@ -1019,9 +1019,9 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 3224,
+     "points": 3716,
      "unite": "degres",
-     "avis": 86,
+     "avis": 99,
      "lien": "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416"
     }
    ],
@@ -1052,75 +1052,6 @@
    "traduit": false,
    "force": 129,
    "sorte": "vol",
-   "lieu": ""
-  },
-  {
-   "id": "Mydealz:2898191",
-   "ids": [
-    "Mydealz:2898191"
-   ],
-   "genre": "voyage",
-   "titre": "Mini croisière : cabine pour 2",
-   "court": "Mini croisière : cabine pour 2",
-   "sous": "Voyage · 23 heures Mer Baltique de Stockholm (Suède) avec Viking Line",
-   "resume": "Une croisière pour un prix café : Viking Line propose juste des mini-croisières au départ de Stockholm pour SEK 40. C'est autour de 3,55 €, pour toute la cabine, pas par personne !",
-   "prix": 3.55,
-   "normal": 60.0,
-   "environ": false,
-   "pays": [
-    "Allemagne"
-   ],
-   "lien": "https://www.mydealz.de/deals/mini-kreuzfahrt-fur-355eur-statt-60eur-kabine-fur-2-178eur-pp-23-std-ostsee-ab-stockholm-schweden-mit-viking-line-januar-2027-2898191",
-   "direct": "https://www.mydealz.de/visit/threadmain/2898191",
-   "page": "https://www.mydealz.de/deals/mini-kreuzfahrt-fur-355eur-statt-60eur-kabine-fur-2-178eur-pp-23-std-ostsee-ab-stockholm-schweden-mit-viking-line-januar-2027-2898191",
-   "pages": [
-    "https://www.mydealz.de/deals/mini-kreuzfahrt-fur-355eur-statt-60eur-kabine-fur-2-178eur-pp-23-std-ostsee-ab-stockholm-schweden-mit-viking-line-januar-2027-2898191"
-   ],
-   "vendeur": "vikingline.se",
-   "trouve": "2026-12-26",
-   "vu": "2026-12-28",
-   "fin": "",
-   "fini": false,
-   "avis": [],
-   "app": null,
-   "votes": [
-    {
-     "site": "Mydealz",
-     "points": 3422,
-     "unite": "degres",
-     "avis": 143,
-     "lien": "https://www.mydealz.de/deals/mini-kreuzfahrt-fur-355eur-statt-60eur-kabine-fur-2-178eur-pp-23-std-ostsee-ab-stockholm-schweden-mit-viking-line-januar-2027-2898191"
-    }
-   ],
-   "plus": [
-    "Très bien notée sur Mydealz",
-    "Vendeur connu"
-   ],
-   "moins": [
-    "Vue seulement : Allemagne",
-    "Fin non annoncée"
-   ],
-   "score": 80,
-   "controles": {
-    "active": true,
-    "pays": false,
-    "votes": true,
-    "vendeur": true,
-    "prix": true,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [
-    "Carte bancaire à prévoir"
-   ],
-   "savoir": [
-    "Comment faire : Inscrivez-vous gratuitement avec le Viking Line Club Sweden (selon la FAQ à partir de 18 avec adresse fixe dans l'UE), sélectionnez la date, connectez-vous, payez par carte de crédit.",
-    "Âge minimum 20 (plus jeune seulement avec les parents ou les grands-parents)."
-   ],
-   "traduit": true,
-   "force": 125,
-   "sorte": "trajet",
    "lieu": ""
   },
   {
@@ -1172,7 +1103,7 @@
    ],
    "app": {
     "note": 4.7,
-    "notes": 535560,
+    "notes": 535613,
     "avis": [
      {
       "texte": "Il y a plein de pub. Et on peut même pas passer les musique qu’on ne veut pas écouter et les musiques que tu veux écouter en entier et bas tu peux pas. J’espère qu’ils vont enlever sa.",
@@ -1202,7 +1133,7 @@
     },
     {
      "site": "Dealabs",
-     "points": 493,
+     "points": 500,
      "unite": "degres",
      "avis": 17,
      "lien": "https://www.dealabs.com/bons-plans/nouveaux-clients-3-mois-de-deezer-premium-duo-ou-famille-offerts-sans-engagement-3477254"
@@ -1276,7 +1207,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 4176,
+     "points": 4182,
      "unite": "degres",
      "avis": 388,
      "lien": "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-4k-nouvelle-generation-streaming-4k-simple-nouvelle-telecommande-fire-tv-alexa-3481618"
@@ -1304,7 +1235,7 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 123,
+   "force": 122,
    "sorte": "tech",
    "lieu": ""
   },
@@ -1340,7 +1271,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 1335,
+     "points": 1339,
      "unite": "degres",
      "avis": 20,
      "lien": "https://www.dealabs.com/bons-plans/sejour-pour-2-a-stuttgart-2j1n-dans-un-hotel-3-petit-dej-musees-mercedes-benz-et-porsche-6-autres-attractions-49eurp-jan-a-mai-3490509"
@@ -1368,83 +1299,9 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 90,
+   "force": 93,
    "sorte": "sejour",
    "lieu": "stuttgart"
-  },
-  {
-   "id": "Dealabs:3480230",
-   "ids": [
-    "Dealabs:3480230",
-    "Promodescuentos:1218802"
-   ],
-   "genre": "appli",
-   "titre": "Logiciels AOMEI offerts",
-   "court": "Logiciels AOMEI offerts",
-   "sous": "Logiciel Windows",
-   "resume": "AOMEI nous encore des softwares pour Noël 2026. Divers logiciels utilitaires en version Pro offerts pour ces Fêtes de fin d'année.",
-   "prix": 0,
-   "normal": null,
-   "environ": false,
-   "pays": [
-    "France",
-    "Mexique"
-   ],
-   "lien": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
-   "direct": "https://www.dealabs.com/visit/threadmain/3480230",
-   "page": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
-   "pages": [
-    "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
-    "https://www.promodescuentos.com/ofertas/aomei-el-giveaway-de-este-desarrollados-con-software-en-versiones-pro-gratis-partition-assistant-pro-anyviewer-solo-y-mas-1218802"
-   ],
-   "vendeur": "AOMEI",
-   "trouve": "2026-12-28",
-   "vu": "2026-12-28",
-   "fin": "2027-01-06",
-   "fini": false,
-   "avis": [],
-   "app": null,
-   "votes": [
-    {
-     "site": "Promodescuentos",
-     "points": 633,
-     "unite": "degres",
-     "avis": 28,
-     "lien": "https://www.promodescuentos.com/ofertas/aomei-el-giveaway-de-este-desarrollados-con-software-en-versiones-pro-gratis-partition-assistant-pro-anyviewer-solo-y-mas-1218802"
-    },
-    {
-     "site": "Dealabs",
-     "points": 77,
-     "unite": "degres",
-     "avis": 10,
-     "lien": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230"
-    }
-   ],
-   "plus": [
-    "Vue dans 2 pays",
-    "Vendeur connu",
-    "Rien à payer"
-   ],
-   "moins": [
-    "Prix normal non indiqué"
-   ],
-   "score": 70,
-   "controles": {
-    "active": true,
-    "pays": true,
-    "votes": false,
-    "vendeur": true,
-    "prix": false,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [],
-   "savoir": [],
-   "traduit": false,
-   "force": 89,
-   "sorte": "appli",
-   "lieu": ""
   },
   {
    "id": "Dealabs:3490083",
@@ -1508,9 +1365,155 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 88,
+   "force": 90,
    "sorte": "vol",
    "lieu": "santorini"
+  },
+  {
+   "id": "Dealabs:3480230",
+   "ids": [
+    "Dealabs:3480230",
+    "Promodescuentos:1218802"
+   ],
+   "genre": "appli",
+   "titre": "Logiciels AOMEI offerts",
+   "court": "Logiciels AOMEI offerts",
+   "sous": "Logiciel Windows",
+   "resume": "AOMEI nous encore des softwares pour Noël 2026. Divers logiciels utilitaires en version Pro offerts pour ces Fêtes de fin d'année.",
+   "prix": 0,
+   "normal": null,
+   "environ": false,
+   "pays": [
+    "France",
+    "Mexique"
+   ],
+   "lien": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
+   "direct": "https://www.dealabs.com/visit/threadmain/3480230",
+   "page": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
+    "https://www.promodescuentos.com/ofertas/aomei-el-giveaway-de-este-desarrollados-con-software-en-versiones-pro-gratis-partition-assistant-pro-anyviewer-solo-y-mas-1218802"
+   ],
+   "vendeur": "AOMEI",
+   "trouve": "2026-12-28",
+   "vu": "2026-12-28",
+   "fin": "2027-01-06",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Promodescuentos",
+     "points": 633,
+     "unite": "degres",
+     "avis": 28,
+     "lien": "https://www.promodescuentos.com/ofertas/aomei-el-giveaway-de-este-desarrollados-con-software-en-versiones-pro-gratis-partition-assistant-pro-anyviewer-solo-y-mas-1218802"
+    },
+    {
+     "site": "Dealabs",
+     "points": 77,
+     "unite": "degres",
+     "avis": 10,
+     "lien": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230"
+    }
+   ],
+   "plus": [
+    "Vue dans 2 pays",
+    "Très bien notée sur Promodescuentos",
+    "Vendeur connu"
+   ],
+   "moins": [
+    "Prix normal non indiqué"
+   ],
+   "score": 90,
+   "controles": {
+    "active": true,
+    "pays": true,
+    "votes": true,
+    "vendeur": true,
+    "prix": false,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [],
+   "savoir": [],
+   "traduit": false,
+   "force": 90,
+   "sorte": "appli",
+   "lieu": ""
+  },
+  {
+   "id": "HotUKDeals:5071121",
+   "ids": [
+    "HotUKDeals:5071121"
+   ],
+   "genre": "ia",
+   "titre": "Google AI Plus, 1 an offert",
+   "court": "Google AI Plus, 1 an offert",
+   "sous": "Intelligence artificielle · Google One",
+   "resume": "Google offre aux étudiants éligibles 12 mois de Google AI Plus entièrement gratuits, coûtant normalement 4,49 £ par mois – une économie totale de 53,88 £!",
+   "prix": 0,
+   "normal": 64.5,
+   "environ": true,
+   "pays": [
+    "Royaume-Uni"
+   ],
+   "lien": "https://www.hotukdeals.com/deals/free-12-months-google-ai-plus-gemini-subscription-400gb-cloud-storage-for-students-5071121",
+   "direct": "https://www.hotukdeals.com/visit/threadmain/5071121",
+   "page": "https://www.hotukdeals.com/deals/free-12-months-google-ai-plus-gemini-subscription-400gb-cloud-storage-for-students-5071121",
+   "pages": [
+    "https://www.hotukdeals.com/deals/free-12-months-google-ai-plus-gemini-subscription-400gb-cloud-storage-for-students-5071121"
+   ],
+   "vendeur": "Google One",
+   "trouve": "2026-12-28",
+   "vu": "2026-12-28",
+   "fin": "2026-12-31",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "HotUKDeals",
+     "points": 597,
+     "unite": "degres",
+     "avis": 18,
+     "lien": "https://www.hotukdeals.com/deals/free-12-months-google-ai-plus-gemini-subscription-400gb-cloud-storage-for-students-5071121"
+    }
+   ],
+   "plus": [
+    "Très bien notée sur HotUKDeals",
+    "Vendeur connu",
+    "Rien à payer"
+   ],
+   "moins": [
+    "Vue seulement : Royaume-Uni"
+   ],
+   "score": 80,
+   "controles": {
+    "active": true,
+    "pays": false,
+    "votes": true,
+    "vendeur": true,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [
+    "Réservé aux étudiants",
+    "Peut-être réservé aux nouveaux clients",
+    "Carte bancaire à prévoir",
+    "Se renouvelle seul : pense à résilier"
+   ],
+   "savoir": [
+    "Doit être un étudiant admissible à l'enseignement supérieur.",
+    "Le statut d'étudiant doit être vérifié par SheerID."
+   ],
+   "traduit": true,
+   "force": 43,
+   "sorte": "ia",
+   "lieu": ""
   },
   {
    "id": "PartirOù:10388930",
@@ -1568,6 +1571,75 @@
    "force": 73,
    "sorte": "depart",
    "lieu": "fes"
+  },
+  {
+   "id": "Mydealz:2898191",
+   "ids": [
+    "Mydealz:2898191"
+   ],
+   "genre": "voyage",
+   "titre": "Mini croisière : cabine pour 2",
+   "court": "Mini croisière : cabine pour 2",
+   "sous": "Voyage · 23 heures Mer Baltique de Stockholm (Suède) avec Viking Line",
+   "resume": "Une croisière pour un prix café : Viking Line propose juste des mini-croisières au départ de Stockholm pour SEK 40. C'est autour de 3,55 €, pour toute la cabine, pas par personne !",
+   "prix": 3.55,
+   "normal": 60.0,
+   "environ": false,
+   "pays": [
+    "Allemagne"
+   ],
+   "lien": "https://www.mydealz.de/deals/mini-kreuzfahrt-fur-355eur-statt-60eur-kabine-fur-2-178eur-pp-23-std-ostsee-ab-stockholm-schweden-mit-viking-line-januar-2027-2898191",
+   "direct": "https://www.mydealz.de/visit/threadmain/2898191",
+   "page": "https://www.mydealz.de/deals/mini-kreuzfahrt-fur-355eur-statt-60eur-kabine-fur-2-178eur-pp-23-std-ostsee-ab-stockholm-schweden-mit-viking-line-januar-2027-2898191",
+   "pages": [
+    "https://www.mydealz.de/deals/mini-kreuzfahrt-fur-355eur-statt-60eur-kabine-fur-2-178eur-pp-23-std-ostsee-ab-stockholm-schweden-mit-viking-line-januar-2027-2898191"
+   ],
+   "vendeur": "vikingline.se",
+   "trouve": "2026-12-26",
+   "vu": "2026-12-28",
+   "fin": "2026-12-28",
+   "fini": true,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Mydealz",
+     "points": 3422,
+     "unite": "degres",
+     "avis": 143,
+     "lien": "https://www.mydealz.de/deals/mini-kreuzfahrt-fur-355eur-statt-60eur-kabine-fur-2-178eur-pp-23-std-ostsee-ab-stockholm-schweden-mit-viking-line-januar-2027-2898191"
+    }
+   ],
+   "plus": [
+    "Très bien notée sur Mydealz",
+    "Vendeur connu"
+   ],
+   "moins": [
+    "Vue seulement : Allemagne",
+    "Fin non annoncée"
+   ],
+   "score": 80,
+   "controles": {
+    "active": true,
+    "pays": false,
+    "votes": true,
+    "vendeur": true,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "finie",
+   "risque": 1,
+   "conditions": [
+    "Carte bancaire à prévoir"
+   ],
+   "savoir": [
+    "Comment faire : Inscrivez-vous gratuitement avec le Viking Line Club Sweden (selon la FAQ à partir de 18 avec adresse fixe dans l'UE), sélectionnez la date, connectez-vous, payez par carte de crédit.",
+    "Âge minimum 20 (plus jeune seulement avec les parents ou les grands-parents)."
+   ],
+   "traduit": true,
+   "force": 125,
+   "sorte": "trajet",
+   "lieu": ""
   },
   {
    "id": "Dealabs:3476164",
@@ -1698,68 +1770,12 @@
    "force": 118,
    "sorte": "tech",
    "lieu": ""
-  },
-  {
-   "id": "Secret Flying:error-fare-saskatoon-canada-to-copenhagen-denmark-178-cad-roundtrip",
-   "ids": [
-    "Secret Flying:error-fare-saskatoon-canada-to-copenhagen-denmark-178-cad-roundtrip"
-   ],
-   "genre": "erreur",
-   "titre": "Vol Saskatoon – Copenhague",
-   "court": "Vol Saskatoon – Copenhague",
-   "sous": "Erreur de prix · avec WestJet",
-   "resume": "Billet aller-retour à partir de 166,43 €, avec WestJet. Dates : mai – juin 2027.",
-   "prix": 166.43,
-   "normal": null,
-   "environ": true,
-   "pays": [
-    "Canada"
-   ],
-   "lien": "https://www.secretflying.com/posts/error-fare-saskatoon-canada-to-copenhagen-denmark-178-cad-roundtrip/",
-   "direct": "",
-   "page": "https://www.secretflying.com/posts/error-fare-saskatoon-canada-to-copenhagen-denmark-178-cad-roundtrip/",
-   "pages": [
-    "https://www.secretflying.com/posts/error-fare-saskatoon-canada-to-copenhagen-denmark-178-cad-roundtrip/"
-   ],
-   "vendeur": "WestJet",
-   "trouve": "2026-12-27",
-   "vu": "2026-12-27",
-   "fin": "2026-12-27",
-   "fini": true,
-   "avis": [],
-   "app": null,
-   "votes": [],
-   "plus": [
-    "Compagnie connue"
-   ],
-   "moins": [
-    "Le vendeur peut annuler la commande",
-    "Prix normal non indiqué",
-    "Fin non annoncée"
-   ],
-   "score": 50,
-   "controles": {
-    "active": true,
-    "pays": false,
-    "votes": false,
-    "vendeur": true,
-    "prix": false,
-    "lien": true
-   },
-   "statut": "finie",
-   "risque": 3,
-   "conditions": [],
-   "savoir": [],
-   "traduit": true,
-   "force": 40,
-   "sorte": "erreur",
-   "lieu": "copenhagen"
   }
  ],
  "bourse": {
   "nom": "CASINO GUICHARD",
-  "cours": 0.131,
-  "variation": 47.36,
+  "cours": 0.1272,
+  "variation": 43.08,
   "lien": "https://www.boursorama.com/cours/1rPCO/",
   "le": "2026-12-28"
  }
