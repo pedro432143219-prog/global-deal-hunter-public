@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T22:48:28Z",
+ "at": "2026-12-29T13:46:44Z",
  "sites": [
   "AppSales",
   "Cheapies",
@@ -17,7 +17,6 @@
   "Promodescuentos",
   "RedFlagDeals",
   "Secret Flying",
-  "SharewareOnSale",
   "Slickdeals",
   "Techno360",
   "Travel-Dealz",
@@ -29,27 +28,27 @@
   {
    "nom": "Dealabs",
    "pays": "France",
-   "lues": 322
+   "lues": 328
   },
   {
    "nom": "Mydealz",
    "pays": "Allemagne",
-   "lues": 276
+   "lues": 283
   },
   {
    "nom": "HotUKDeals",
    "pays": "Royaume-Uni",
-   "lues": 256
+   "lues": 259
   },
   {
    "nom": "Chollometro",
    "pays": "Espagne",
-   "lues": 299
+   "lues": 308
   },
   {
    "nom": "Promodescuentos",
    "pays": "Mexique",
-   "lues": 157
+   "lues": 159
   },
   {
    "nom": "Preisjäger",
@@ -59,17 +58,17 @@
   {
    "nom": "Pepper.pl",
    "pays": "Pologne",
-   "lues": 250
+   "lues": 249
   },
   {
    "nom": "Pepper.com",
    "pays": "Pays-Bas",
-   "lues": 113
+   "lues": 112
   },
   {
    "nom": "Voyages Pirates",
    "pays": "France",
-   "lues": 21
+   "lues": 23
   },
   {
    "nom": "OzBargain",
@@ -79,22 +78,22 @@
   {
    "nom": "Cheapies",
    "pays": "Nouvelle-Zélande",
-   "lues": 49
+   "lues": 48
   },
   {
    "nom": "PartirOù",
    "pays": "France",
-   "lues": 106
+   "lues": 107
   },
   {
    "nom": "Slickdeals",
    "pays": "États-Unis",
-   "lues": 48
+   "lues": 45
   },
   {
    "nom": "RedFlagDeals",
    "pays": "Canada",
-   "lues": 15
+   "lues": 13
   },
   {
    "nom": "Fly4free",
@@ -119,17 +118,17 @@
   {
    "nom": "Secret Flying",
    "pays": "Monde",
-   "lues": 8
+   "lues": 9
   },
   {
    "nom": "Giveaway of the Day",
    "pays": "Monde",
-   "lues": 0
+   "lues": 1
   },
   {
    "nom": "SharewareOnSale",
    "pays": "Monde",
-   "lues": 1
+   "lues": 0
   },
   {
    "nom": "AppSales",
@@ -137,22 +136,22 @@
    "lues": 20
   }
  ],
- "lues": 2240,
+ "lues": 2263,
  "pepite": null,
  "pepite_le": null,
  "connues": {
-  "Chollometro:2121522": "2026-12-28",
-  "Promodescuentos:1219766": "2026-12-28",
-  "Chollometro:2108102": "2026-12-28",
-  "Dealabs:3481300": "2026-12-28",
-  "OzBargain:988204": "2026-12-28",
-  "Promodescuentos:1217272": "2026-12-28",
-  "Chollometro:2120627": "2026-12-28",
-  "Promodescuentos:1219620": "2026-12-28",
-  "Dealabs:3483283": "2026-12-28",
-  "Mydealz:2898467": "2026-12-28",
-  "Promodescuentos:1220506": "2026-12-28",
-  "Mydealz:2898191": "2026-12-28",
+  "Chollometro:2121522": "2026-12-29",
+  "Promodescuentos:1219766": "2026-12-29",
+  "Chollometro:2108102": "2026-12-29",
+  "Dealabs:3481300": "2026-12-29",
+  "OzBargain:988204": "2026-12-29",
+  "Promodescuentos:1217272": "2026-12-29",
+  "Chollometro:2120627": "2026-12-29",
+  "Promodescuentos:1219620": "2026-12-29",
+  "Dealabs:3483283": "2026-12-29",
+  "Mydealz:2898467": "2026-12-29",
+  "Promodescuentos:1220506": "2026-12-29",
+  "Mydealz:2898191": "2026-12-29",
   "Fly4free:flights-from-europe-to-bangkok-e538": "2026-12-26",
   "Fly4free:flights-from-vienna-to-bangkok-e478": "2026-12-26",
   "TravelFree:cheap-flights-vienna-bangkok": "2026-12-26",
@@ -161,156 +160,43 @@
   "Secret Flying:madrid-spain-to-the-seychelles-for-only-e471-roundtrip": "2026-12-26",
   "TravelFree:flights-from-madrid-to-seychelles": "2026-12-26",
   "TravelFree:royal-jordanian-bangkok": "2026-12-26",
-  "HotUKDeals:5059490": "2026-12-28",
-  "HotUKDeals:5057155": "2026-12-28",
-  "Mydealz:2897026": "2026-12-28",
+  "HotUKDeals:5059490": "2026-12-29",
+  "HotUKDeals:5057155": "2026-12-29",
+  "Mydealz:2897026": "2026-12-29",
   "Dealabs:3484588": "2026-12-26",
-  "Dealabs:3481618": "2026-12-28",
-  "Dealabs:3476164": "2026-12-28",
-  "Dealabs:3490509": "2026-12-28",
-  "Dealabs:3480230": "2026-12-28",
-  "Promodescuentos:1218802": "2026-12-28",
-  "Dealabs:3490083": "2026-12-28",
-  "HotUKDeals:5071121": "2026-12-26",
-  "Pepper.pl:1418583": "2026-12-28",
-  "Pepper.pl:1409600": "2026-12-28",
-  "HotUKDeals:5051594": "2026-12-28",
-  "Mydealz:2887360": "2026-12-28",
-  "Pepper.com:430255": "2026-12-28",
-  "Pepper.pl:1404473": "2026-12-28",
-  "Preisjäger:374641": "2026-12-28",
-  "Pepper.pl:1418831": "2026-12-28",
-  "PartirOù:10388930": "2026-12-28",
-  "Chollometro:2096049": "2026-12-28",
-  "HotUKDeals:5055306": "2026-12-28",
-  "Pepper.com:430780": "2026-12-28",
-  "Pepper.pl:1404337": "2026-12-28",
-  "Chollometro:2100709": "2026-12-28",
-  "Dealabs:3477254": "2026-12-28",
-  "HotUKDeals:5055436": "2026-12-28",
+  "Dealabs:3481618": "2026-12-29",
+  "Dealabs:3476164": "2026-12-29",
+  "Dealabs:3490509": "2026-12-29",
+  "Dealabs:3480230": "2026-12-29",
+  "Promodescuentos:1218802": "2026-12-29",
+  "Dealabs:3490083": "2026-12-29",
+  "HotUKDeals:5071121": "2026-12-29",
+  "Pepper.pl:1418583": "2026-12-29",
+  "Pepper.pl:1409600": "2026-12-29",
+  "HotUKDeals:5051594": "2026-12-29",
+  "Mydealz:2887360": "2026-12-29",
+  "Pepper.com:430255": "2026-12-29",
+  "Pepper.pl:1404473": "2026-12-29",
+  "Preisjäger:374641": "2026-12-29",
+  "Pepper.pl:1418831": "2026-12-29",
+  "PartirOù:10388930": "2026-12-29",
+  "Chollometro:2096049": "2026-12-29",
+  "HotUKDeals:5055306": "2026-12-29",
+  "Pepper.com:430780": "2026-12-29",
+  "Pepper.pl:1404337": "2026-12-29",
+  "Chollometro:2100709": "2026-12-29",
+  "Dealabs:3477254": "2026-12-29",
+  "HotUKDeals:5055436": "2026-12-29",
   "Dealabs:3492789": "2026-12-26",
   "Fly4free:flights-from-brussels-munich-to-cancun-e486": "2026-12-27",
   "Secret Flying:brussels-belgium-cancun-mexico-e349-roundtrip": "2026-12-27",
   "TravelFree:flights-from-brussels-to-cancun-mexico": "2026-12-27",
   "Secret Flying:error-fare-saskatoon-canada-to-copenhagen-denmark-178-cad-roundtrip": "2026-12-28",
-  "Dealabs:3493416": "2026-12-28",
-  "Dealabs:3491705": "2026-12-28",
-  "Dealabs:3493508": "2026-12-28"
+  "Dealabs:3493416": "2026-12-29",
+  "Dealabs:3491705": "2026-12-29",
+  "Dealabs:3493508": "2026-12-29"
  },
  "offres": [
-  {
-   "id": "Chollometro:2096049",
-   "ids": [
-    "Chollometro:2096049",
-    "HotUKDeals:5051594",
-    "Mydealz:2887360",
-    "Pepper.com:430255",
-    "Pepper.pl:1404473"
-   ],
-   "genre": "appli",
-   "titre": "Homsy, offert à vie",
-   "court": "Homsy, offert à vie",
-   "sous": "Application iPhone, Android",
-   "resume": "Homsy — Organisateur de gestion et de famille. Homsy est l'application de gestion de maison tout-en-un qui maintient l'ensemble de votre ménage organisé.",
-   "prix": 0,
-   "normal": 59.0,
-   "environ": false,
-   "pays": [
-    "Royaume-Uni",
-    "Allemagne",
-    "Espagne",
-    "Pays-Bas",
-    "Pologne"
-   ],
-   "lien": "https://www.hotukdeals.com/deals/homsy-home-and-family-organizer-free-lifetime-pro-android-ios-5051594",
-   "direct": "https://www.hotukdeals.com/visit/threadmain/5051594",
-   "page": "https://www.hotukdeals.com/deals/homsy-home-and-family-organizer-free-lifetime-pro-android-ios-5051594",
-   "pages": [
-    "https://www.hotukdeals.com/deals/homsy-home-and-family-organizer-free-lifetime-pro-android-ios-5051594",
-    "https://www.mydealz.de/deals/homsy-haus-familienplaner-pro-lifetime-kostenlos-ios-android-web-statt-5999-eur-2887360",
-    "https://www.chollometro.com/ofertas/homsy-family-organizer-androidios-2096049",
-    "https://nl.pepper.com/aanbiedingen/gratis-lifetime-licentie-voor-homsy-home-family-organizer-android-ios-web-430255"
-   ],
-   "vendeur": "gethomsy.com",
-   "trouve": "2026-12-26",
-   "vu": "2026-12-28",
-   "fin": "",
-   "fini": false,
-   "avis": [
-    {
-     "texte": "Je viens de commencer à utiliser l’application c’est vraiment top maintenant chacun sait ce qu’il doit faire dans la maison plus besoin de se répéter et surtout fini les…",
-     "qui": "App Store, 5/5",
-     "date": "2026-10-09",
-     "vo": ""
-    }
-   ],
-   "app": {
-    "note": null,
-    "notes": 4,
-    "avis": [
-     {
-      "texte": "Je viens de commencer à utiliser l’application c’est vraiment top maintenant chacun sait ce qu’il doit faire dans la maison plus besoin de se répéter et surtout fini les oublie et les excuse!",
-      "qui": "App Store, 5/5",
-      "date": "2026-10-09",
-      "lang": "fr",
-      "points": 5
-     }
-    ],
-    "lien": "https://apps.apple.com/fr/app/homsy-organisateur-familial/id6758137627",
-    "le": "2026-12-28"
-   },
-   "votes": [
-    {
-     "site": "Pepper.com",
-     "points": 2013,
-     "unite": "degres",
-     "avis": 78,
-     "lien": "https://nl.pepper.com/aanbiedingen/gratis-lifetime-licentie-voor-homsy-home-family-organizer-android-ios-web-430255"
-    },
-    {
-     "site": "Pepper.pl",
-     "points": 977,
-     "unite": "degres",
-     "avis": 70,
-     "lien": "https://www.pepper.pl/promocje/rodzinny-organizer-homsy-aplikacja-rodzinna-za-darmo-na-android-i-ios-w-appstore-1404473"
-    },
-    {
-     "site": "Chollometro",
-     "points": 4660,
-     "unite": "degres",
-     "avis": 62,
-     "lien": "https://www.chollometro.com/ofertas/homsy-family-organizer-androidios-2096049"
-    }
-   ],
-   "plus": [
-    "Vue dans 5 pays",
-    "Très bien notée sur Chollometro",
-    "Rien à payer"
-   ],
-   "moins": [
-    "Vendeur peu connu",
-    "Fin non annoncée"
-   ],
-   "score": 85,
-   "controles": {
-    "active": true,
-    "pays": true,
-    "votes": true,
-    "vendeur": false,
-    "prix": true,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 2,
-   "conditions": [
-    "Code : LIFETIME"
-   ],
-   "savoir": [],
-   "traduit": true,
-   "force": 221,
-   "sorte": "appli",
-   "lieu": ""
-  },
   {
    "id": "Chollometro:2121522",
    "ids": [
@@ -344,7 +230,7 @@
    ],
    "vendeur": "Google Store",
    "trouve": "2026-12-26",
-   "vu": "2026-12-28",
+   "vu": "2026-12-29",
    "fin": "2027-01-31",
    "fini": false,
    "avis": [],
@@ -366,7 +252,7 @@
     },
     {
      "site": "HotUKDeals",
-     "points": 3397,
+     "points": 3400,
      "unite": "degres",
      "avis": 128,
      "lien": "https://www.hotukdeals.com/deals/chromebook-perks-12-months-of-google-ai-pro-geforce-now-youtube-premium-more-new-or-existing-customer-5057155"
@@ -440,14 +326,14 @@
    ],
    "vendeur": "Apple Music",
    "trouve": "2026-12-26",
-   "vu": "2026-12-28",
+   "vu": "2026-12-29",
    "fin": "2027-01-06",
    "fini": false,
    "avis": [
     {
-     "texte": "Musique est une application permettant d’écouter la plupart des musiques existantes de toutes sortes !",
-     "qui": "App Store, 5/5",
-     "date": "2026-12-26",
+     "texte": "App relativement très bien conçue, un peu plus limitée niveau catalogue, et la fonction radio ne marche pas bien, par contre la qualité sonore est vraiment meilleure, je…",
+     "qui": "App Store, 4/5",
+     "date": "2026-12-27",
      "vo": ""
     },
     {
@@ -465,14 +351,14 @@
    ],
    "app": {
     "note": 4.8,
-    "notes": 206021,
+    "notes": 206181,
     "avis": [
      {
-      "texte": "Musique est une application permettant d’écouter la plupart des musiques existantes de toutes sortes ! Applications d’écoute totalement complètes franchement je conseille avec ses centaines de millions de sons nous pouvons bien profiter !",
-      "qui": "App Store, 5/5",
-      "date": "2026-12-26",
+      "texte": "App relativement très bien conçue, un peu plus limitée niveau catalogue, et la fonction radio ne marche pas bien, par contre la qualité sonore est vraiment meilleure, je redécouvre des albums entiers",
+      "qui": "App Store, 4/5",
+      "date": "2026-12-27",
       "lang": "fr",
-      "points": 5
+      "points": 4
      },
      {
       "texte": "Je ne comprend pas pourquoi certaines musiques sont disponibles pendant une durée limité alors que l’album vient de sortir. Il est inscrit \"Cet élément est actuellement indisponible dans votre pays ou région.\" Alors que j’habite sur Paris. Si on pouvait m’apporter une réponse ça serait cool merci :)",
@@ -483,19 +369,19 @@
      }
     ],
     "lien": "https://apps.apple.com/fr/app/apple-music/id1108187390",
-    "le": "2026-12-28"
+    "le": "2026-12-29"
    },
    "votes": [
     {
      "site": "Promodescuentos",
-     "points": 1464,
+     "points": 1467,
      "unite": "degres",
      "avis": 125,
      "lien": "https://www.promodescuentos.com/ofertas/apple-music-3-meses-gratis-plan-individual-y-familiar-1217272"
     },
     {
      "site": "Chollometro",
-     "points": 2688,
+     "points": 2695,
      "unite": "degres",
      "avis": 27,
      "lien": "https://www.chollometro.com/ofertas/gratis-3-meses-de-apple-music-2108102"
@@ -533,7 +419,7 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 215,
+   "force": 214,
    "sorte": "abo",
    "lieu": ""
   },
@@ -570,7 +456,7 @@
    ],
    "vendeur": "Amazon",
    "trouve": "2026-12-26",
-   "vu": "2026-12-28",
+   "vu": "2026-12-29",
    "fin": "2027-01-25",
    "fini": false,
    "avis": [
@@ -589,7 +475,7 @@
    ],
    "app": {
     "note": 4.7,
-    "notes": 88231,
+    "notes": 88277,
     "avis": [
      {
       "texte": "Apple TV et mon premier est officiellement l’application divertissement,de vidéos série et films que j’achète de + de 10 ans je suis en accord avec les conditions de politique, d’utilisation avec Apple et c’est garantie bah oui merci Apple j’espère qu’il n’y aura pas de mauvais surprises plus tard.",
@@ -607,26 +493,26 @@
      }
     ],
     "lien": "https://apps.apple.com/fr/app/apple-tv/id1174078549",
-    "le": "2026-12-28"
+    "le": "2026-12-29"
    },
    "votes": [
     {
      "site": "Mydealz",
-     "points": 8761,
+     "points": 8842,
      "unite": "degres",
-     "avis": 561,
+     "avis": 564,
      "lien": "https://www.mydealz.de/deals/apple-tv-plus-3-monate-kostenlos-fur-fire-tv-sticks-neukunden-2897026"
     },
     {
      "site": "Chollometro",
-     "points": 8583,
+     "points": 8633,
      "unite": "degres",
      "avis": 198,
      "lien": "https://www.chollometro.com/ofertas/3-meses-gratis-de-apple-tv-propietarios-dispositivos-2120627"
     },
     {
      "site": "Promodescuentos",
-     "points": 1737,
+     "points": 1750,
      "unite": "degres",
      "avis": 89,
      "lien": "https://www.promodescuentos.com/ofertas/amazon-3-meses-gratis-de-apple-tv-para-dispositivos-fire-tv-1219620"
@@ -693,7 +579,7 @@
    ],
    "vendeur": "App Store",
    "trouve": "2026-12-26",
-   "vu": "2026-12-28",
+   "vu": "2026-12-29",
    "fin": "2027-01-02",
    "fini": false,
    "avis": [],
@@ -702,19 +588,19 @@
     "notes": 0,
     "avis": [],
     "lien": "https://apps.apple.com/fr/app/mindful-body-entra%C3%AEne-suis/id6760477510",
-    "le": "2026-12-28"
+    "le": "2026-12-29"
    },
    "votes": [
     {
      "site": "Mydealz",
-     "points": 2248,
+     "points": 2253,
      "unite": "degres",
      "avis": 104,
      "lien": "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467"
     },
     {
      "site": "Promodescuentos",
-     "points": 1190,
+     "points": 1191,
      "unite": "degres",
      "avis": 35,
      "lien": "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506"
@@ -753,71 +639,8 @@
     "L'application est disponible en allemand, sans publicité et ne nécessite pas son propre compte utilisateur."
    ],
    "traduit": true,
-   "force": 142,
+   "force": 143,
    "sorte": "appli",
-   "lieu": ""
-  },
-  {
-   "id": "Dealabs:3493508",
-   "ids": [
-    "Dealabs:3493508"
-   ],
-   "genre": "tech",
-   "titre": "Routeur Gaming MSI Radix AXE6600 WiFi 6E",
-   "court": "MSI Radix AXE6600 WiFi 6E",
-   "sous": "High-tech · Amazon · Tri-bande, RGB, jusqu'à 6600 Mbps, MU-MIMO, WAN/LAN 2.5G &…",
-   "resume": "Bon prix de retour pour ce Routeur Gaming MSI Radix AXE6600 WiFi 6E - Tri-bande, RGB, jusqu'à 6600 Mbps, MU-MIMO, WAN/LAN 2.5G & 4 x Ports LAN 1G.",
-   "prix": 79.99,
-   "normal": 157.93,
-   "environ": false,
-   "pays": [
-    "France"
-   ],
-   "lien": "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508",
-   "direct": "https://www.dealabs.com/visit/threadmain/3493508",
-   "page": "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508",
-   "pages": [
-    "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508"
-   ],
-   "vendeur": "Amazon",
-   "trouve": "2026-12-27",
-   "vu": "2026-12-28",
-   "fin": "",
-   "fini": false,
-   "avis": [],
-   "app": null,
-   "votes": [
-    {
-     "site": "Dealabs",
-     "points": 3230,
-     "unite": "degres",
-     "avis": 222,
-     "lien": "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508"
-    }
-   ],
-   "plus": [
-    "Très bien notée sur Dealabs",
-    "Vendeur connu"
-   ],
-   "moins": [
-    "Fin non annoncée"
-   ],
-   "score": 80,
-   "controles": {
-    "active": true,
-    "pays": false,
-    "votes": true,
-    "vendeur": true,
-    "prix": true,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [],
-   "savoir": [],
-   "traduit": false,
-   "force": 136,
-   "sorte": "tech",
    "lieu": ""
   },
   {
@@ -844,7 +667,7 @@
    ],
    "vendeur": "Lidl",
    "trouve": "2026-12-26",
-   "vu": "2026-12-28",
+   "vu": "2026-12-29",
    "fin": "2027-03-10",
    "fini": false,
    "avis": [],
@@ -852,7 +675,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 2863,
+     "points": 2865,
      "unite": "degres",
      "avis": 65,
      "lien": "https://www.dealabs.com/bons-plans/lidl-3-mois-dabonnement-uber-one-offerts-3483283"
@@ -892,102 +715,6 @@
    "lieu": ""
   },
   {
-   "id": "HotUKDeals:5055306",
-   "ids": [
-    "HotUKDeals:5055306",
-    "Pepper.com:430780",
-    "Pepper.pl:1404337"
-   ],
-   "genre": "appli",
-   "titre": "Nod, offert à vie",
-   "court": "Nod, offert à vie",
-   "sous": "Application iPhone",
-   "resume": "Avec le code d'offre Apple APPHUNTLIFE, vous déverrouillez la version gratuite Lifetime de l'application iOS Nod : Sleep Sounds, White Noise (iPhone, iPad et Mac).",
-   "prix": 0,
-   "normal": 59.99,
-   "environ": false,
-   "pays": [
-    "Royaume-Uni",
-    "Pologne",
-    "Pays-Bas"
-   ],
-   "lien": "https://www.hotukdeals.com/deals/nod-sleep-sounds-white-noise-free-premium-lifetime-ios-5055306",
-   "direct": "https://www.hotukdeals.com/visit/threadmain/5055306",
-   "page": "https://www.hotukdeals.com/deals/nod-sleep-sounds-white-noise-free-premium-lifetime-ios-5055306",
-   "pages": [
-    "https://www.hotukdeals.com/deals/nod-sleep-sounds-white-noise-free-premium-lifetime-ios-5055306",
-    "https://www.pepper.pl/promocje/iosipados-nod-premium-dozywotnio-za-darmo-zamiast-22999-56-dzwiekow-snu-1404337",
-    "https://nl.pepper.com/aanbiedingen/nod-slaapgeluiden-witte-ruis-premium-lifetime-ios-via-apple-offercode-at-app-store-430780"
-   ],
-   "vendeur": "App Store",
-   "trouve": "2026-12-26",
-   "vu": "2026-12-28",
-   "fin": "2027-03-01",
-   "fini": false,
-   "avis": [],
-   "app": {
-    "note": null,
-    "notes": 1,
-    "avis": [],
-    "lien": "https://apps.apple.com/fr/app/nod-bruit-blanc-pour-dormir/id6818187290",
-    "le": "2026-12-28"
-   },
-   "votes": [
-    {
-     "site": "Pepper.pl",
-     "points": 1657,
-     "unite": "degres",
-     "avis": 69,
-     "lien": "https://www.pepper.pl/promocje/iosipados-nod-premium-dozywotnio-za-darmo-zamiast-22999-56-dzwiekow-snu-1404337"
-    },
-    {
-     "site": "HotUKDeals",
-     "points": 191,
-     "unite": "degres",
-     "avis": 26,
-     "lien": "https://www.hotukdeals.com/deals/nod-sleep-sounds-white-noise-free-premium-lifetime-ios-5055306"
-    },
-    {
-     "site": "Pepper.com",
-     "points": 442,
-     "unite": "degres",
-     "avis": 24,
-     "lien": "https://nl.pepper.com/aanbiedingen/nod-slaapgeluiden-witte-ruis-premium-lifetime-ios-via-apple-offercode-at-app-store-430780"
-    }
-   ],
-   "plus": [
-    "Vue dans 3 pays",
-    "Très bien notée sur Pepper.pl",
-    "Passe par l'App Store"
-   ],
-   "moins": [
-    "Quantité limitée"
-   ],
-   "score": 95,
-   "controles": {
-    "active": true,
-    "pays": true,
-    "votes": true,
-    "vendeur": true,
-    "prix": true,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [
-    "Code : APPHUNTLIFE",
-    "Quantité limitée"
-   ],
-   "savoir": [
-    "Uniquement pour les utilisateurs qui n'ont pas acheté la version complète (1x par personne).",
-    "Valable jusqu'au 1er mars 2027, alors que les stocks durent."
-   ],
-   "traduit": true,
-   "force": 135,
-   "sorte": "appli",
-   "lieu": ""
-  },
-  {
    "id": "Dealabs:3493416",
    "ids": [
     "Dealabs:3493416"
@@ -1011,7 +738,7 @@
    ],
    "vendeur": "Ryanair",
    "trouve": "2026-12-27",
-   "vu": "2026-12-28",
+   "vu": "2026-12-29",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -1019,9 +746,9 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 3716,
+     "points": 3803,
      "unite": "degres",
-     "avis": 99,
+     "avis": 102,
      "lien": "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416"
     }
    ],
@@ -1084,7 +811,7 @@
    ],
    "vendeur": "Deezer",
    "trouve": "2026-12-26",
-   "vu": "2026-12-28",
+   "vu": "2026-12-29",
    "fin": "",
    "fini": false,
    "avis": [
@@ -1095,15 +822,15 @@
      "vo": ""
     },
     {
-     "texte": "J’ai quitté spotify pour tester deezer (questions étiques) mais quel malheur!",
+     "texte": "Deezer étais mon application de streaming préférée depuis 2014 mais en apprenant qui étais leurs actionnaire majeur j’ai décidé de quitter l’application.",
      "qui": "App Store, 1/5",
-     "date": "2026-12-25",
+     "date": "2026-12-27",
      "vo": ""
     }
    ],
    "app": {
     "note": 4.7,
-    "notes": 535613,
+    "notes": 535669,
     "avis": [
      {
       "texte": "Il y a plein de pub. Et on peut même pas passer les musique qu’on ne veut pas écouter et les musiques que tu veux écouter en entier et bas tu peux pas. J’espère qu’ils vont enlever sa.",
@@ -1113,15 +840,15 @@
       "points": 4
      },
      {
-      "texte": "J’ai quitté spotify pour tester deezer (questions étiques) mais quel malheur! L’app se ferme tout le temps, aucun chanson termine et soit l’app se ferme, soit elle change tout seul de musique, je ne peux pas écouter deux sons d’affilée car l’app se ferme! J’ai besoin de la musique pour respirer même donc vraiment vraiment déçu! Je quitte",
+      "texte": "Deezer étais mon application de streaming préférée depuis 2014 mais en apprenant qui étais leurs actionnaire majeur j’ai décidé de quitter l’application. Ami proche de Epstein, finance un genocide et finance activement l’ia chez Wamer Music et cela n’est qu’une partie",
       "qui": "App Store, 1/5",
-      "date": "2026-12-25",
+      "date": "2026-12-27",
       "lang": "fr",
       "points": 1
      }
     ],
     "lien": "https://apps.apple.com/fr/app/deezer-musique-podcast/id292738169",
-    "le": "2026-12-28"
+    "le": "2026-12-29"
    },
    "votes": [
     {
@@ -1140,7 +867,7 @@
     },
     {
      "site": "Chollometro",
-     "points": 701,
+     "points": 708,
      "unite": "degres",
      "avis": 11,
      "lien": "https://www.chollometro.com/ofertas/3-meses-gratis-de-deezer-premium-duo-family-2100709"
@@ -1199,7 +926,7 @@
    ],
    "vendeur": "Amazon",
    "trouve": "2026-12-26",
-   "vu": "2026-12-28",
+   "vu": "2026-12-29",
    "fin": "2026-12-29",
    "fini": false,
    "avis": [],
@@ -1207,7 +934,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 4182,
+     "points": 4195,
      "unite": "degres",
      "avis": 388,
      "lien": "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-4k-nouvelle-generation-streaming-4k-simple-nouvelle-telecommande-fire-tv-alexa-3481618"
@@ -1263,7 +990,7 @@
    ],
    "vendeur": "Travelcircus",
    "trouve": "2026-12-26",
-   "vu": "2026-12-28",
+   "vu": "2026-12-29",
    "fin": "2027-01-15",
    "fini": false,
    "avis": [],
@@ -1271,7 +998,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 1339,
+     "points": 1342,
      "unite": "degres",
      "avis": 20,
      "lien": "https://www.dealabs.com/bons-plans/sejour-pour-2-a-stuttgart-2j1n-dans-un-hotel-3-petit-dej-musees-mercedes-benz-et-porsche-6-autres-attractions-49eurp-jan-a-mai-3490509"
@@ -1299,7 +1026,7 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 93,
+   "force": 95,
    "sorte": "sejour",
    "lieu": "stuttgart"
   },
@@ -1327,7 +1054,7 @@
    ],
    "vendeur": "Transavia",
    "trouve": "2026-12-26",
-   "vu": "2026-12-28",
+   "vu": "2026-12-29",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -1335,7 +1062,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 781,
+     "points": 784,
      "unite": "degres",
      "avis": 9,
      "lien": "https://www.dealabs.com/bons-plans/vol-direct-allerretour-paris-orly-ory-santorin-jtr-grece-du-29-mars-au-5-avril-2027-bagage-inclus-3490083"
@@ -1365,7 +1092,7 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 90,
+   "force": 91,
    "sorte": "vol",
    "lieu": "santorini"
   },
@@ -1396,7 +1123,7 @@
    ],
    "vendeur": "AOMEI",
    "trouve": "2026-12-28",
-   "vu": "2026-12-28",
+   "vu": "2026-12-29",
    "fin": "2027-01-06",
    "fini": false,
    "avis": [],
@@ -1419,17 +1146,17 @@
    ],
    "plus": [
     "Vue dans 2 pays",
-    "Très bien notée sur Promodescuentos",
-    "Vendeur connu"
+    "Vendeur connu",
+    "Rien à payer"
    ],
    "moins": [
     "Prix normal non indiqué"
    ],
-   "score": 90,
+   "score": 70,
    "controles": {
     "active": true,
     "pays": true,
-    "votes": true,
+    "votes": false,
     "vendeur": true,
     "prix": false,
     "lien": true
@@ -1439,7 +1166,126 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 90,
+   "force": 89,
+   "sorte": "appli",
+   "lieu": ""
+  },
+  {
+   "id": "Cheapies:58188",
+   "ids": [
+    "Cheapies:58188",
+    "Chollometro:2123242",
+    "OzBargain:987877",
+    "Pepper.pl:1411953"
+   ],
+   "genre": "appli",
+   "titre": "Three Routes Pro, offert à vie",
+   "court": "Three Routes Pro, offert à vie",
+   "sous": "Application iPhone",
+   "resume": "Trois itinéraires vous permettent de planifier des itinéraires circulaires pour la marche, la course ou le vélo et de les exporter dans GPX. Jusqu’au 31 décembre, l’option « Pro for life » est de 0,00 € sur l’App Store espagnol.",
+   "prix": 0,
+   "normal": null,
+   "environ": false,
+   "pays": [
+    "Espagne",
+    "Australie",
+    "Pologne"
+   ],
+   "lien": "https://apps.apple.com/au/app/id6823810305",
+   "direct": "https://www.chollometro.com/visit/threadmain/2123242",
+   "page": "https://www.chollometro.com/ofertas/ios-three-routes-pro-de-por-vida-gratis-hasta-el-31-de-diciembre-app-store-espana-2123242",
+   "pages": [
+    "https://www.chollometro.com/ofertas/ios-three-routes-pro-de-por-vida-gratis-hasta-el-31-de-diciembre-app-store-espana-2123242",
+    "https://www.ozbargain.com.au/node/987877",
+    "https://www.cheapies.nz/node/58188",
+    "https://www.pepper.pl/promocje/iphone-i-apple-watch-dozywotnia-licencja-za-darmo-1411953"
+   ],
+   "vendeur": "App Store (iOS)",
+   "trouve": "2026-12-29",
+   "vu": "2026-12-29",
+   "fin": "2027-01-01",
+   "fini": false,
+   "avis": [
+    {
+     "texte": "Application très riche, un must pour ceux qui aiment courir et changer de routine",
+     "qui": "App Store, 5/5",
+     "date": "2026-12-25",
+     "vo": ""
+    },
+    {
+     "texte": "C'est vraiment cool - beau travail. J'aimerais bien voir une version Android.",
+     "qui": "OzBargain",
+     "date": "2026-12-08",
+     "vo": "This is really cool - nice work. Would be keen to see an Android version."
+    },
+    {
+     "texte": "Oui, cela fonctionne en Chine, mais n’a pas encore de cartes hors ligne ou de routage, les itinéraires/données sont donc un peu plus simples.",
+     "qui": "OzBargain",
+     "date": "2026-12-08",
+     "vo": "Yes it does work in China but doesn’t have offline maps or routing yet, so the routes/data is a bit simpler. I am looking if there is a way I could make offline maps available in China in the future."
+    }
+   ],
+   "app": {
+    "note": 4.9,
+    "notes": 14,
+    "avis": [
+     {
+      "texte": "Application très riche, un must pour ceux qui aiment courir et changer de routine",
+      "qui": "App Store, 5/5",
+      "date": "2026-12-25",
+      "lang": "fr",
+      "points": 5
+     }
+    ],
+    "lien": "https://apps.apple.com/fr/app/three-routes-parcours-course/id6823810305",
+    "le": "2026-12-29"
+   },
+   "votes": [
+    {
+     "site": "Chollometro",
+     "points": 945,
+     "unite": "degres",
+     "avis": 29,
+     "lien": "https://www.chollometro.com/ofertas/ios-three-routes-pro-de-por-vida-gratis-hasta-el-31-de-diciembre-app-store-espana-2123242"
+    },
+    {
+     "site": "OzBargain",
+     "points": 40,
+     "unite": "votes",
+     "avis": 27,
+     "lien": "https://www.ozbargain.com.au/node/987877"
+    },
+    {
+     "site": "Pepper.pl",
+     "points": 450,
+     "unite": "degres",
+     "avis": 18,
+     "lien": "https://www.pepper.pl/promocje/iphone-i-apple-watch-dozywotnia-licencja-za-darmo-1411953"
+    }
+   ],
+   "plus": [
+    "Vue dans 3 pays",
+    "4,9/5 sur l'App Store",
+    "Passe par l'App Store"
+   ],
+   "moins": [
+    "Prix normal non indiqué"
+   ],
+   "score": 70,
+   "controles": {
+    "active": true,
+    "pays": true,
+    "votes": false,
+    "vendeur": true,
+    "prix": false,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [],
+   "savoir": [],
+   "traduit": true,
+   "force": 86,
    "sorte": "appli",
    "lieu": ""
   },
@@ -1467,7 +1313,7 @@
    ],
    "vendeur": "Google One",
    "trouve": "2026-12-28",
-   "vu": "2026-12-28",
+   "vu": "2026-12-29",
    "fin": "2026-12-31",
    "fini": false,
    "avis": [],
@@ -1516,6 +1362,107 @@
    "lieu": ""
   },
   {
+   "id": "Mydealz:2887360",
+   "ids": [
+    "Mydealz:2887360",
+    "Pepper.com:430255"
+   ],
+   "genre": "appli",
+   "titre": "Homsy, offert à vie",
+   "court": "Homsy, offert à vie",
+   "sous": "Application iPhone, Android",
+   "resume": "Avec Homsy, vous organisez des tâches, des listes de courses, des plans de nettoyage, des plans de repas et un calendrier commun pour l’ensemble du ménage – synchronisé via Android, iOS et sur le Web (actuellement 4,2 étoiles sur…",
+   "prix": 0,
+   "normal": 59.99,
+   "environ": false,
+   "pays": [
+    "Allemagne",
+    "Pays-Bas"
+   ],
+   "lien": "https://www.mydealz.de/deals/homsy-haus-familienplaner-pro-lifetime-kostenlos-ios-android-web-statt-5999-eur-2887360",
+   "direct": "https://www.mydealz.de/visit/threadmain/2887360",
+   "page": "https://www.mydealz.de/deals/homsy-haus-familienplaner-pro-lifetime-kostenlos-ios-android-web-statt-5999-eur-2887360",
+   "pages": [
+    "https://www.mydealz.de/deals/homsy-haus-familienplaner-pro-lifetime-kostenlos-ios-android-web-statt-5999-eur-2887360",
+    "https://nl.pepper.com/aanbiedingen/gratis-lifetime-licentie-voor-homsy-home-family-organizer-android-ios-web-430255"
+   ],
+   "vendeur": "gethomsy.com",
+   "trouve": "2026-12-26",
+   "vu": "2026-12-29",
+   "fin": "",
+   "fini": false,
+   "avis": [
+    {
+     "texte": "Je viens de commencer à utiliser l’application c’est vraiment top maintenant chacun sait ce qu’il doit faire dans la maison plus besoin de se répéter et surtout fini les…",
+     "qui": "App Store, 5/5",
+     "date": "2026-10-09",
+     "vo": ""
+    }
+   ],
+   "app": {
+    "note": null,
+    "notes": 4,
+    "avis": [
+     {
+      "texte": "Je viens de commencer à utiliser l’application c’est vraiment top maintenant chacun sait ce qu’il doit faire dans la maison plus besoin de se répéter et surtout fini les oublie et les excuse!",
+      "qui": "App Store, 5/5",
+      "date": "2026-10-09",
+      "lang": "fr",
+      "points": 5
+     }
+    ],
+    "lien": "https://apps.apple.com/fr/app/homsy-organisateur-familial/id6758137627",
+    "le": "2026-12-29"
+   },
+   "votes": [
+    {
+     "site": "Pepper.com",
+     "points": 2014,
+     "unite": "degres",
+     "avis": 78,
+     "lien": "https://nl.pepper.com/aanbiedingen/gratis-lifetime-licentie-voor-homsy-home-family-organizer-android-ios-web-430255"
+    },
+    {
+     "site": "Mydealz",
+     "points": 961,
+     "unite": "degres",
+     "avis": 50,
+     "lien": "https://www.mydealz.de/deals/homsy-haus-familienplaner-pro-lifetime-kostenlos-ios-android-web-statt-5999-eur-2887360"
+    }
+   ],
+   "plus": [
+    "Vue dans 2 pays",
+    "Très bien notée sur Pepper.com",
+    "Rien à payer"
+   ],
+   "moins": [
+    "Peut-être finie, selon des membres",
+    "Vendeur peu connu",
+    "Fin non annoncée"
+   ],
+   "score": 60,
+   "controles": {
+    "active": false,
+    "pays": true,
+    "votes": true,
+    "vendeur": false,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "non_verifiee",
+   "risque": 3,
+   "conditions": [
+    "Code : LIFETIME"
+   ],
+   "savoir": [
+    "Avec le même compte dans l’application (Android/iOS) ou connectez-vous au navigateur – Pro Lifetime est valable en permanence pour l’ensemble du ménage."
+   ],
+   "traduit": true,
+   "force": 147,
+   "sorte": "appli",
+   "lieu": ""
+  },
+  {
    "id": "PartirOù:10388930",
    "ids": [
     "PartirOù:10388930"
@@ -1539,7 +1486,7 @@
    ],
    "vendeur": "partirou.com",
    "trouve": "2026-12-26",
-   "vu": "2026-12-28",
+   "vu": "2026-12-29",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -1571,6 +1518,130 @@
    "force": 73,
    "sorte": "depart",
    "lieu": "fes"
+  },
+  {
+   "id": "Dealabs:3488298",
+   "ids": [
+    "Dealabs:3488298"
+   ],
+   "genre": "tech",
+   "titre": "Enceinte Bluetooth Néon Lumineuse + Charge sans fil Rainbow L…",
+   "court": "Enceinte Bluetooth Néon…",
+   "sous": "High-tech · Orange",
+   "resume": "Craquez pour cette enceinte tendance! Résolument tendance, le motif Rainbow en néon sur le bois apporte une touche lumineuse et urbaine dans votre intérieur.",
+   "prix": 18.99,
+   "normal": 69.9,
+   "environ": false,
+   "pays": [
+    "France"
+   ],
+   "lien": "https://www.dealabs.com/bons-plans/enceinte-bluetooth-neon-lumineuse-charge-sans-fil-rainbow-l-colorlight-3488298",
+   "direct": "https://www.dealabs.com/visit/threadmain/3488298",
+   "page": "https://www.dealabs.com/bons-plans/enceinte-bluetooth-neon-lumineuse-charge-sans-fil-rainbow-l-colorlight-3488298",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/enceinte-bluetooth-neon-lumineuse-charge-sans-fil-rainbow-l-colorlight-3488298"
+   ],
+   "vendeur": "Orange",
+   "trouve": "2026-12-29",
+   "vu": "2026-12-29",
+   "fin": "",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Dealabs",
+     "points": 557,
+     "unite": "degres",
+     "avis": 17,
+     "lien": "https://www.dealabs.com/bons-plans/enceinte-bluetooth-neon-lumineuse-charge-sans-fil-rainbow-l-colorlight-3488298"
+    }
+   ],
+   "plus": [],
+   "moins": [
+    "Vendeur peu connu",
+    "Fin non annoncée"
+   ],
+   "score": 45,
+   "controles": {
+    "active": true,
+    "pays": false,
+    "votes": false,
+    "vendeur": false,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "non_verifiee",
+   "risque": 3,
+   "conditions": [],
+   "savoir": [],
+   "traduit": false,
+   "force": 63,
+   "sorte": "tech",
+   "lieu": ""
+  },
+  {
+   "id": "Dealabs:3493508",
+   "ids": [
+    "Dealabs:3493508"
+   ],
+   "genre": "tech",
+   "titre": "Routeur Gaming MSI Radix AXE6600 WiFi 6E",
+   "court": "MSI Radix AXE6600 WiFi 6E",
+   "sous": "High-tech · Amazon · Tri-bande, RGB, jusqu'à 6600 Mbps, MU-MIMO, WAN/LAN 2.5G &…",
+   "resume": "Bon prix de retour pour ce Routeur Gaming MSI Radix AXE6600 WiFi 6E - Tri-bande, RGB, jusqu'à 6600 Mbps, MU-MIMO, WAN/LAN 2.5G & 4 x Ports LAN 1G.",
+   "prix": 79.99,
+   "normal": 157.93,
+   "environ": false,
+   "pays": [
+    "France"
+   ],
+   "lien": "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508",
+   "direct": "https://www.dealabs.com/visit/threadmain/3493508",
+   "page": "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508"
+   ],
+   "vendeur": "Amazon",
+   "trouve": "2026-12-27",
+   "vu": "2026-12-28",
+   "fin": "2026-12-29",
+   "fini": true,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Dealabs",
+     "points": 3230,
+     "unite": "degres",
+     "avis": 222,
+     "lien": "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508"
+    }
+   ],
+   "plus": [
+    "Très bien notée sur Dealabs",
+    "Vendeur connu"
+   ],
+   "moins": [
+    "Fin non annoncée"
+   ],
+   "score": 80,
+   "controles": {
+    "active": true,
+    "pays": false,
+    "votes": true,
+    "vendeur": true,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "finie",
+   "risque": 1,
+   "conditions": [],
+   "savoir": [],
+   "traduit": false,
+   "force": 136,
+   "sorte": "tech",
+   "lieu": ""
   },
   {
    "id": "Mydealz:2898191",
@@ -1705,78 +1776,13 @@
    "force": 100,
    "sorte": "tech",
    "lieu": ""
-  },
-  {
-   "id": "Dealabs:3491705",
-   "ids": [
-    "Dealabs:3491705"
-   ],
-   "genre": "tech",
-   "titre": "Ecouteurs sans fil Apple AirPods Pro",
-   "court": "Apple AirPods Pro",
-   "sous": "High-tech · Carrefour · 2ème Génération, Blanc, MTJV3ZM/A",
-   "resume": "Il faut bien sélectionner retrait au magasin pour avoir le prix. Pour les lyonnais disponible dans le magasin Ecully.",
-   "prix": 114.99,
-   "normal": 229.0,
-   "environ": false,
-   "pays": [
-    "France"
-   ],
-   "lien": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705",
-   "direct": "https://www.dealabs.com/visit/threadmain/3491705",
-   "page": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705",
-   "pages": [
-    "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705"
-   ],
-   "vendeur": "Carrefour",
-   "trouve": "2026-12-27",
-   "vu": "2026-12-27",
-   "fin": "2026-12-27",
-   "fini": true,
-   "avis": [],
-   "app": null,
-   "votes": [
-    {
-     "site": "Dealabs",
-     "points": 3498,
-     "unite": "degres",
-     "avis": 242,
-     "lien": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705"
-    }
-   ],
-   "plus": [
-    "Très bien notée sur Dealabs",
-    "Vendeur connu"
-   ],
-   "moins": [
-    "Fin non annoncée"
-   ],
-   "score": 80,
-   "controles": {
-    "active": true,
-    "pays": false,
-    "votes": true,
-    "vendeur": true,
-    "prix": true,
-    "lien": true
-   },
-   "statut": "finie",
-   "risque": 1,
-   "conditions": [
-    "Argent à avancer, rendu ensuite"
-   ],
-   "savoir": [],
-   "traduit": false,
-   "force": 118,
-   "sorte": "tech",
-   "lieu": ""
   }
  ],
  "bourse": {
-  "nom": "CASINO GUICHARD",
-  "cours": 0.1272,
-  "variation": 43.08,
-  "lien": "https://www.boursorama.com/cours/1rPCO/",
-  "le": "2026-12-28"
+  "nom": "MHM CORPORATE",
+  "cours": 0.0104,
+  "variation": 108.0,
+  "lien": "https://www.boursorama.com/cours/1rPMHM/",
+  "le": "2026-12-29"
  }
 }
