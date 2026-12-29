@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T13:46:44Z",
+ "at": "2026-12-29T21:25:06Z",
  "sites": [
   "AppSales",
   "Cheapies",
@@ -28,42 +28,42 @@
   {
    "nom": "Dealabs",
    "pays": "France",
-   "lues": 328
+   "lues": 329
   },
   {
    "nom": "Mydealz",
    "pays": "Allemagne",
-   "lues": 283
+   "lues": 291
   },
   {
    "nom": "HotUKDeals",
    "pays": "Royaume-Uni",
-   "lues": 259
+   "lues": 262
   },
   {
    "nom": "Chollometro",
    "pays": "Espagne",
-   "lues": 308
+   "lues": 307
   },
   {
    "nom": "Promodescuentos",
    "pays": "Mexique",
-   "lues": 159
+   "lues": 164
   },
   {
    "nom": "Preisjäger",
    "pays": "Autriche",
-   "lues": 82
+   "lues": 81
   },
   {
    "nom": "Pepper.pl",
    "pays": "Pologne",
-   "lues": 249
+   "lues": 246
   },
   {
    "nom": "Pepper.com",
    "pays": "Pays-Bas",
-   "lues": 112
+   "lues": 114
   },
   {
    "nom": "Voyages Pirates",
@@ -73,17 +73,17 @@
   {
    "nom": "OzBargain",
    "pays": "Australie",
-   "lues": 87
+   "lues": 86
   },
   {
    "nom": "Cheapies",
    "pays": "Nouvelle-Zélande",
-   "lues": 48
+   "lues": 46
   },
   {
    "nom": "PartirOù",
    "pays": "France",
-   "lues": 107
+   "lues": 105
   },
   {
    "nom": "Slickdeals",
@@ -93,7 +93,7 @@
   {
    "nom": "RedFlagDeals",
    "pays": "Canada",
-   "lues": 13
+   "lues": 14
   },
   {
    "nom": "Fly4free",
@@ -118,12 +118,12 @@
   {
    "nom": "Secret Flying",
    "pays": "Monde",
-   "lues": 9
+   "lues": 8
   },
   {
    "nom": "Giveaway of the Day",
    "pays": "Monde",
-   "lues": 1
+   "lues": 0
   },
   {
    "nom": "SharewareOnSale",
@@ -136,7 +136,7 @@
    "lues": 20
   }
  ],
- "lues": 2263,
+ "lues": 2271,
  "pepite": null,
  "pepite_le": null,
  "connues": {
@@ -194,101 +194,14 @@
   "Secret Flying:error-fare-saskatoon-canada-to-copenhagen-denmark-178-cad-roundtrip": "2026-12-28",
   "Dealabs:3493416": "2026-12-29",
   "Dealabs:3491705": "2026-12-29",
-  "Dealabs:3493508": "2026-12-29"
+  "Dealabs:3493508": "2026-12-29",
+  "Cheapies:58188": "2026-12-29",
+  "Chollometro:2123242": "2026-12-29",
+  "OzBargain:987877": "2026-12-29",
+  "Pepper.pl:1411953": "2026-12-29",
+  "Dealabs:3488298": "2026-12-29"
  },
  "offres": [
-  {
-   "id": "Chollometro:2121522",
-   "ids": [
-    "Chollometro:2121522",
-    "HotUKDeals:5057155",
-    "Pepper.pl:1409600",
-    "Promodescuentos:1219766"
-   ],
-   "genre": "ia",
-   "titre": "Google AI Pro, 1 an offert",
-   "court": "Google AI Pro, 1 an offert",
-   "sous": "Intelligence artificielle",
-   "resume": "Des avantages spéciaux, juste pour les Chromebooks. Toute personne ayant un Chromebook ou un Chromebook Plus à la maison peut actuellement obtenir un paquet gratuit décent via la page officielle Google Perks.",
-   "prix": 0,
-   "normal": 222.44,
-   "environ": true,
-   "pays": [
-    "Royaume-Uni",
-    "Espagne",
-    "Mexique",
-    "Pologne"
-   ],
-   "lien": "https://www.hotukdeals.com/deals/chromebook-perks-12-months-of-google-ai-pro-geforce-now-youtube-premium-more-new-or-existing-customer-5057155",
-   "direct": "https://www.hotukdeals.com/visit/threadmain/5057155",
-   "page": "https://www.hotukdeals.com/deals/chromebook-perks-12-months-of-google-ai-pro-geforce-now-youtube-premium-more-new-or-existing-customer-5057155",
-   "pages": [
-    "https://www.hotukdeals.com/deals/chromebook-perks-12-months-of-google-ai-pro-geforce-now-youtube-premium-more-new-or-existing-customer-5057155",
-    "https://www.chollometro.com/ofertas/si-tienes-un-chromebook-google-ai-pro-gratis-hasta-12-meses-3-meses-de-youtube-premium-12-meses-de-geforce-now-y-100-gb-de-google-one-2121522",
-    "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766",
-    "https://www.pepper.pl/promocje/specjalne-bonusy-tylko-na-chromebookach-google-ai-pro-za-darmo-na-12-miesiecy-gemini-1409600"
-   ],
-   "vendeur": "Google Store",
-   "trouve": "2026-12-26",
-   "vu": "2026-12-29",
-   "fin": "2027-01-31",
-   "fini": false,
-   "avis": [],
-   "app": null,
-   "votes": [
-    {
-     "site": "Promodescuentos",
-     "points": 3509,
-     "unite": "degres",
-     "avis": 251,
-     "lien": "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766"
-    },
-    {
-     "site": "Pepper.pl",
-     "points": 2398,
-     "unite": "degres",
-     "avis": 178,
-     "lien": "https://www.pepper.pl/promocje/specjalne-bonusy-tylko-na-chromebookach-google-ai-pro-za-darmo-na-12-miesiecy-gemini-1409600"
-    },
-    {
-     "site": "HotUKDeals",
-     "points": 3400,
-     "unite": "degres",
-     "avis": 128,
-     "lien": "https://www.hotukdeals.com/deals/chromebook-perks-12-months-of-google-ai-pro-geforce-now-youtube-premium-more-new-or-existing-customer-5057155"
-    }
-   ],
-   "plus": [
-    "Vue dans 4 pays",
-    "Très bien notée sur Promodescuentos",
-    "Passe par Google Store"
-   ],
-   "moins": [
-    "Se renouvelle seul : pense à résilier"
-   ],
-   "score": 95,
-   "controles": {
-    "active": true,
-    "pays": true,
-    "votes": true,
-    "vendeur": true,
-    "prix": true,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [
-    "Peut-être réservé aux nouveaux clients",
-    "Il faut un Chromebook",
-    "Carte bancaire à prévoir",
-    "Se renouvelle seul : pense à résilier"
-   ],
-   "savoir": [],
-   "traduit": true,
-   "force": 216,
-   "sorte": "ia",
-   "lieu": ""
-  },
   {
    "id": "Chollometro:2108102",
    "ids": [
@@ -351,7 +264,7 @@
    ],
    "app": {
     "note": 4.8,
-    "notes": 206181,
+    "notes": 206270,
     "avis": [
      {
       "texte": "App relativement très bien conçue, un peu plus limitée niveau catalogue, et la fonction radio ne marche pas bien, par contre la qualité sonore est vraiment meilleure, je redécouvre des albums entiers",
@@ -388,7 +301,7 @@
     },
     {
      "site": "Pepper.pl",
-     "points": 812,
+     "points": 813,
      "unite": "degres",
      "avis": 25,
      "lien": "https://www.pepper.pl/promocje/apple-music-na-3-miesiace-za-0-zl-dla-nowych-takze-rodzinnie-do-6-osob-iphone-ipad-lub-mac-1418583"
@@ -419,7 +332,7 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 214,
+   "force": 213,
    "sorte": "abo",
    "lieu": ""
   },
@@ -475,7 +388,7 @@
    ],
    "app": {
     "note": 4.7,
-    "notes": 88277,
+    "notes": 88231,
     "avis": [
      {
       "texte": "Apple TV et mon premier est officiellement l’application divertissement,de vidéos série et films que j’achète de + de 10 ans je suis en accord avec les conditions de politique, d’utilisation avec Apple et c’est garantie bah oui merci Apple j’espère qu’il n’y aura pas de mauvais surprises plus tard.",
@@ -498,14 +411,14 @@
    "votes": [
     {
      "site": "Mydealz",
-     "points": 8842,
+     "points": 8882,
      "unite": "degres",
-     "avis": 564,
+     "avis": 565,
      "lien": "https://www.mydealz.de/deals/apple-tv-plus-3-monate-kostenlos-fur-fire-tv-sticks-neukunden-2897026"
     },
     {
      "site": "Chollometro",
-     "points": 8633,
+     "points": 8668,
      "unite": "degres",
      "avis": 198,
      "lien": "https://www.chollometro.com/ofertas/3-meses-gratis-de-apple-tv-propietarios-dispositivos-2120627"
@@ -547,6 +460,95 @@
    "traduit": true,
    "force": 192,
    "sorte": "abo",
+   "lieu": ""
+  },
+  {
+   "id": "HotUKDeals:5057155",
+   "ids": [
+    "HotUKDeals:5057155",
+    "Pepper.pl:1409600",
+    "Promodescuentos:1219766"
+   ],
+   "genre": "ia",
+   "titre": "Google AI Pro, 1 an offert",
+   "court": "Google AI Pro, 1 an offert",
+   "sous": "Intelligence artificielle",
+   "resume": "Des avantages spéciaux, juste pour les Chromebooks. Toute personne ayant un Chromebook ou un Chromebook Plus à la maison peut actuellement obtenir un paquet gratuit décent via la page officielle Google Perks.",
+   "prix": 0,
+   "normal": 223.43,
+   "environ": true,
+   "pays": [
+    "Royaume-Uni",
+    "Mexique",
+    "Pologne"
+   ],
+   "lien": "https://www.google.com/intl/pl_pl/chromebook/shop-chromebooks/",
+   "direct": "https://www.hotukdeals.com/visit/threadmain/5057155",
+   "page": "https://www.hotukdeals.com/deals/chromebook-perks-12-months-of-google-ai-pro-geforce-now-youtube-premium-more-new-or-existing-customer-5057155",
+   "pages": [
+    "https://www.hotukdeals.com/deals/chromebook-perks-12-months-of-google-ai-pro-geforce-now-youtube-premium-more-new-or-existing-customer-5057155",
+    "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766",
+    "https://www.pepper.pl/promocje/specjalne-bonusy-tylko-na-chromebookach-google-ai-pro-za-darmo-na-12-miesiecy-gemini-1409600"
+   ],
+   "vendeur": "Google Store",
+   "trouve": "2026-12-26",
+   "vu": "2026-12-29",
+   "fin": "2027-01-31",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Promodescuentos",
+     "points": 3510,
+     "unite": "degres",
+     "avis": 251,
+     "lien": "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766"
+    },
+    {
+     "site": "Pepper.pl",
+     "points": 2398,
+     "unite": "degres",
+     "avis": 180,
+     "lien": "https://www.pepper.pl/promocje/specjalne-bonusy-tylko-na-chromebookach-google-ai-pro-za-darmo-na-12-miesiecy-gemini-1409600"
+    },
+    {
+     "site": "HotUKDeals",
+     "points": 3404,
+     "unite": "degres",
+     "avis": 128,
+     "lien": "https://www.hotukdeals.com/deals/chromebook-perks-12-months-of-google-ai-pro-geforce-now-youtube-premium-more-new-or-existing-customer-5057155"
+    }
+   ],
+   "plus": [
+    "Vue dans 3 pays",
+    "Très bien notée sur Promodescuentos",
+    "Passe par Google Store"
+   ],
+   "moins": [
+    "Se renouvelle seul : pense à résilier"
+   ],
+   "score": 95,
+   "controles": {
+    "active": true,
+    "pays": true,
+    "votes": true,
+    "vendeur": true,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [
+    "Peut-être réservé aux nouveaux clients",
+    "Il faut un Chromebook",
+    "Carte bancaire à prévoir",
+    "Se renouvelle seul : pense à résilier"
+   ],
+   "savoir": [],
+   "traduit": true,
+   "force": 191,
+   "sorte": "ia",
    "lieu": ""
   },
   {
@@ -593,7 +595,7 @@
    "votes": [
     {
      "site": "Mydealz",
-     "points": 2253,
+     "points": 2257,
      "unite": "degres",
      "avis": 104,
      "lien": "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467"
@@ -639,7 +641,7 @@
     "L'application est disponible en allemand, sans publicité et ne nécessite pas son propre compte utilisateur."
    ],
    "traduit": true,
-   "force": 143,
+   "force": 142,
    "sorte": "appli",
    "lieu": ""
   },
@@ -675,7 +677,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 2865,
+     "points": 2868,
      "unite": "degres",
      "avis": 65,
      "lien": "https://www.dealabs.com/bons-plans/lidl-3-mois-dabonnement-uber-one-offerts-3483283"
@@ -746,9 +748,9 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 3803,
+     "points": 3846,
      "unite": "degres",
-     "avis": 102,
+     "avis": 104,
      "lien": "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416"
     }
    ],
@@ -822,15 +824,15 @@
      "vo": ""
     },
     {
-     "texte": "Deezer étais mon application de streaming préférée depuis 2014 mais en apprenant qui étais leurs actionnaire majeur j’ai décidé de quitter l’application.",
+     "texte": "En plus de payé plus de 24 euros rien ne marche je déconseille, et quand ont arrête l’abonnement l’appli te demande de te reconnecter sauf que ça marche pas bizarrement…",
      "qui": "App Store, 1/5",
-     "date": "2026-12-27",
+     "date": "2026-12-28",
      "vo": ""
     }
    ],
    "app": {
     "note": 4.7,
-    "notes": 535669,
+    "notes": 535723,
     "avis": [
      {
       "texte": "Il y a plein de pub. Et on peut même pas passer les musique qu’on ne veut pas écouter et les musiques que tu veux écouter en entier et bas tu peux pas. J’espère qu’ils vont enlever sa.",
@@ -840,9 +842,9 @@
       "points": 4
      },
      {
-      "texte": "Deezer étais mon application de streaming préférée depuis 2014 mais en apprenant qui étais leurs actionnaire majeur j’ai décidé de quitter l’application. Ami proche de Epstein, finance un genocide et finance activement l’ia chez Wamer Music et cela n’est qu’une partie",
+      "texte": "En plus de payé plus de 24 euros rien ne marche je déconseille, et quand ont arrête l’abonnement l’appli te demande de te reconnecter sauf que ça marche pas bizarrement donc ils te dirige vers un lien inexistant et tu ne peu plus ouvrir l’application. Je déconseille !!",
       "qui": "App Store, 1/5",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "lang": "fr",
       "points": 1
      }
@@ -898,55 +900,54 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 125,
+   "force": 124,
    "sorte": "abo",
    "lieu": ""
   },
   {
-   "id": "Dealabs:3481618",
+   "id": "Dealabs:3491705",
    "ids": [
-    "Dealabs:3481618"
+    "Dealabs:3491705"
    ],
    "genre": "tech",
-   "titre": "Boitier Streaming Amazon Fire TV Stick 4K Nouvelle Génération",
-   "court": "Amazon Fire TV Stick 4K",
-   "sous": "High-tech · Streaming 4K Simple, Nouvelle Télécommande Fire TV, Alexa+",
-   "resume": "Donnez un nouveau souffle à votre TV : grâce à Fire TV Stick 4K, profitez d'un divertissement illimité, de plus de rapidité, de l'intelligence d'Alexa+, d'une nouvelle télécommande Fire TV et de la prise en charge du Wi-Fi 6…",
-   "prix": 29.99,
-   "normal": 59.79,
+   "titre": "Ecouteurs sans fil Apple AirPods Pro",
+   "court": "Apple AirPods Pro",
+   "sous": "High-tech · Carrefour · 2ème Génération, Blanc, MTJV3ZM/A",
+   "resume": "Il faut bien sélectionner retrait au magasin pour avoir le prix. Pour les lyonnais disponible dans le magasin Ecully.",
+   "prix": 114.99,
+   "normal": 229.0,
    "environ": false,
    "pays": [
     "France"
    ],
-   "lien": "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-4k-nouvelle-generation-streaming-4k-simple-nouvelle-telecommande-fire-tv-alexa-3481618",
-   "direct": "https://www.dealabs.com/visit/threadmain/3481618",
-   "page": "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-4k-nouvelle-generation-streaming-4k-simple-nouvelle-telecommande-fire-tv-alexa-3481618",
+   "lien": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705",
+   "direct": "https://www.dealabs.com/visit/threadmain/3491705",
+   "page": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705",
    "pages": [
-    "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-4k-nouvelle-generation-streaming-4k-simple-nouvelle-telecommande-fire-tv-alexa-3481618"
+    "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705"
    ],
-   "vendeur": "Amazon",
-   "trouve": "2026-12-26",
+   "vendeur": "Carrefour",
+   "trouve": "2026-12-29",
    "vu": "2026-12-29",
-   "fin": "2026-12-29",
+   "fin": "",
    "fini": false,
    "avis": [],
    "app": null,
    "votes": [
     {
      "site": "Dealabs",
-     "points": 4195,
+     "points": 3577,
      "unite": "degres",
-     "avis": 388,
-     "lien": "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-4k-nouvelle-generation-streaming-4k-simple-nouvelle-telecommande-fire-tv-alexa-3481618"
+     "avis": 247,
+     "lien": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705"
     }
    ],
    "plus": [
     "Très bien notée sur Dealabs",
-    "Vendeur connu",
-    "Fin connue : 29 déc."
+    "Vendeur connu"
    ],
    "moins": [
-    "Aucun point négatif trouvé"
+    "Fin non annoncée"
    ],
    "score": 80,
    "controles": {
@@ -959,10 +960,12 @@
    },
    "statut": "confirmee",
    "risque": 1,
-   "conditions": [],
+   "conditions": [
+    "Argent à avancer, rendu ensuite"
+   ],
    "savoir": [],
    "traduit": false,
-   "force": 122,
+   "force": 118,
    "sorte": "tech",
    "lieu": ""
   },
@@ -1026,75 +1029,9 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 95,
+   "force": 92,
    "sorte": "sejour",
    "lieu": "stuttgart"
-  },
-  {
-   "id": "Dealabs:3490083",
-   "ids": [
-    "Dealabs:3490083"
-   ],
-   "genre": "voyage",
-   "titre": "Vol direct Paris – Santorin",
-   "court": "Vol direct Paris – Santorin",
-   "sous": "Voyage · avec Transavia · eDreams",
-   "resume": "Billet aller-retour à partir de 99 €, avec Transavia. Dates : du 29 mars au 5 avril 2027.",
-   "prix": 99.0,
-   "normal": null,
-   "environ": false,
-   "pays": [
-    "France"
-   ],
-   "lien": "https://www.dealabs.com/bons-plans/vol-direct-allerretour-paris-orly-ory-santorin-jtr-grece-du-29-mars-au-5-avril-2027-bagage-inclus-3490083",
-   "direct": "https://www.dealabs.com/visit/threadmain/3490083",
-   "page": "https://www.dealabs.com/bons-plans/vol-direct-allerretour-paris-orly-ory-santorin-jtr-grece-du-29-mars-au-5-avril-2027-bagage-inclus-3490083",
-   "pages": [
-    "https://www.dealabs.com/bons-plans/vol-direct-allerretour-paris-orly-ory-santorin-jtr-grece-du-29-mars-au-5-avril-2027-bagage-inclus-3490083"
-   ],
-   "vendeur": "Transavia",
-   "trouve": "2026-12-26",
-   "vu": "2026-12-29",
-   "fin": "",
-   "fini": false,
-   "avis": [],
-   "app": null,
-   "votes": [
-    {
-     "site": "Dealabs",
-     "points": 784,
-     "unite": "degres",
-     "avis": 9,
-     "lien": "https://www.dealabs.com/bons-plans/vol-direct-allerretour-paris-orly-ory-santorin-jtr-grece-du-29-mars-au-5-avril-2027-bagage-inclus-3490083"
-    }
-   ],
-   "plus": [
-    "Très bien notée sur Dealabs",
-    "Compagnie connue"
-   ],
-   "moins": [
-    "Prix normal non indiqué",
-    "Fin non annoncée"
-   ],
-   "score": 70,
-   "controles": {
-    "active": true,
-    "pays": false,
-    "votes": true,
-    "vendeur": true,
-    "prix": false,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [
-    "Agence en ligne : compare avec le prix de la compagnie"
-   ],
-   "savoir": [],
-   "traduit": false,
-   "force": 91,
-   "sorte": "vol",
-   "lieu": "santorini"
   },
   {
    "id": "Dealabs:3480230",
@@ -1169,6 +1106,72 @@
    "force": 89,
    "sorte": "appli",
    "lieu": ""
+  },
+  {
+   "id": "Dealabs:3490083",
+   "ids": [
+    "Dealabs:3490083"
+   ],
+   "genre": "voyage",
+   "titre": "Vol direct Paris – Santorin",
+   "court": "Vol direct Paris – Santorin",
+   "sous": "Voyage · avec Transavia · eDreams",
+   "resume": "Billet aller-retour à partir de 99 €, avec Transavia. Dates : du 29 mars au 5 avril 2027.",
+   "prix": 99.0,
+   "normal": null,
+   "environ": false,
+   "pays": [
+    "France"
+   ],
+   "lien": "https://www.dealabs.com/bons-plans/vol-direct-allerretour-paris-orly-ory-santorin-jtr-grece-du-29-mars-au-5-avril-2027-bagage-inclus-3490083",
+   "direct": "https://www.dealabs.com/visit/threadmain/3490083",
+   "page": "https://www.dealabs.com/bons-plans/vol-direct-allerretour-paris-orly-ory-santorin-jtr-grece-du-29-mars-au-5-avril-2027-bagage-inclus-3490083",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/vol-direct-allerretour-paris-orly-ory-santorin-jtr-grece-du-29-mars-au-5-avril-2027-bagage-inclus-3490083"
+   ],
+   "vendeur": "Transavia",
+   "trouve": "2026-12-26",
+   "vu": "2026-12-29",
+   "fin": "",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Dealabs",
+     "points": 784,
+     "unite": "degres",
+     "avis": 9,
+     "lien": "https://www.dealabs.com/bons-plans/vol-direct-allerretour-paris-orly-ory-santorin-jtr-grece-du-29-mars-au-5-avril-2027-bagage-inclus-3490083"
+    }
+   ],
+   "plus": [
+    "Très bien notée sur Dealabs",
+    "Compagnie connue"
+   ],
+   "moins": [
+    "Prix normal non indiqué",
+    "Fin non annoncée"
+   ],
+   "score": 70,
+   "controles": {
+    "active": true,
+    "pays": false,
+    "votes": true,
+    "vendeur": true,
+    "prix": false,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [
+    "Agence en ligne : compare avec le prix de la compagnie"
+   ],
+   "savoir": [],
+   "traduit": false,
+   "force": 89,
+   "sorte": "vol",
+   "lieu": "santorini"
   },
   {
    "id": "Cheapies:58188",
@@ -1300,7 +1303,7 @@
    "sous": "Intelligence artificielle · Google One",
    "resume": "Google offre aux étudiants éligibles 12 mois de Google AI Plus entièrement gratuits, coûtant normalement 4,49 £ par mois – une économie totale de 53,88 £!",
    "prix": 0,
-   "normal": 64.5,
+   "normal": 64.59,
    "environ": true,
    "pays": [
     "Royaume-Uni"
@@ -1576,7 +1579,71 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 63,
+   "force": 62,
+   "sorte": "tech",
+   "lieu": ""
+  },
+  {
+   "id": "Dealabs:3481618",
+   "ids": [
+    "Dealabs:3481618"
+   ],
+   "genre": "tech",
+   "titre": "Boitier Streaming Amazon Fire TV Stick 4K Nouvelle Génération",
+   "court": "Amazon Fire TV Stick 4K",
+   "sous": "High-tech · Streaming 4K Simple, Nouvelle Télécommande Fire TV, Alexa+",
+   "resume": "Donnez un nouveau souffle à votre TV : grâce à Fire TV Stick 4K, profitez d'un divertissement illimité, de plus de rapidité, de l'intelligence d'Alexa+, d'une nouvelle télécommande Fire TV et de la prise en charge du Wi-Fi 6…",
+   "prix": 29.99,
+   "normal": 59.79,
+   "environ": false,
+   "pays": [
+    "France"
+   ],
+   "lien": "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-4k-nouvelle-generation-streaming-4k-simple-nouvelle-telecommande-fire-tv-alexa-3481618",
+   "direct": "https://www.dealabs.com/visit/threadmain/3481618",
+   "page": "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-4k-nouvelle-generation-streaming-4k-simple-nouvelle-telecommande-fire-tv-alexa-3481618",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-4k-nouvelle-generation-streaming-4k-simple-nouvelle-telecommande-fire-tv-alexa-3481618"
+   ],
+   "vendeur": "Amazon",
+   "trouve": "2026-12-26",
+   "vu": "2026-12-29",
+   "fin": "2026-12-29",
+   "fini": true,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Dealabs",
+     "points": 4195,
+     "unite": "degres",
+     "avis": 388,
+     "lien": "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-4k-nouvelle-generation-streaming-4k-simple-nouvelle-telecommande-fire-tv-alexa-3481618"
+    }
+   ],
+   "plus": [
+    "Très bien notée sur Dealabs",
+    "Vendeur connu",
+    "Fin connue : 29 déc."
+   ],
+   "moins": [
+    "Aucun point négatif trouvé"
+   ],
+   "score": 80,
+   "controles": {
+    "active": true,
+    "pays": false,
+    "votes": true,
+    "vendeur": true,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "finie",
+   "risque": 1,
+   "conditions": [],
+   "savoir": [],
+   "traduit": false,
+   "force": 122,
    "sorte": "tech",
    "lieu": ""
   },
@@ -1710,71 +1777,6 @@
    "traduit": true,
    "force": 125,
    "sorte": "trajet",
-   "lieu": ""
-  },
-  {
-   "id": "Dealabs:3476164",
-   "ids": [
-    "Dealabs:3476164"
-   ],
-   "genre": "tech",
-   "titre": "Multiprise parafoudres Belkin",
-   "court": "Multiprise parafoudres Belkin",
-   "sous": "High-tech · Boulanger · 8 prises + 2 USB",
-   "resume": "ODR signifie offre de remboursement. Vous allez payer 27,99 puis Belkin vous rembourse la différence pour tomber à 16€.",
-   "prix": 16.79,
-   "normal": 44.99,
-   "environ": false,
-   "pays": [
-    "France"
-   ],
-   "lien": "https://www.dealabs.com/bons-plans/multiprise-parafoudres-belkin-8-prises-2-usb-via-odr-11eur-3476164",
-   "direct": "https://www.dealabs.com/visit/threadmain/3476164",
-   "page": "https://www.dealabs.com/bons-plans/multiprise-parafoudres-belkin-8-prises-2-usb-via-odr-11eur-3476164",
-   "pages": [
-    "https://www.dealabs.com/bons-plans/multiprise-parafoudres-belkin-8-prises-2-usb-via-odr-11eur-3476164"
-   ],
-   "vendeur": "Boulanger",
-   "trouve": "2026-12-26",
-   "vu": "2026-12-27",
-   "fin": "2026-12-28",
-   "fini": true,
-   "avis": [],
-   "app": null,
-   "votes": [
-    {
-     "site": "Dealabs",
-     "points": 5297,
-     "unite": "degres",
-     "avis": 121,
-     "lien": "https://www.dealabs.com/bons-plans/multiprise-parafoudres-belkin-8-prises-2-usb-via-odr-11eur-3476164"
-    }
-   ],
-   "plus": [
-    "Très bien notée sur Dealabs",
-    "Vendeur connu"
-   ],
-   "moins": [
-    "Fin non annoncée"
-   ],
-   "score": 80,
-   "controles": {
-    "active": true,
-    "pays": false,
-    "votes": true,
-    "vendeur": true,
-    "prix": true,
-    "lien": true
-   },
-   "statut": "finie",
-   "risque": 1,
-   "conditions": [
-    "Argent à avancer, rendu ensuite"
-   ],
-   "savoir": [],
-   "traduit": false,
-   "force": 100,
-   "sorte": "tech",
    "lieu": ""
   }
  ],
