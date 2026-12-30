@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T10:59:25Z",
+ "at": "2026-12-30T18:36:32Z",
  "sites": [
   "AppSales",
   "Cheapies",
@@ -28,37 +28,37 @@
   {
    "nom": "Dealabs",
    "pays": "France",
-   "lues": 331
+   "lues": 332
   },
   {
    "nom": "Mydealz",
    "pays": "Allemagne",
-   "lues": 285
+   "lues": 282
   },
   {
    "nom": "HotUKDeals",
    "pays": "Royaume-Uni",
-   "lues": 263
+   "lues": 269
   },
   {
    "nom": "Chollometro",
    "pays": "Espagne",
-   "lues": 307
+   "lues": 301
   },
   {
    "nom": "Promodescuentos",
    "pays": "Mexique",
-   "lues": 164
+   "lues": 161
   },
   {
    "nom": "Preisjäger",
    "pays": "Autriche",
-   "lues": 78
+   "lues": 82
   },
   {
    "nom": "Pepper.pl",
    "pays": "Pologne",
-   "lues": 248
+   "lues": 252
   },
   {
    "nom": "Pepper.com",
@@ -73,22 +73,22 @@
   {
    "nom": "OzBargain",
    "pays": "Australie",
-   "lues": 88
+   "lues": 85
   },
   {
    "nom": "Cheapies",
    "pays": "Nouvelle-Zélande",
-   "lues": 50
+   "lues": 47
   },
   {
    "nom": "PartirOù",
    "pays": "France",
-   "lues": 107
+   "lues": 105
   },
   {
    "nom": "Slickdeals",
    "pays": "États-Unis",
-   "lues": 46
+   "lues": 45
   },
   {
    "nom": "RedFlagDeals",
@@ -136,7 +136,7 @@
    "lues": 20
   }
  ],
- "lues": 2284,
+ "lues": 2278,
  "pepite": null,
  "pepite_le": null,
  "connues": {
@@ -199,7 +199,9 @@
   "Chollometro:2123242": "2026-12-30",
   "OzBargain:987877": "2026-12-30",
   "Pepper.pl:1411953": "2026-12-30",
-  "Dealabs:3488298": "2026-12-30"
+  "Dealabs:3488298": "2026-12-30",
+  "Dealabs:3494250": "2026-12-30",
+  "Dealabs:3494397": "2026-12-30"
  },
  "offres": [
   {
@@ -244,22 +246,43 @@
    "fini": false,
    "avis": [
     {
+     "texte": "App relativement très bien conçue, un peu plus limitée niveau catalogue, et la fonction radio ne marche pas bien, par contre la qualité sonore est vraiment meilleure, je…",
+     "qui": "App Store, 4/5",
+     "date": "2026-12-27",
+     "vo": ""
+    },
+    {
+     "texte": "Je ne comprend pas pourquoi certaines musiques sont disponibles pendant une durée limité alors que l’album vient de sortir.",
+     "qui": "App Store, 1/5",
+     "date": "2026-12-11",
+     "vo": ""
+    },
+    {
      "texte": "Je déteste que si vous annulez, vous perdiez l'accès immédiatement contrairement à l'endroit où vous pourriez annuler immédiatement et garder les avantages jusqu'à la…",
      "qui": "OzBargain",
      "date": "2026-12-09",
      "vo": "I hate that if you cancel, you lose access immediately unlike before where you could cancel straight away and keep the benefits until the offer ends."
-    },
-    {
-     "texte": "Je pense que c’est ciblé. Il montre 2 mois gratuit pour moi.",
-     "qui": "OzBargain",
-     "date": "2026-12-10",
-     "vo": "I think it’s targeted. It shows 2 months free for me."
     }
    ],
    "app": {
     "note": 4.8,
     "notes": 206270,
-    "avis": [],
+    "avis": [
+     {
+      "texte": "App relativement très bien conçue, un peu plus limitée niveau catalogue, et la fonction radio ne marche pas bien, par contre la qualité sonore est vraiment meilleure, je redécouvre des albums entiers",
+      "qui": "App Store, 4/5",
+      "date": "2026-12-27",
+      "lang": "fr",
+      "points": 4
+     },
+     {
+      "texte": "Je ne comprend pas pourquoi certaines musiques sont disponibles pendant une durée limité alors que l’album vient de sortir. Il est inscrit \"Cet élément est actuellement indisponible dans votre pays ou région.\" Alors que j’habite sur Paris. Si on pouvait m’apporter une réponse ça serait cool merci :)",
+      "qui": "App Store, 1/5",
+      "date": "2026-12-11",
+      "lang": "fr",
+      "points": 1
+     }
+    ],
     "lien": "https://apps.apple.com/fr/app/apple-music/id1108187390",
     "le": "2026-12-30"
    },
@@ -273,7 +296,7 @@
     },
     {
      "site": "Chollometro",
-     "points": 2702,
+     "points": 2709,
      "unite": "degres",
      "avis": 27,
      "lien": "https://www.chollometro.com/ofertas/gratis-3-meses-de-apple-music-2108102"
@@ -311,7 +334,7 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 214,
+   "force": 210,
    "sorte": "abo",
    "lieu": ""
   },
@@ -351,27 +374,55 @@
    "vu": "2026-12-30",
    "fin": "2027-01-25",
    "fini": false,
-   "avis": [],
+   "avis": [
+    {
+     "texte": "Apple TV et mon premier est officiellement l’application divertissement,de vidéos série et films que j’achète de + de 10 ans je suis en accord avec les conditions de…",
+     "qui": "App Store, 5/5",
+     "date": "2026-11-28",
+     "vo": ""
+    },
+    {
+     "texte": "Bonjours alors en faite je voulais voir si il avait pas le nouveau Hunger Games la balade du serpent et de l’oiseau chanteur et bah spolieur il y est mais sur M6Tv mdr…",
+     "qui": "App Store, 1/5",
+     "date": "2026-11-18",
+     "vo": ""
+    }
+   ],
    "app": {
     "note": 4.7,
     "notes": 88231,
-    "avis": [],
+    "avis": [
+     {
+      "texte": "Apple TV et mon premier est officiellement l’application divertissement,de vidéos série et films que j’achète de + de 10 ans je suis en accord avec les conditions de politique, d’utilisation avec Apple et c’est garantie bah oui merci Apple j’espère qu’il n’y aura pas de mauvais surprises plus tard.",
+      "qui": "App Store, 5/5",
+      "date": "2026-11-28",
+      "lang": "fr",
+      "points": 5
+     },
+     {
+      "texte": "Bonjours alors en faite je voulais voir si il avait pas le nouveau Hunger Games la balade du serpent et de l’oiseau chanteur et bah spolieur il y est mais sur M6Tv mdr bah si vous l’avez pas le mettez pas je sais pas et aussi que tout les filme un peu bien bah MDR ils sont payant et en plus de sa c cher",
+      "qui": "App Store, 1/5",
+      "date": "2026-11-18",
+      "lang": "fr",
+      "points": 1
+     }
+    ],
     "lien": "https://apps.apple.com/fr/app/apple-tv/id1174078549",
     "le": "2026-12-30"
    },
    "votes": [
     {
      "site": "Mydealz",
-     "points": 8926,
+     "points": 8944,
      "unite": "degres",
-     "avis": 568,
+     "avis": 569,
      "lien": "https://www.mydealz.de/deals/apple-tv-plus-3-monate-kostenlos-fur-fire-tv-sticks-neukunden-2897026"
     },
     {
      "site": "Chollometro",
-     "points": 8730,
+     "points": 8778,
      "unite": "degres",
-     "avis": 198,
+     "avis": 202,
      "lien": "https://www.chollometro.com/ofertas/3-meses-gratis-de-apple-tv-propietarios-dispositivos-2120627"
     },
     {
@@ -426,7 +477,7 @@
    "sous": "Intelligence artificielle",
    "resume": "Des avantages spéciaux, juste pour les Chromebooks. Toute personne ayant un Chromebook ou un Chromebook Plus à la maison peut actuellement obtenir un paquet gratuit décent via la page officielle Google Perks.",
    "prix": 0,
-   "normal": 223.43,
+   "normal": 224.45,
    "environ": true,
    "pays": [
     "Royaume-Uni",
@@ -458,9 +509,9 @@
     },
     {
      "site": "Pepper.pl",
-     "points": 2400,
+     "points": 2399,
      "unite": "degres",
-     "avis": 180,
+     "avis": 182,
      "lien": "https://www.pepper.pl/promocje/specjalne-bonusy-tylko-na-chromebookach-google-ai-pro-za-darmo-na-12-miesiecy-gemini-1409600"
     },
     {
@@ -546,7 +597,7 @@
    "votes": [
     {
      "site": "Mydealz",
-     "points": 2267,
+     "points": 2269,
      "unite": "degres",
      "avis": 105,
      "lien": "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467"
@@ -699,9 +750,9 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 3865,
+     "points": 3881,
      "unite": "degres",
-     "avis": 104,
+     "avis": 105,
      "lien": "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416"
     }
    ],
@@ -767,11 +818,39 @@
    "vu": "2026-12-30",
    "fin": "",
    "fini": false,
-   "avis": [],
+   "avis": [
+    {
+     "texte": "Il y a plein de pub. Et on peut même pas passer les musique qu’on ne veut pas écouter et les musiques que tu veux écouter en entier et bas tu peux pas.",
+     "qui": "App Store, 4/5",
+     "date": "2026-12-20",
+     "vo": ""
+    },
+    {
+     "texte": "J’ai décidé d’installer l’application pour voir la différence avec spotify donc je le suis dis que j’allais essayer avec les deux mois gratuits donc je clique sur…",
+     "qui": "App Store, 1/5",
+     "date": "2026-12-28",
+     "vo": ""
+    }
+   ],
    "app": {
     "note": 4.7,
-    "notes": 535739,
-    "avis": [],
+    "notes": 535723,
+    "avis": [
+     {
+      "texte": "Il y a plein de pub. Et on peut même pas passer les musique qu’on ne veut pas écouter et les musiques que tu veux écouter en entier et bas tu peux pas. J’espère qu’ils vont enlever sa.",
+      "qui": "App Store, 4/5",
+      "date": "2026-12-20",
+      "lang": "fr",
+      "points": 4
+     },
+     {
+      "texte": "J’ai décidé d’installer l’application pour voir la différence avec spotify donc je le suis dis que j’allais essayer avec les deux mois gratuits donc je clique sur essayer gratuitement mais y’a final je paye et ça me débite directement 14,99",
+      "qui": "App Store, 1/5",
+      "date": "2026-12-28",
+      "lang": "fr",
+      "points": 1
+     }
+    ],
     "lien": "https://apps.apple.com/fr/app/deezer-musique-podcast/id292738169",
     "le": "2026-12-30"
    },
@@ -792,7 +871,7 @@
     },
     {
      "site": "Chollometro",
-     "points": 708,
+     "points": 715,
      "unite": "degres",
      "avis": 11,
      "lien": "https://www.chollometro.com/ofertas/3-meses-gratis-de-deezer-premium-duo-family-2100709"
@@ -859,9 +938,9 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 3616,
+     "points": 3631,
      "unite": "degres",
-     "avis": 247,
+     "avis": 254,
      "lien": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705"
     }
    ],
@@ -890,6 +969,70 @@
    "traduit": false,
    "force": 117,
    "sorte": "tech",
+   "lieu": ""
+  },
+  {
+   "id": "Dealabs:3495073",
+   "ids": [
+    "Dealabs:3495073"
+   ],
+   "genre": "voyage",
+   "titre": "Vol direct A/R Paris-Orly (ORY) Saint-Denis, La Réunion (RUN)",
+   "court": "Vol direct A/R Paris-Orly",
+   "sous": "Voyage · avec Corsair · Skyscanner · Du 3 au 21 mars 2027",
+   "resume": "La Réunion en direct à moins de 490 € A/R chez Corsair! Pour ceux qui peuvent partir en mars, le billet revient à 489,10 € par personne sur le site de la compagnie.",
+   "prix": 489.1,
+   "normal": null,
+   "environ": false,
+   "pays": [
+    "France"
+   ],
+   "lien": "https://www.dealabs.com/bons-plans/vol-direct-ar-paris-orly-ory-saint-denis-la-reunion-run-du-3-au-21-mars-2027-cabine-12-kg-et-repas-inclus-corsair-3495073",
+   "direct": "https://www.dealabs.com/visit/threadmain/3495073",
+   "page": "https://www.dealabs.com/bons-plans/vol-direct-ar-paris-orly-ory-saint-denis-la-reunion-run-du-3-au-21-mars-2027-cabine-12-kg-et-repas-inclus-corsair-3495073",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/vol-direct-ar-paris-orly-ory-saint-denis-la-reunion-run-du-3-au-21-mars-2027-cabine-12-kg-et-repas-inclus-corsair-3495073"
+   ],
+   "vendeur": "Corsair",
+   "trouve": "2026-12-30",
+   "vu": "2026-12-30",
+   "fin": "",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Dealabs",
+     "points": 1087,
+     "unite": "degres",
+     "avis": 14,
+     "lien": "https://www.dealabs.com/bons-plans/vol-direct-ar-paris-orly-ory-saint-denis-la-reunion-run-du-3-au-21-mars-2027-cabine-12-kg-et-repas-inclus-corsair-3495073"
+    }
+   ],
+   "plus": [
+    "Très bien notée sur Dealabs",
+    "Compagnie connue"
+   ],
+   "moins": [
+    "Prix normal non indiqué",
+    "Fin non annoncée"
+   ],
+   "score": 70,
+   "controles": {
+    "active": true,
+    "pays": false,
+    "votes": true,
+    "vendeur": true,
+    "prix": false,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [],
+   "savoir": [],
+   "traduit": false,
+   "force": 103,
+   "sorte": "vol",
    "lieu": ""
   },
   {
@@ -924,7 +1067,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 854,
+     "points": 856,
      "unite": "degres",
      "avis": 20,
      "lien": "https://www.dealabs.com/bons-plans/sejour-palma-de-majorque-vol-compris-paris-ory-majorque-pmi-4-j-et-3-nuits-pour-2-personnes-du-28-au-31-mars-3494250"
@@ -952,149 +1095,9 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 94,
+   "force": 93,
    "sorte": "sejour",
    "lieu": "palma"
-  },
-  {
-   "id": "Dealabs:3480230",
-   "ids": [
-    "Dealabs:3480230",
-    "Promodescuentos:1218802"
-   ],
-   "genre": "appli",
-   "titre": "Logiciels AOMEI offerts",
-   "court": "Logiciels AOMEI offerts",
-   "sous": "Logiciel Windows",
-   "resume": "AOMEI nous encore des softwares pour Noël 2026. Divers logiciels utilitaires en version Pro offerts pour ces Fêtes de fin d'année.",
-   "prix": 0,
-   "normal": null,
-   "environ": false,
-   "pays": [
-    "France",
-    "Mexique"
-   ],
-   "lien": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
-   "direct": "https://www.dealabs.com/visit/threadmain/3480230",
-   "page": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
-   "pages": [
-    "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
-    "https://www.promodescuentos.com/ofertas/aomei-el-giveaway-de-este-desarrollados-con-software-en-versiones-pro-gratis-partition-assistant-pro-anyviewer-solo-y-mas-1218802"
-   ],
-   "vendeur": "AOMEI",
-   "trouve": "2026-12-28",
-   "vu": "2026-12-30",
-   "fin": "2027-01-06",
-   "fini": false,
-   "avis": [],
-   "app": null,
-   "votes": [
-    {
-     "site": "Promodescuentos",
-     "points": 633,
-     "unite": "degres",
-     "avis": 28,
-     "lien": "https://www.promodescuentos.com/ofertas/aomei-el-giveaway-de-este-desarrollados-con-software-en-versiones-pro-gratis-partition-assistant-pro-anyviewer-solo-y-mas-1218802"
-    },
-    {
-     "site": "Dealabs",
-     "points": 77,
-     "unite": "degres",
-     "avis": 10,
-     "lien": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230"
-    }
-   ],
-   "plus": [
-    "Vue dans 2 pays",
-    "Vendeur connu",
-    "Rien à payer"
-   ],
-   "moins": [
-    "Prix normal non indiqué"
-   ],
-   "score": 70,
-   "controles": {
-    "active": true,
-    "pays": true,
-    "votes": false,
-    "vendeur": true,
-    "prix": false,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [],
-   "savoir": [],
-   "traduit": false,
-   "force": 89,
-   "sorte": "appli",
-   "lieu": ""
-  },
-  {
-   "id": "Dealabs:3490083",
-   "ids": [
-    "Dealabs:3490083"
-   ],
-   "genre": "voyage",
-   "titre": "Vol direct Paris – Santorin",
-   "court": "Vol direct Paris – Santorin",
-   "sous": "Voyage · avec Transavia · eDreams",
-   "resume": "Billet aller-retour à partir de 99 €, avec Transavia. Dates : du 29 mars au 5 avril 2027.",
-   "prix": 99.0,
-   "normal": null,
-   "environ": false,
-   "pays": [
-    "France"
-   ],
-   "lien": "https://www.dealabs.com/bons-plans/vol-direct-allerretour-paris-orly-ory-santorin-jtr-grece-du-29-mars-au-5-avril-2027-bagage-inclus-3490083",
-   "direct": "https://www.dealabs.com/visit/threadmain/3490083",
-   "page": "https://www.dealabs.com/bons-plans/vol-direct-allerretour-paris-orly-ory-santorin-jtr-grece-du-29-mars-au-5-avril-2027-bagage-inclus-3490083",
-   "pages": [
-    "https://www.dealabs.com/bons-plans/vol-direct-allerretour-paris-orly-ory-santorin-jtr-grece-du-29-mars-au-5-avril-2027-bagage-inclus-3490083"
-   ],
-   "vendeur": "Transavia",
-   "trouve": "2026-12-26",
-   "vu": "2026-12-30",
-   "fin": "",
-   "fini": false,
-   "avis": [],
-   "app": null,
-   "votes": [
-    {
-     "site": "Dealabs",
-     "points": 784,
-     "unite": "degres",
-     "avis": 13,
-     "lien": "https://www.dealabs.com/bons-plans/vol-direct-allerretour-paris-orly-ory-santorin-jtr-grece-du-29-mars-au-5-avril-2027-bagage-inclus-3490083"
-    }
-   ],
-   "plus": [
-    "Très bien notée sur Dealabs",
-    "Compagnie connue"
-   ],
-   "moins": [
-    "Prix normal non indiqué",
-    "Fin non annoncée"
-   ],
-   "score": 70,
-   "controles": {
-    "active": true,
-    "pays": false,
-    "votes": true,
-    "vendeur": true,
-    "prix": false,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [
-    "Agence en ligne : compare avec le prix de la compagnie"
-   ],
-   "savoir": [],
-   "traduit": false,
-   "force": 88,
-   "sorte": "vol",
-   "lieu": "santorini"
   },
   {
    "id": "Cheapies:58188",
@@ -1133,6 +1136,12 @@
    "fini": false,
    "avis": [
     {
+     "texte": "Application très riche, un must pour ceux qui aiment courir et changer de routine",
+     "qui": "App Store, 5/5",
+     "date": "2026-12-25",
+     "vo": ""
+    },
+    {
      "texte": "C'est vraiment cool - beau travail. J'aimerais bien voir une version Android.",
      "qui": "OzBargain",
      "date": "2026-12-08",
@@ -1148,7 +1157,15 @@
    "app": {
     "note": 4.9,
     "notes": 14,
-    "avis": [],
+    "avis": [
+     {
+      "texte": "Application très riche, un must pour ceux qui aiment courir et changer de routine",
+      "qui": "App Store, 5/5",
+      "date": "2026-12-25",
+      "lang": "fr",
+      "points": 5
+     }
+    ],
     "lien": "https://apps.apple.com/fr/app/three-routes-parcours-course/id6823810305",
     "le": "2026-12-30"
    },
@@ -1197,7 +1214,157 @@
    "conditions": [],
    "savoir": [],
    "traduit": true,
+   "force": 89,
+   "sorte": "appli",
+   "lieu": ""
+  },
+  {
+   "id": "Dealabs:3480230",
+   "ids": [
+    "Dealabs:3480230",
+    "Promodescuentos:1218802"
+   ],
+   "genre": "appli",
+   "titre": "Logiciels AOMEI offerts",
+   "court": "Logiciels AOMEI offerts",
+   "sous": "Logiciel Windows",
+   "resume": "AOMEI nous encore des softwares pour Noël 2026. Divers logiciels utilitaires en version Pro offerts pour ces Fêtes de fin d'année.",
+   "prix": 0,
+   "normal": null,
+   "environ": false,
+   "pays": [
+    "France",
+    "Mexique"
+   ],
+   "lien": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
+   "direct": "https://www.dealabs.com/visit/threadmain/3480230",
+   "page": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
+    "https://www.promodescuentos.com/ofertas/aomei-el-giveaway-de-este-desarrollados-con-software-en-versiones-pro-gratis-partition-assistant-pro-anyviewer-solo-y-mas-1218802"
+   ],
+   "vendeur": "AOMEI",
+   "trouve": "2026-12-28",
+   "vu": "2026-12-30",
+   "fin": "2027-01-06",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Promodescuentos",
+     "points": 633,
+     "unite": "degres",
+     "avis": 28,
+     "lien": "https://www.promodescuentos.com/ofertas/aomei-el-giveaway-de-este-desarrollados-con-software-en-versiones-pro-gratis-partition-assistant-pro-anyviewer-solo-y-mas-1218802"
+    },
+    {
+     "site": "Dealabs",
+     "points": 79,
+     "unite": "degres",
+     "avis": 10,
+     "lien": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230"
+    }
+   ],
+   "plus": [
+    "Vue dans 2 pays",
+    "Vendeur connu",
+    "Rien à payer"
+   ],
+   "moins": [
+    "Prix normal non indiqué"
+   ],
+   "score": 70,
+   "controles": {
+    "active": true,
+    "pays": true,
+    "votes": false,
+    "vendeur": true,
+    "prix": false,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [],
+   "savoir": [],
+   "traduit": false,
    "force": 88,
+   "sorte": "appli",
+   "lieu": ""
+  },
+  {
+   "id": "Cheapies:58448",
+   "ids": [
+    "Cheapies:58448",
+    "OzBargain:991154",
+    "Pepper.pl:1414719"
+   ],
+   "genre": "appli",
+   "titre": "Squeeze Photo, offert à vie",
+   "court": "Squeeze Photo, offert à vie",
+   "sous": "Application iPhone, Android",
+   "resume": "Le déverrouillage à vie (un achat unique dans l'application) coûte normalement 49,99 A$ et est de 0 $ jusqu'à tôt samedi matin. C'est un changement de prix normal dans l'App Store : pas de code, pas d'essai, pas d'abonnement.",
+   "prix": 0,
+   "normal": 30.54,
+   "environ": true,
+   "pays": [
+    "Australie",
+    "Pologne"
+   ],
+   "lien": "https://apps.apple.com/au/app/id6761681524",
+   "direct": "https://apps.apple.com/au/app/id6761681524",
+   "page": "https://www.ozbargain.com.au/node/991154",
+   "pages": [
+    "https://www.ozbargain.com.au/node/991154",
+    "https://www.cheapies.nz/node/58448",
+    "https://www.pepper.pl/promocje/clippro-video-photo-editor-android-google-play-1414719"
+   ],
+   "vendeur": "apple.com",
+   "trouve": "2026-12-30",
+   "vu": "2026-12-30",
+   "fin": "2027-01-02",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Pepper.pl",
+     "points": 734,
+     "unite": "degres",
+     "avis": 20,
+     "lien": "https://www.pepper.pl/promocje/clippro-video-photo-editor-android-google-play-1414719"
+    },
+    {
+     "site": "OzBargain",
+     "points": 20,
+     "unite": "votes",
+     "avis": 8,
+     "lien": "https://www.ozbargain.com.au/node/991154"
+    }
+   ],
+   "plus": [
+    "Vue dans 2 pays",
+    "Vendeur connu",
+    "Rien à payer"
+   ],
+   "moins": [
+    "Aucun point négatif trouvé"
+   ],
+   "score": 80,
+   "controles": {
+    "active": true,
+    "pays": true,
+    "votes": false,
+    "vendeur": true,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [],
+   "savoir": [],
+   "traduit": true,
+   "force": 84,
    "sorte": "appli",
    "lieu": ""
   },
@@ -1212,7 +1379,7 @@
    "sous": "Intelligence artificielle · Google One",
    "resume": "Google offre aux étudiants éligibles 12 mois de Google AI Plus entièrement gratuits, coûtant normalement 4,49 £ par mois – une économie totale de 53,88 £!",
    "prix": 0,
-   "normal": 64.59,
+   "normal": 64.57,
    "environ": true,
    "pays": [
     "Royaume-Uni"
@@ -1271,77 +1438,6 @@
    "traduit": true,
    "force": 42,
    "sorte": "ia",
-   "lieu": ""
-  },
-  {
-   "id": "Dealabs:3494397",
-   "ids": [
-    "Dealabs:3494397"
-   ],
-   "genre": "appli",
-   "titre": "Licence à vie AdGuard bloqueur de publicité",
-   "court": "Licence à vie AdGuard bloqueur…",
-   "sous": "Application iPhone, Android · Stacksocial · 5 appareils (Windows, macOS, Android, iOS)",
-   "resume": "Très belle offre sur StackSocial pour la licence à vie AdGuard bloqueur de publicité, valable sur 5 appareils, affichée à 18,70 € au lieu de 159,99 €, soit environ 88 % de remise, sans code promo à saisir et sans abonnement…",
-   "prix": 18.7,
-   "normal": 159.99,
-   "environ": false,
-   "pays": [
-    "France"
-   ],
-   "lien": "https://apps.apple.com/fr/app/adguard-ad-blocker-pour-safari/id1047223162",
-   "direct": "https://www.dealabs.com/visit/threadmain/3494397",
-   "page": "https://www.dealabs.com/bons-plans/licence-a-vie-adguard-bloqueur-de-publicite-5-appareils-windows-macos-android-ios-3494397",
-   "pages": [
-    "https://www.dealabs.com/bons-plans/licence-a-vie-adguard-bloqueur-de-publicite-5-appareils-windows-macos-android-ios-3494397"
-   ],
-   "vendeur": "Stacksocial",
-   "trouve": "2026-12-30",
-   "vu": "2026-12-30",
-   "fin": "",
-   "fini": false,
-   "avis": [],
-   "app": {
-    "note": 4.4,
-    "notes": 4400,
-    "avis": [],
-    "lien": "https://apps.apple.com/fr/app/adguard-ad-blocker-pour-safari/id1047223162",
-    "le": "2026-12-30"
-   },
-   "votes": [
-    {
-     "site": "Dealabs",
-     "points": 637,
-     "unite": "degres",
-     "avis": 107,
-     "lien": "https://www.dealabs.com/bons-plans/licence-a-vie-adguard-bloqueur-de-publicite-5-appareils-windows-macos-android-ios-3494397"
-    }
-   ],
-   "plus": [
-    "4,4/5 sur l'App Store"
-   ],
-   "moins": [
-    "Vendeur peu connu",
-    "Fin non annoncée"
-   ],
-   "score": 45,
-   "controles": {
-    "active": true,
-    "pays": false,
-    "votes": false,
-    "vendeur": false,
-    "prix": true,
-    "lien": true
-   },
-   "statut": "non_verifiee",
-   "risque": 3,
-   "conditions": [],
-   "savoir": [
-    "Le paiement est unique pour une utilisation à vie du plan, avec les mises à jour du logiciel incluses selon les conditions de l'offre, et la livraison se fait en version dématérialisée, donc sans…"
-   ],
-   "traduit": false,
-   "force": 77,
-   "sorte": "appli",
    "lieu": ""
   },
   {
@@ -1660,10 +1756,10 @@
   }
  ],
  "bourse": {
-  "nom": "PROACTIS",
-  "cours": 0.053,
-  "variation": -19.7,
-  "lien": "https://www.boursorama.com/cours/1rPPROAC/",
+  "nom": "CMG CLEANTECH",
+  "cours": 0.179,
+  "variation": 19.33,
+  "lien": "https://www.boursorama.com/cours/1rPMLCMG/",
   "le": "2026-12-30"
  }
 }
