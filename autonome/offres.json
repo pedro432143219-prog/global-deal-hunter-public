@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T21:25:06Z",
+ "at": "2026-12-30T10:59:25Z",
  "sites": [
   "AppSales",
   "Cheapies",
@@ -28,17 +28,17 @@
   {
    "nom": "Dealabs",
    "pays": "France",
-   "lues": 329
+   "lues": 331
   },
   {
    "nom": "Mydealz",
    "pays": "Allemagne",
-   "lues": 291
+   "lues": 285
   },
   {
    "nom": "HotUKDeals",
    "pays": "Royaume-Uni",
-   "lues": 262
+   "lues": 263
   },
   {
    "nom": "Chollometro",
@@ -53,12 +53,12 @@
   {
    "nom": "Preisjäger",
    "pays": "Autriche",
-   "lues": 81
+   "lues": 78
   },
   {
    "nom": "Pepper.pl",
    "pays": "Pologne",
-   "lues": 246
+   "lues": 248
   },
   {
    "nom": "Pepper.com",
@@ -68,32 +68,32 @@
   {
    "nom": "Voyages Pirates",
    "pays": "France",
-   "lues": 23
+   "lues": 29
   },
   {
    "nom": "OzBargain",
    "pays": "Australie",
-   "lues": 86
+   "lues": 88
   },
   {
    "nom": "Cheapies",
    "pays": "Nouvelle-Zélande",
-   "lues": 46
+   "lues": 50
   },
   {
    "nom": "PartirOù",
    "pays": "France",
-   "lues": 105
+   "lues": 107
   },
   {
    "nom": "Slickdeals",
    "pays": "États-Unis",
-   "lues": 45
+   "lues": 46
   },
   {
    "nom": "RedFlagDeals",
    "pays": "Canada",
-   "lues": 14
+   "lues": 15
   },
   {
    "nom": "Fly4free",
@@ -123,7 +123,7 @@
   {
    "nom": "Giveaway of the Day",
    "pays": "Monde",
-   "lues": 0
+   "lues": 1
   },
   {
    "nom": "SharewareOnSale",
@@ -136,22 +136,22 @@
    "lues": 20
   }
  ],
- "lues": 2271,
+ "lues": 2284,
  "pepite": null,
  "pepite_le": null,
  "connues": {
   "Chollometro:2121522": "2026-12-29",
-  "Promodescuentos:1219766": "2026-12-29",
-  "Chollometro:2108102": "2026-12-29",
-  "Dealabs:3481300": "2026-12-29",
-  "OzBargain:988204": "2026-12-29",
-  "Promodescuentos:1217272": "2026-12-29",
-  "Chollometro:2120627": "2026-12-29",
-  "Promodescuentos:1219620": "2026-12-29",
-  "Dealabs:3483283": "2026-12-29",
-  "Mydealz:2898467": "2026-12-29",
-  "Promodescuentos:1220506": "2026-12-29",
-  "Mydealz:2898191": "2026-12-29",
+  "Promodescuentos:1219766": "2026-12-30",
+  "Chollometro:2108102": "2026-12-30",
+  "Dealabs:3481300": "2026-12-30",
+  "OzBargain:988204": "2026-12-30",
+  "Promodescuentos:1217272": "2026-12-30",
+  "Chollometro:2120627": "2026-12-30",
+  "Promodescuentos:1219620": "2026-12-30",
+  "Dealabs:3483283": "2026-12-30",
+  "Mydealz:2898467": "2026-12-30",
+  "Promodescuentos:1220506": "2026-12-30",
+  "Mydealz:2898191": "2026-12-30",
   "Fly4free:flights-from-europe-to-bangkok-e538": "2026-12-26",
   "Fly4free:flights-from-vienna-to-bangkok-e478": "2026-12-26",
   "TravelFree:cheap-flights-vienna-bangkok": "2026-12-26",
@@ -160,46 +160,46 @@
   "Secret Flying:madrid-spain-to-the-seychelles-for-only-e471-roundtrip": "2026-12-26",
   "TravelFree:flights-from-madrid-to-seychelles": "2026-12-26",
   "TravelFree:royal-jordanian-bangkok": "2026-12-26",
-  "HotUKDeals:5059490": "2026-12-29",
-  "HotUKDeals:5057155": "2026-12-29",
-  "Mydealz:2897026": "2026-12-29",
+  "HotUKDeals:5059490": "2026-12-30",
+  "HotUKDeals:5057155": "2026-12-30",
+  "Mydealz:2897026": "2026-12-30",
   "Dealabs:3484588": "2026-12-26",
-  "Dealabs:3481618": "2026-12-29",
+  "Dealabs:3481618": "2026-12-30",
   "Dealabs:3476164": "2026-12-29",
-  "Dealabs:3490509": "2026-12-29",
-  "Dealabs:3480230": "2026-12-29",
-  "Promodescuentos:1218802": "2026-12-29",
-  "Dealabs:3490083": "2026-12-29",
-  "HotUKDeals:5071121": "2026-12-29",
-  "Pepper.pl:1418583": "2026-12-29",
-  "Pepper.pl:1409600": "2026-12-29",
+  "Dealabs:3490509": "2026-12-30",
+  "Dealabs:3480230": "2026-12-30",
+  "Promodescuentos:1218802": "2026-12-30",
+  "Dealabs:3490083": "2026-12-30",
+  "HotUKDeals:5071121": "2026-12-30",
+  "Pepper.pl:1418583": "2026-12-30",
+  "Pepper.pl:1409600": "2026-12-30",
   "HotUKDeals:5051594": "2026-12-29",
-  "Mydealz:2887360": "2026-12-29",
-  "Pepper.com:430255": "2026-12-29",
+  "Mydealz:2887360": "2026-12-30",
+  "Pepper.com:430255": "2026-12-30",
   "Pepper.pl:1404473": "2026-12-29",
-  "Preisjäger:374641": "2026-12-29",
-  "Pepper.pl:1418831": "2026-12-29",
-  "PartirOù:10388930": "2026-12-29",
+  "Preisjäger:374641": "2026-12-30",
+  "Pepper.pl:1418831": "2026-12-30",
+  "PartirOù:10388930": "2026-12-30",
   "Chollometro:2096049": "2026-12-29",
   "HotUKDeals:5055306": "2026-12-29",
   "Pepper.com:430780": "2026-12-29",
   "Pepper.pl:1404337": "2026-12-29",
-  "Chollometro:2100709": "2026-12-29",
-  "Dealabs:3477254": "2026-12-29",
-  "HotUKDeals:5055436": "2026-12-29",
+  "Chollometro:2100709": "2026-12-30",
+  "Dealabs:3477254": "2026-12-30",
+  "HotUKDeals:5055436": "2026-12-30",
   "Dealabs:3492789": "2026-12-26",
   "Fly4free:flights-from-brussels-munich-to-cancun-e486": "2026-12-27",
   "Secret Flying:brussels-belgium-cancun-mexico-e349-roundtrip": "2026-12-27",
   "TravelFree:flights-from-brussels-to-cancun-mexico": "2026-12-27",
   "Secret Flying:error-fare-saskatoon-canada-to-copenhagen-denmark-178-cad-roundtrip": "2026-12-28",
-  "Dealabs:3493416": "2026-12-29",
-  "Dealabs:3491705": "2026-12-29",
-  "Dealabs:3493508": "2026-12-29",
-  "Cheapies:58188": "2026-12-29",
-  "Chollometro:2123242": "2026-12-29",
-  "OzBargain:987877": "2026-12-29",
-  "Pepper.pl:1411953": "2026-12-29",
-  "Dealabs:3488298": "2026-12-29"
+  "Dealabs:3493416": "2026-12-30",
+  "Dealabs:3491705": "2026-12-30",
+  "Dealabs:3493508": "2026-12-30",
+  "Cheapies:58188": "2026-12-30",
+  "Chollometro:2123242": "2026-12-30",
+  "OzBargain:987877": "2026-12-30",
+  "Pepper.pl:1411953": "2026-12-30",
+  "Dealabs:3488298": "2026-12-30"
  },
  "offres": [
   {
@@ -239,50 +239,29 @@
    ],
    "vendeur": "Apple Music",
    "trouve": "2026-12-26",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "fin": "2027-01-06",
    "fini": false,
    "avis": [
-    {
-     "texte": "App relativement très bien conçue, un peu plus limitée niveau catalogue, et la fonction radio ne marche pas bien, par contre la qualité sonore est vraiment meilleure, je…",
-     "qui": "App Store, 4/5",
-     "date": "2026-12-27",
-     "vo": ""
-    },
-    {
-     "texte": "Je ne comprend pas pourquoi certaines musiques sont disponibles pendant une durée limité alors que l’album vient de sortir.",
-     "qui": "App Store, 1/5",
-     "date": "2026-12-11",
-     "vo": ""
-    },
     {
      "texte": "Je déteste que si vous annulez, vous perdiez l'accès immédiatement contrairement à l'endroit où vous pourriez annuler immédiatement et garder les avantages jusqu'à la…",
      "qui": "OzBargain",
      "date": "2026-12-09",
      "vo": "I hate that if you cancel, you lose access immediately unlike before where you could cancel straight away and keep the benefits until the offer ends."
+    },
+    {
+     "texte": "Je pense que c’est ciblé. Il montre 2 mois gratuit pour moi.",
+     "qui": "OzBargain",
+     "date": "2026-12-10",
+     "vo": "I think it’s targeted. It shows 2 months free for me."
     }
    ],
    "app": {
     "note": 4.8,
     "notes": 206270,
-    "avis": [
-     {
-      "texte": "App relativement très bien conçue, un peu plus limitée niveau catalogue, et la fonction radio ne marche pas bien, par contre la qualité sonore est vraiment meilleure, je redécouvre des albums entiers",
-      "qui": "App Store, 4/5",
-      "date": "2026-12-27",
-      "lang": "fr",
-      "points": 4
-     },
-     {
-      "texte": "Je ne comprend pas pourquoi certaines musiques sont disponibles pendant une durée limité alors que l’album vient de sortir. Il est inscrit \"Cet élément est actuellement indisponible dans votre pays ou région.\" Alors que j’habite sur Paris. Si on pouvait m’apporter une réponse ça serait cool merci :)",
-      "qui": "App Store, 1/5",
-      "date": "2026-12-11",
-      "lang": "fr",
-      "points": 1
-     }
-    ],
+    "avis": [],
     "lien": "https://apps.apple.com/fr/app/apple-music/id1108187390",
-    "le": "2026-12-29"
+    "le": "2026-12-30"
    },
    "votes": [
     {
@@ -294,14 +273,14 @@
     },
     {
      "site": "Chollometro",
-     "points": 2695,
+     "points": 2702,
      "unite": "degres",
      "avis": 27,
      "lien": "https://www.chollometro.com/ofertas/gratis-3-meses-de-apple-music-2108102"
     },
     {
      "site": "Pepper.pl",
-     "points": 813,
+     "points": 815,
      "unite": "degres",
      "avis": 25,
      "lien": "https://www.pepper.pl/promocje/apple-music-na-3-miesiace-za-0-zl-dla-nowych-takze-rodzinnie-do-6-osob-iphone-ipad-lub-mac-1418583"
@@ -332,7 +311,7 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 213,
+   "force": 214,
    "sorte": "abo",
    "lieu": ""
   },
@@ -369,56 +348,28 @@
    ],
    "vendeur": "Amazon",
    "trouve": "2026-12-26",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "fin": "2027-01-25",
    "fini": false,
-   "avis": [
-    {
-     "texte": "Apple TV et mon premier est officiellement l’application divertissement,de vidéos série et films que j’achète de + de 10 ans je suis en accord avec les conditions de…",
-     "qui": "App Store, 5/5",
-     "date": "2026-11-28",
-     "vo": ""
-    },
-    {
-     "texte": "Bonjours alors en faite je voulais voir si il avait pas le nouveau Hunger Games la balade du serpent et de l’oiseau chanteur et bah spolieur il y est mais sur M6Tv mdr…",
-     "qui": "App Store, 1/5",
-     "date": "2026-11-18",
-     "vo": ""
-    }
-   ],
+   "avis": [],
    "app": {
     "note": 4.7,
     "notes": 88231,
-    "avis": [
-     {
-      "texte": "Apple TV et mon premier est officiellement l’application divertissement,de vidéos série et films que j’achète de + de 10 ans je suis en accord avec les conditions de politique, d’utilisation avec Apple et c’est garantie bah oui merci Apple j’espère qu’il n’y aura pas de mauvais surprises plus tard.",
-      "qui": "App Store, 5/5",
-      "date": "2026-11-28",
-      "lang": "fr",
-      "points": 5
-     },
-     {
-      "texte": "Bonjours alors en faite je voulais voir si il avait pas le nouveau Hunger Games la balade du serpent et de l’oiseau chanteur et bah spolieur il y est mais sur M6Tv mdr bah si vous l’avez pas le mettez pas je sais pas et aussi que tout les filme un peu bien bah MDR ils sont payant et en plus de sa c cher",
-      "qui": "App Store, 1/5",
-      "date": "2026-11-18",
-      "lang": "fr",
-      "points": 1
-     }
-    ],
+    "avis": [],
     "lien": "https://apps.apple.com/fr/app/apple-tv/id1174078549",
-    "le": "2026-12-29"
+    "le": "2026-12-30"
    },
    "votes": [
     {
      "site": "Mydealz",
-     "points": 8882,
+     "points": 8926,
      "unite": "degres",
-     "avis": 565,
+     "avis": 568,
      "lien": "https://www.mydealz.de/deals/apple-tv-plus-3-monate-kostenlos-fur-fire-tv-sticks-neukunden-2897026"
     },
     {
      "site": "Chollometro",
-     "points": 8668,
+     "points": 8730,
      "unite": "degres",
      "avis": 198,
      "lien": "https://www.chollometro.com/ofertas/3-meses-gratis-de-apple-tv-propietarios-dispositivos-2120627"
@@ -492,7 +443,7 @@
    ],
    "vendeur": "Google Store",
    "trouve": "2026-12-26",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "fin": "2027-01-31",
    "fini": false,
    "avis": [],
@@ -507,7 +458,7 @@
     },
     {
      "site": "Pepper.pl",
-     "points": 2398,
+     "points": 2400,
      "unite": "degres",
      "avis": 180,
      "lien": "https://www.pepper.pl/promocje/specjalne-bonusy-tylko-na-chromebookach-google-ai-pro-za-darmo-na-12-miesiecy-gemini-1409600"
@@ -547,7 +498,7 @@
    ],
    "savoir": [],
    "traduit": true,
-   "force": 191,
+   "force": 190,
    "sorte": "ia",
    "lieu": ""
   },
@@ -581,7 +532,7 @@
    ],
    "vendeur": "App Store",
    "trouve": "2026-12-26",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "fin": "2027-01-02",
    "fini": false,
    "avis": [],
@@ -590,19 +541,19 @@
     "notes": 0,
     "avis": [],
     "lien": "https://apps.apple.com/fr/app/mindful-body-entra%C3%AEne-suis/id6760477510",
-    "le": "2026-12-29"
+    "le": "2026-12-30"
    },
    "votes": [
     {
      "site": "Mydealz",
-     "points": 2257,
+     "points": 2267,
      "unite": "degres",
-     "avis": 104,
+     "avis": 105,
      "lien": "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467"
     },
     {
      "site": "Promodescuentos",
-     "points": 1191,
+     "points": 1197,
      "unite": "degres",
      "avis": 35,
      "lien": "https://www.promodescuentos.com/ofertas/app-store-gratis-mindful-body-pro-1220506"
@@ -641,7 +592,7 @@
     "L'application est disponible en allemand, sans publicité et ne nécessite pas son propre compte utilisateur."
    ],
    "traduit": true,
-   "force": 142,
+   "force": 143,
    "sorte": "appli",
    "lieu": ""
   },
@@ -669,7 +620,7 @@
    ],
    "vendeur": "Lidl",
    "trouve": "2026-12-26",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "fin": "2027-03-10",
    "fini": false,
    "avis": [],
@@ -677,7 +628,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 2868,
+     "points": 2871,
      "unite": "degres",
      "avis": 65,
      "lien": "https://www.dealabs.com/bons-plans/lidl-3-mois-dabonnement-uber-one-offerts-3483283"
@@ -740,7 +691,7 @@
    ],
    "vendeur": "Ryanair",
    "trouve": "2026-12-27",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -748,7 +699,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 3846,
+     "points": 3865,
      "unite": "degres",
      "avis": 104,
      "lien": "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416"
@@ -813,44 +764,16 @@
    ],
    "vendeur": "Deezer",
    "trouve": "2026-12-26",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "fin": "",
    "fini": false,
-   "avis": [
-    {
-     "texte": "Il y a plein de pub. Et on peut même pas passer les musique qu’on ne veut pas écouter et les musiques que tu veux écouter en entier et bas tu peux pas.",
-     "qui": "App Store, 4/5",
-     "date": "2026-12-20",
-     "vo": ""
-    },
-    {
-     "texte": "En plus de payé plus de 24 euros rien ne marche je déconseille, et quand ont arrête l’abonnement l’appli te demande de te reconnecter sauf que ça marche pas bizarrement…",
-     "qui": "App Store, 1/5",
-     "date": "2026-12-28",
-     "vo": ""
-    }
-   ],
+   "avis": [],
    "app": {
     "note": 4.7,
-    "notes": 535723,
-    "avis": [
-     {
-      "texte": "Il y a plein de pub. Et on peut même pas passer les musique qu’on ne veut pas écouter et les musiques que tu veux écouter en entier et bas tu peux pas. J’espère qu’ils vont enlever sa.",
-      "qui": "App Store, 4/5",
-      "date": "2026-12-20",
-      "lang": "fr",
-      "points": 4
-     },
-     {
-      "texte": "En plus de payé plus de 24 euros rien ne marche je déconseille, et quand ont arrête l’abonnement l’appli te demande de te reconnecter sauf que ça marche pas bizarrement donc ils te dirige vers un lien inexistant et tu ne peu plus ouvrir l’application. Je déconseille !!",
-      "qui": "App Store, 1/5",
-      "date": "2026-12-28",
-      "lang": "fr",
-      "points": 1
-     }
-    ],
+    "notes": 535739,
+    "avis": [],
     "lien": "https://apps.apple.com/fr/app/deezer-musique-podcast/id292738169",
-    "le": "2026-12-29"
+    "le": "2026-12-30"
    },
    "votes": [
     {
@@ -928,7 +851,7 @@
    ],
    "vendeur": "Carrefour",
    "trouve": "2026-12-29",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -936,7 +859,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 3577,
+     "points": 3616,
      "unite": "degres",
      "avis": 247,
      "lien": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705"
@@ -965,55 +888,55 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 118,
+   "force": 117,
    "sorte": "tech",
    "lieu": ""
   },
   {
-   "id": "Dealabs:3490509",
+   "id": "Dealabs:3494250",
    "ids": [
-    "Dealabs:3490509"
+    "Dealabs:3494250"
    ],
    "genre": "voyage",
-   "titre": "Séjour à Stuttgart, 2 jours pour 2",
-   "court": "Séjour à Stuttgart, 2 jours pour 2",
-   "sous": "Voyage · Travelcircus · hôtel 3 étoiles, petit-déjeuner compris",
-   "resume": "Avec une nuit d'hôtel + petit déjeuner pour vous ressourcer, vous pourrez aller dans plusieurs musées et attractions de la ville. 1 nuit dans l'hôtel premium de votre choix.",
-   "prix": 98.0,
+   "titre": "Séjour à Palma, 4 jours pour 2",
+   "court": "Séjour à Palma, 4 jours pour 2",
+   "sous": "Voyage · Lastminute · vol compris",
+   "resume": "Ona Palmira Paguera — confort sophistiqué dans un cadre balnéaire ensoleillé Marchez sur le sable doré de la Playa de Palmira, à seulement 441 m, et retrouvez un havre rafraîchi où une piscine extérieure étincelante et un bar à…",
+   "prix": 313.24,
    "normal": null,
    "environ": false,
    "pays": [
     "France"
    ],
-   "lien": "https://www.dealabs.com/bons-plans/sejour-pour-2-a-stuttgart-2j1n-dans-un-hotel-3-petit-dej-musees-mercedes-benz-et-porsche-6-autres-attractions-49eurp-jan-a-mai-3490509",
-   "direct": "https://www.dealabs.com/visit/threadmain/3490509",
-   "page": "https://www.dealabs.com/bons-plans/sejour-pour-2-a-stuttgart-2j1n-dans-un-hotel-3-petit-dej-musees-mercedes-benz-et-porsche-6-autres-attractions-49eurp-jan-a-mai-3490509",
+   "lien": "https://www.dealabs.com/bons-plans/sejour-palma-de-majorque-vol-compris-paris-ory-majorque-pmi-4-j-et-3-nuits-pour-2-personnes-du-28-au-31-mars-3494250",
+   "direct": "https://www.dealabs.com/visit/threadmain/3494250",
+   "page": "https://www.dealabs.com/bons-plans/sejour-palma-de-majorque-vol-compris-paris-ory-majorque-pmi-4-j-et-3-nuits-pour-2-personnes-du-28-au-31-mars-3494250",
    "pages": [
-    "https://www.dealabs.com/bons-plans/sejour-pour-2-a-stuttgart-2j1n-dans-un-hotel-3-petit-dej-musees-mercedes-benz-et-porsche-6-autres-attractions-49eurp-jan-a-mai-3490509"
+    "https://www.dealabs.com/bons-plans/sejour-palma-de-majorque-vol-compris-paris-ory-majorque-pmi-4-j-et-3-nuits-pour-2-personnes-du-28-au-31-mars-3494250"
    ],
-   "vendeur": "Travelcircus",
-   "trouve": "2026-12-26",
-   "vu": "2026-12-29",
-   "fin": "2027-01-15",
+   "vendeur": "Lastminute",
+   "trouve": "2026-12-30",
+   "vu": "2026-12-30",
+   "fin": "",
    "fini": false,
    "avis": [],
    "app": null,
    "votes": [
     {
      "site": "Dealabs",
-     "points": 1342,
+     "points": 854,
      "unite": "degres",
      "avis": 20,
-     "lien": "https://www.dealabs.com/bons-plans/sejour-pour-2-a-stuttgart-2j1n-dans-un-hotel-3-petit-dej-musees-mercedes-benz-et-porsche-6-autres-attractions-49eurp-jan-a-mai-3490509"
+     "lien": "https://www.dealabs.com/bons-plans/sejour-palma-de-majorque-vol-compris-paris-ory-majorque-pmi-4-j-et-3-nuits-pour-2-personnes-du-28-au-31-mars-3494250"
     }
    ],
    "plus": [
     "Très bien notée sur Dealabs",
-    "Vendeur connu",
-    "Fin connue : 15 janv."
+    "Vendeur connu"
    ],
    "moins": [
-    "Prix normal non indiqué"
+    "Prix normal non indiqué",
+    "Fin non annoncée"
    ],
    "score": 70,
    "controles": {
@@ -1029,9 +952,9 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 92,
+   "force": 94,
    "sorte": "sejour",
-   "lieu": "stuttgart"
+   "lieu": "palma"
   },
   {
    "id": "Dealabs:3480230",
@@ -1060,7 +983,7 @@
    ],
    "vendeur": "AOMEI",
    "trouve": "2026-12-28",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "fin": "2027-01-06",
    "fini": false,
    "avis": [],
@@ -1131,7 +1054,7 @@
    ],
    "vendeur": "Transavia",
    "trouve": "2026-12-26",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -1141,7 +1064,7 @@
      "site": "Dealabs",
      "points": 784,
      "unite": "degres",
-     "avis": 9,
+     "avis": 13,
      "lien": "https://www.dealabs.com/bons-plans/vol-direct-allerretour-paris-orly-ory-santorin-jtr-grece-du-29-mars-au-5-avril-2027-bagage-inclus-3490083"
     }
    ],
@@ -1169,7 +1092,7 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 89,
+   "force": 88,
    "sorte": "vol",
    "lieu": "santorini"
   },
@@ -1205,16 +1128,10 @@
    ],
    "vendeur": "App Store (iOS)",
    "trouve": "2026-12-29",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "fin": "2027-01-01",
    "fini": false,
    "avis": [
-    {
-     "texte": "Application très riche, un must pour ceux qui aiment courir et changer de routine",
-     "qui": "App Store, 5/5",
-     "date": "2026-12-25",
-     "vo": ""
-    },
     {
      "texte": "C'est vraiment cool - beau travail. J'aimerais bien voir une version Android.",
      "qui": "OzBargain",
@@ -1231,22 +1148,14 @@
    "app": {
     "note": 4.9,
     "notes": 14,
-    "avis": [
-     {
-      "texte": "Application très riche, un must pour ceux qui aiment courir et changer de routine",
-      "qui": "App Store, 5/5",
-      "date": "2026-12-25",
-      "lang": "fr",
-      "points": 5
-     }
-    ],
+    "avis": [],
     "lien": "https://apps.apple.com/fr/app/three-routes-parcours-course/id6823810305",
-    "le": "2026-12-29"
+    "le": "2026-12-30"
    },
    "votes": [
     {
      "site": "Chollometro",
-     "points": 945,
+     "points": 952,
      "unite": "degres",
      "avis": 29,
      "lien": "https://www.chollometro.com/ofertas/ios-three-routes-pro-de-por-vida-gratis-hasta-el-31-de-diciembre-app-store-espana-2123242"
@@ -1288,7 +1197,7 @@
    "conditions": [],
    "savoir": [],
    "traduit": true,
-   "force": 86,
+   "force": 88,
    "sorte": "appli",
    "lieu": ""
   },
@@ -1316,7 +1225,7 @@
    ],
    "vendeur": "Google One",
    "trouve": "2026-12-28",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "fin": "2026-12-31",
    "fini": false,
    "avis": [],
@@ -1360,108 +1269,78 @@
     "Le statut d'étudiant doit être vérifié par SheerID."
    ],
    "traduit": true,
-   "force": 43,
+   "force": 42,
    "sorte": "ia",
    "lieu": ""
   },
   {
-   "id": "Mydealz:2887360",
+   "id": "Dealabs:3494397",
    "ids": [
-    "Mydealz:2887360",
-    "Pepper.com:430255"
+    "Dealabs:3494397"
    ],
    "genre": "appli",
-   "titre": "Homsy, offert à vie",
-   "court": "Homsy, offert à vie",
-   "sous": "Application iPhone, Android",
-   "resume": "Avec Homsy, vous organisez des tâches, des listes de courses, des plans de nettoyage, des plans de repas et un calendrier commun pour l’ensemble du ménage – synchronisé via Android, iOS et sur le Web (actuellement 4,2 étoiles sur…",
-   "prix": 0,
-   "normal": 59.99,
+   "titre": "Licence à vie AdGuard bloqueur de publicité",
+   "court": "Licence à vie AdGuard bloqueur…",
+   "sous": "Application iPhone, Android · Stacksocial · 5 appareils (Windows, macOS, Android, iOS)",
+   "resume": "Très belle offre sur StackSocial pour la licence à vie AdGuard bloqueur de publicité, valable sur 5 appareils, affichée à 18,70 € au lieu de 159,99 €, soit environ 88 % de remise, sans code promo à saisir et sans abonnement…",
+   "prix": 18.7,
+   "normal": 159.99,
    "environ": false,
    "pays": [
-    "Allemagne",
-    "Pays-Bas"
+    "France"
    ],
-   "lien": "https://www.mydealz.de/deals/homsy-haus-familienplaner-pro-lifetime-kostenlos-ios-android-web-statt-5999-eur-2887360",
-   "direct": "https://www.mydealz.de/visit/threadmain/2887360",
-   "page": "https://www.mydealz.de/deals/homsy-haus-familienplaner-pro-lifetime-kostenlos-ios-android-web-statt-5999-eur-2887360",
+   "lien": "https://apps.apple.com/fr/app/adguard-ad-blocker-pour-safari/id1047223162",
+   "direct": "https://www.dealabs.com/visit/threadmain/3494397",
+   "page": "https://www.dealabs.com/bons-plans/licence-a-vie-adguard-bloqueur-de-publicite-5-appareils-windows-macos-android-ios-3494397",
    "pages": [
-    "https://www.mydealz.de/deals/homsy-haus-familienplaner-pro-lifetime-kostenlos-ios-android-web-statt-5999-eur-2887360",
-    "https://nl.pepper.com/aanbiedingen/gratis-lifetime-licentie-voor-homsy-home-family-organizer-android-ios-web-430255"
+    "https://www.dealabs.com/bons-plans/licence-a-vie-adguard-bloqueur-de-publicite-5-appareils-windows-macos-android-ios-3494397"
    ],
-   "vendeur": "gethomsy.com",
-   "trouve": "2026-12-26",
-   "vu": "2026-12-29",
+   "vendeur": "Stacksocial",
+   "trouve": "2026-12-30",
+   "vu": "2026-12-30",
    "fin": "",
    "fini": false,
-   "avis": [
-    {
-     "texte": "Je viens de commencer à utiliser l’application c’est vraiment top maintenant chacun sait ce qu’il doit faire dans la maison plus besoin de se répéter et surtout fini les…",
-     "qui": "App Store, 5/5",
-     "date": "2026-10-09",
-     "vo": ""
-    }
-   ],
+   "avis": [],
    "app": {
-    "note": null,
-    "notes": 4,
-    "avis": [
-     {
-      "texte": "Je viens de commencer à utiliser l’application c’est vraiment top maintenant chacun sait ce qu’il doit faire dans la maison plus besoin de se répéter et surtout fini les oublie et les excuse!",
-      "qui": "App Store, 5/5",
-      "date": "2026-10-09",
-      "lang": "fr",
-      "points": 5
-     }
-    ],
-    "lien": "https://apps.apple.com/fr/app/homsy-organisateur-familial/id6758137627",
-    "le": "2026-12-29"
+    "note": 4.4,
+    "notes": 4400,
+    "avis": [],
+    "lien": "https://apps.apple.com/fr/app/adguard-ad-blocker-pour-safari/id1047223162",
+    "le": "2026-12-30"
    },
    "votes": [
     {
-     "site": "Pepper.com",
-     "points": 2014,
+     "site": "Dealabs",
+     "points": 637,
      "unite": "degres",
-     "avis": 78,
-     "lien": "https://nl.pepper.com/aanbiedingen/gratis-lifetime-licentie-voor-homsy-home-family-organizer-android-ios-web-430255"
-    },
-    {
-     "site": "Mydealz",
-     "points": 961,
-     "unite": "degres",
-     "avis": 50,
-     "lien": "https://www.mydealz.de/deals/homsy-haus-familienplaner-pro-lifetime-kostenlos-ios-android-web-statt-5999-eur-2887360"
+     "avis": 107,
+     "lien": "https://www.dealabs.com/bons-plans/licence-a-vie-adguard-bloqueur-de-publicite-5-appareils-windows-macos-android-ios-3494397"
     }
    ],
    "plus": [
-    "Vue dans 2 pays",
-    "Très bien notée sur Pepper.com",
-    "Rien à payer"
+    "4,4/5 sur l'App Store"
    ],
    "moins": [
-    "Peut-être finie, selon des membres",
     "Vendeur peu connu",
     "Fin non annoncée"
    ],
-   "score": 60,
+   "score": 45,
    "controles": {
-    "active": false,
-    "pays": true,
-    "votes": true,
+    "active": true,
+    "pays": false,
+    "votes": false,
     "vendeur": false,
     "prix": true,
     "lien": true
    },
    "statut": "non_verifiee",
    "risque": 3,
-   "conditions": [
-    "Code : LIFETIME"
-   ],
+   "conditions": [],
    "savoir": [
-    "Avec le même compte dans l’application (Android/iOS) ou connectez-vous au navigateur – Pro Lifetime est valable en permanence pour l’ensemble du ménage."
+    "Le paiement est unique pour une utilisation à vie du plan, avec les mises à jour du logiciel incluses selon les conditions de l'offre, et la livraison se fait en version dématérialisée, donc sans…"
    ],
-   "traduit": true,
-   "force": 147,
+   "traduit": false,
+   "force": 77,
    "sorte": "appli",
    "lieu": ""
   },
@@ -1489,7 +1368,7 @@
    ],
    "vendeur": "partirou.com",
    "trouve": "2026-12-26",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -1546,7 +1425,7 @@
    ],
    "vendeur": "Orange",
    "trouve": "2026-12-29",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -1579,7 +1458,7 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 62,
+   "force": 61,
    "sorte": "tech",
    "lieu": ""
   },
@@ -1781,10 +1660,10 @@
   }
  ],
  "bourse": {
-  "nom": "MHM CORPORATE",
-  "cours": 0.0104,
-  "variation": 108.0,
-  "lien": "https://www.boursorama.com/cours/1rPMHM/",
-  "le": "2026-12-29"
+  "nom": "PROACTIS",
+  "cours": 0.053,
+  "variation": -19.7,
+  "lien": "https://www.boursorama.com/cours/1rPPROAC/",
+  "le": "2026-12-30"
  }
 }
