@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T00:33:05Z",
+ "at": "2026-12-31T08:06:56Z",
  "sites": [
   "AppSales",
   "Cheapies",
@@ -33,47 +33,47 @@
   {
    "nom": "Mydealz",
    "pays": "Allemagne",
-   "lues": 279
+   "lues": 284
   },
   {
    "nom": "HotUKDeals",
    "pays": "Royaume-Uni",
-   "lues": 269
+   "lues": 265
   },
   {
    "nom": "Chollometro",
    "pays": "Espagne",
-   "lues": 304
+   "lues": 302
   },
   {
    "nom": "Promodescuentos",
    "pays": "Mexique",
-   "lues": 160
+   "lues": 162
   },
   {
    "nom": "Preisjäger",
    "pays": "Autriche",
-   "lues": 82
+   "lues": 83
   },
   {
    "nom": "Pepper.pl",
    "pays": "Pologne",
-   "lues": 250
+   "lues": 247
   },
   {
    "nom": "Pepper.com",
    "pays": "Pays-Bas",
-   "lues": 116
+   "lues": 117
   },
   {
    "nom": "Voyages Pirates",
    "pays": "France",
-   "lues": 28
+   "lues": 29
   },
   {
    "nom": "OzBargain",
    "pays": "Australie",
-   "lues": 89
+   "lues": 88
   },
   {
    "nom": "Cheapies",
@@ -83,12 +83,12 @@
   {
    "nom": "PartirOù",
    "pays": "France",
-   "lues": 107
+   "lues": 106
   },
   {
    "nom": "Slickdeals",
    "pays": "États-Unis",
-   "lues": 44
+   "lues": 45
   },
   {
    "nom": "RedFlagDeals",
@@ -123,7 +123,7 @@
   {
    "nom": "Giveaway of the Day",
    "pays": "Monde",
-   "lues": 0
+   "lues": 1
   },
   {
    "nom": "SharewareOnSale",
@@ -136,7 +136,7 @@
    "lues": 20
   }
  ],
- "lues": 2277,
+ "lues": 2278,
  "pepite": null,
  "pepite_le": null,
  "connues": {
@@ -250,43 +250,22 @@
    "fini": false,
    "avis": [
     {
-     "texte": "App relativement très bien conçue, un peu plus limitée niveau catalogue, et la fonction radio ne marche pas bien, par contre la qualité sonore est vraiment meilleure, je…",
-     "qui": "App Store, 4/5",
-     "date": "2026-12-27",
-     "vo": ""
-    },
-    {
-     "texte": "Je ne comprend pas pourquoi certaines musiques sont disponibles pendant une durée limité alors que l’album vient de sortir.",
-     "qui": "App Store, 1/5",
-     "date": "2026-12-11",
-     "vo": ""
-    },
-    {
      "texte": "Je déteste que si vous annulez, vous perdiez l'accès immédiatement contrairement à l'endroit où vous pourriez annuler immédiatement et garder les avantages jusqu'à la…",
      "qui": "OzBargain",
      "date": "2026-12-09",
      "vo": "I hate that if you cancel, you lose access immediately unlike before where you could cancel straight away and keep the benefits until the offer ends."
+    },
+    {
+     "texte": "Je pense que c’est ciblé. Il montre 2 mois gratuit pour moi.",
+     "qui": "OzBargain",
+     "date": "2026-12-10",
+     "vo": "I think it’s targeted. It shows 2 months free for me."
     }
    ],
    "app": {
     "note": 4.8,
-    "notes": 206407,
-    "avis": [
-     {
-      "texte": "App relativement très bien conçue, un peu plus limitée niveau catalogue, et la fonction radio ne marche pas bien, par contre la qualité sonore est vraiment meilleure, je redécouvre des albums entiers",
-      "qui": "App Store, 4/5",
-      "date": "2026-12-27",
-      "lang": "fr",
-      "points": 4
-     },
-     {
-      "texte": "Je ne comprend pas pourquoi certaines musiques sont disponibles pendant une durée limité alors que l’album vient de sortir. Il est inscrit \"Cet élément est actuellement indisponible dans votre pays ou région.\" Alors que j’habite sur Paris. Si on pouvait m’apporter une réponse ça serait cool merci :)",
-      "qui": "App Store, 1/5",
-      "date": "2026-12-11",
-      "lang": "fr",
-      "points": 1
-     }
-    ],
+    "notes": 206511,
+    "avis": [],
     "lien": "https://apps.apple.com/fr/app/apple-music/id1108187390",
     "le": "2026-12-31"
    },
@@ -295,7 +274,7 @@
      "site": "Promodescuentos",
      "points": 1467,
      "unite": "degres",
-     "avis": 125,
+     "avis": 126,
      "lien": "https://www.promodescuentos.com/ofertas/apple-music-3-meses-gratis-plan-individual-y-familiar-1217272"
     },
     {
@@ -338,7 +317,7 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 210,
+   "force": 212,
    "sorte": "abo",
    "lieu": ""
   },
@@ -378,46 +357,18 @@
    "vu": "2026-12-31",
    "fin": "2027-01-25",
    "fini": false,
-   "avis": [
-    {
-     "texte": "Apple TV et mon premier est officiellement l’application divertissement,de vidéos série et films que j’achète de + de 10 ans je suis en accord avec les conditions de…",
-     "qui": "App Store, 5/5",
-     "date": "2026-11-28",
-     "vo": ""
-    },
-    {
-     "texte": "Bonjours alors en faite je voulais voir si il avait pas le nouveau Hunger Games la balade du serpent et de l’oiseau chanteur et bah spolieur il y est mais sur M6Tv mdr…",
-     "qui": "App Store, 1/5",
-     "date": "2026-11-18",
-     "vo": ""
-    }
-   ],
+   "avis": [],
    "app": {
     "note": 4.7,
-    "notes": 88312,
-    "avis": [
-     {
-      "texte": "Apple TV et mon premier est officiellement l’application divertissement,de vidéos série et films que j’achète de + de 10 ans je suis en accord avec les conditions de politique, d’utilisation avec Apple et c’est garantie bah oui merci Apple j’espère qu’il n’y aura pas de mauvais surprises plus tard.",
-      "qui": "App Store, 5/5",
-      "date": "2026-11-28",
-      "lang": "fr",
-      "points": 5
-     },
-     {
-      "texte": "Bonjours alors en faite je voulais voir si il avait pas le nouveau Hunger Games la balade du serpent et de l’oiseau chanteur et bah spolieur il y est mais sur M6Tv mdr bah si vous l’avez pas le mettez pas je sais pas et aussi que tout les filme un peu bien bah MDR ils sont payant et en plus de sa c cher",
-      "qui": "App Store, 1/5",
-      "date": "2026-11-18",
-      "lang": "fr",
-      "points": 1
-     }
-    ],
+    "notes": 88344,
+    "avis": [],
     "lien": "https://apps.apple.com/fr/app/apple-tv/id1174078549",
     "le": "2026-12-31"
    },
    "votes": [
     {
      "site": "Mydealz",
-     "points": 9034,
+     "points": 9043,
      "unite": "degres",
      "avis": 571,
      "lien": "https://www.mydealz.de/deals/apple-tv-plus-3-monate-kostenlos-fur-fire-tv-sticks-neukunden-2897026"
@@ -464,7 +415,7 @@
     "Après avoir téléchargé et ouvert l'application, vous devrez créer un compte Apple TV dans les 14 jours pour utiliser votre abonnement."
    ],
    "traduit": true,
-   "force": 192,
+   "force": 191,
    "sorte": "abo",
    "lieu": ""
   },
@@ -506,7 +457,7 @@
    "votes": [
     {
      "site": "Promodescuentos",
-     "points": 3509,
+     "points": 3511,
      "unite": "degres",
      "avis": 251,
      "lien": "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766"
@@ -754,7 +705,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 3900,
+     "points": 3926,
      "unite": "degres",
      "avis": 105,
      "lien": "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416"
@@ -785,7 +736,7 @@
     "Les conditions générales s’appliquent et les tarifs promotionnels sont soumis à disponibilité."
    ],
    "traduit": false,
-   "force": 129,
+   "force": 128,
    "sorte": "vol",
    "lieu": ""
   },
@@ -822,39 +773,11 @@
    "vu": "2026-12-31",
    "fin": "",
    "fini": false,
-   "avis": [
-    {
-     "texte": "Il y a plein de pub. Et on peut même pas passer les musique qu’on ne veut pas écouter et les musiques que tu veux écouter en entier et bas tu peux pas.",
-     "qui": "App Store, 4/5",
-     "date": "2026-12-20",
-     "vo": ""
-    },
-    {
-     "texte": "J’ai décidé d’installer l’application pour voir la différence avec spotify donc je le suis dis que j’allais essayer avec les deux mois gratuits donc je clique sur…",
-     "qui": "App Store, 1/5",
-     "date": "2026-12-28",
-     "vo": ""
-    }
-   ],
+   "avis": [],
    "app": {
     "note": 4.7,
-    "notes": 535739,
-    "avis": [
-     {
-      "texte": "Il y a plein de pub. Et on peut même pas passer les musique qu’on ne veut pas écouter et les musiques que tu veux écouter en entier et bas tu peux pas. J’espère qu’ils vont enlever sa.",
-      "qui": "App Store, 4/5",
-      "date": "2026-12-20",
-      "lang": "fr",
-      "points": 4
-     },
-     {
-      "texte": "J’ai décidé d’installer l’application pour voir la différence avec spotify donc je le suis dis que j’allais essayer avec les deux mois gratuits donc je clique sur essayer gratuitement mais y’a final je paye et ça me débite directement 14,99",
-      "qui": "App Store, 1/5",
-      "date": "2026-12-28",
-      "lang": "fr",
-      "points": 1
-     }
-    ],
+    "notes": 535804,
+    "avis": [],
     "lien": "https://apps.apple.com/fr/app/deezer-musique-podcast/id292738169",
     "le": "2026-12-31"
    },
@@ -944,7 +867,7 @@
      "site": "Dealabs",
      "points": 3632,
      "unite": "degres",
-     "avis": 254,
+     "avis": 256,
      "lien": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705"
     }
    ],
@@ -1007,9 +930,9 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 1208,
+     "points": 1240,
      "unite": "degres",
-     "avis": 15,
+     "avis": 16,
      "lien": "https://www.dealabs.com/bons-plans/vol-direct-ar-paris-orly-ory-saint-denis-la-reunion-run-du-3-au-21-mars-2027-cabine-12-kg-et-repas-inclus-corsair-3495073"
     }
    ],
@@ -1035,7 +958,7 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 106,
+   "force": 108,
    "sorte": "vol",
    "lieu": ""
   },
@@ -1104,6 +1027,80 @@
    "lieu": "palma"
   },
   {
+   "id": "Dealabs:3480230",
+   "ids": [
+    "Dealabs:3480230",
+    "Promodescuentos:1218802"
+   ],
+   "genre": "appli",
+   "titre": "Logiciels AOMEI offerts",
+   "court": "Logiciels AOMEI offerts",
+   "sous": "Logiciel Windows",
+   "resume": "AOMEI nous encore des softwares pour Noël 2026. Divers logiciels utilitaires en version Pro offerts pour ces Fêtes de fin d'année.",
+   "prix": 0,
+   "normal": null,
+   "environ": false,
+   "pays": [
+    "France",
+    "Mexique"
+   ],
+   "lien": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
+   "direct": "https://www.dealabs.com/visit/threadmain/3480230",
+   "page": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
+    "https://www.promodescuentos.com/ofertas/aomei-el-giveaway-de-este-desarrollados-con-software-en-versiones-pro-gratis-partition-assistant-pro-anyviewer-solo-y-mas-1218802"
+   ],
+   "vendeur": "AOMEI",
+   "trouve": "2026-12-28",
+   "vu": "2026-12-31",
+   "fin": "2027-01-06",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Promodescuentos",
+     "points": 635,
+     "unite": "degres",
+     "avis": 28,
+     "lien": "https://www.promodescuentos.com/ofertas/aomei-el-giveaway-de-este-desarrollados-con-software-en-versiones-pro-gratis-partition-assistant-pro-anyviewer-solo-y-mas-1218802"
+    },
+    {
+     "site": "Dealabs",
+     "points": 79,
+     "unite": "degres",
+     "avis": 10,
+     "lien": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230"
+    }
+   ],
+   "plus": [
+    "Vue dans 2 pays",
+    "Vendeur connu",
+    "Rien à payer"
+   ],
+   "moins": [
+    "Prix normal non indiqué"
+   ],
+   "score": 70,
+   "controles": {
+    "active": true,
+    "pays": true,
+    "votes": false,
+    "vendeur": true,
+    "prix": false,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [],
+   "savoir": [],
+   "traduit": false,
+   "force": 88,
+   "sorte": "appli",
+   "lieu": ""
+  },
+  {
    "id": "Cheapies:58188",
    "ids": [
     "Cheapies:58188",
@@ -1140,13 +1137,7 @@
    "fini": false,
    "avis": [
     {
-     "texte": "Application très riche, un must pour ceux qui aiment courir et changer de routine",
-     "qui": "App Store, 5/5",
-     "date": "2026-12-25",
-     "vo": ""
-    },
-    {
-     "texte": "C'est vraiment cool - beau travail. J'aurais hâte de voir une version Android.",
+     "texte": "C'est vraiment cool - beau travail. J'aimerais bien voir une version Android.",
      "qui": "OzBargain",
      "date": "2026-12-08",
      "vo": "This is really cool - nice work. Would be keen to see an Android version."
@@ -1160,16 +1151,8 @@
    ],
    "app": {
     "note": 4.9,
-    "notes": 14,
-    "avis": [
-     {
-      "texte": "Application très riche, un must pour ceux qui aiment courir et changer de routine",
-      "qui": "App Store, 5/5",
-      "date": "2026-12-25",
-      "lang": "fr",
-      "points": 5
-     }
-    ],
+    "notes": 15,
+    "avis": [],
     "lien": "https://apps.apple.com/fr/app/three-routes-parcours-course/id6823810305",
     "le": "2026-12-31"
    },
@@ -1223,80 +1206,6 @@
    "lieu": ""
   },
   {
-   "id": "Dealabs:3480230",
-   "ids": [
-    "Dealabs:3480230",
-    "Promodescuentos:1218802"
-   ],
-   "genre": "appli",
-   "titre": "Logiciels AOMEI offerts",
-   "court": "Logiciels AOMEI offerts",
-   "sous": "Logiciel Windows",
-   "resume": "AOMEI nous encore des softwares pour Noël 2026. Divers logiciels utilitaires en version Pro offerts pour ces Fêtes de fin d'année.",
-   "prix": 0,
-   "normal": null,
-   "environ": false,
-   "pays": [
-    "France",
-    "Mexique"
-   ],
-   "lien": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
-   "direct": "https://www.dealabs.com/visit/threadmain/3480230",
-   "page": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
-   "pages": [
-    "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230",
-    "https://www.promodescuentos.com/ofertas/aomei-el-giveaway-de-este-desarrollados-con-software-en-versiones-pro-gratis-partition-assistant-pro-anyviewer-solo-y-mas-1218802"
-   ],
-   "vendeur": "AOMEI",
-   "trouve": "2026-12-28",
-   "vu": "2026-12-31",
-   "fin": "2027-01-06",
-   "fini": false,
-   "avis": [],
-   "app": null,
-   "votes": [
-    {
-     "site": "Promodescuentos",
-     "points": 633,
-     "unite": "degres",
-     "avis": 28,
-     "lien": "https://www.promodescuentos.com/ofertas/aomei-el-giveaway-de-este-desarrollados-con-software-en-versiones-pro-gratis-partition-assistant-pro-anyviewer-solo-y-mas-1218802"
-    },
-    {
-     "site": "Dealabs",
-     "points": 79,
-     "unite": "degres",
-     "avis": 10,
-     "lien": "https://www.dealabs.com/bons-plans/selection-de-logiciels-aomei-2026-offerts-sur-pc-dematerialises-aomeitechcom-3480230"
-    }
-   ],
-   "plus": [
-    "Vue dans 2 pays",
-    "Vendeur connu",
-    "Rien à payer"
-   ],
-   "moins": [
-    "Prix normal non indiqué"
-   ],
-   "score": 70,
-   "controles": {
-    "active": true,
-    "pays": true,
-    "votes": false,
-    "vendeur": true,
-    "prix": false,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [],
-   "savoir": [],
-   "traduit": false,
-   "force": 87,
-   "sorte": "appli",
-   "lieu": ""
-  },
-  {
    "id": "Cheapies:58448",
    "ids": [
     "Cheapies:58448",
@@ -1328,22 +1237,29 @@
    "vu": "2026-12-31",
    "fin": "2027-01-09",
    "fini": false,
-   "avis": [],
+   "avis": [
+    {
+     "texte": "Plus de slop vibecoded que je pourrais reproduire dans une seule invite",
+     "qui": "OzBargain",
+     "date": "2026-12-31",
+     "vo": "More vibecoded slop I could reproduce in a single prompt"
+    }
+   ],
    "app": null,
    "votes": [
+    {
+     "site": "OzBargain",
+     "points": 48,
+     "unite": "votes",
+     "avis": 34,
+     "lien": "https://www.ozbargain.com.au/node/991154"
+    },
     {
      "site": "Pepper.pl",
      "points": 734,
      "unite": "degres",
      "avis": 20,
      "lien": "https://www.pepper.pl/promocje/clippro-video-photo-editor-android-google-play-1414719"
-    },
-    {
-     "site": "OzBargain",
-     "points": 36,
-     "unite": "votes",
-     "avis": 15,
-     "lien": "https://www.ozbargain.com.au/node/991154"
     }
    ],
    "plus": [
@@ -1558,7 +1474,7 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 61,
+   "force": 60,
    "sorte": "tech",
    "lieu": ""
   },
@@ -1691,10 +1607,10 @@
   }
  ],
  "bourse": {
-  "nom": "CMG CLEANTECH",
-  "cours": 0.179,
-  "variation": 19.33,
-  "lien": "https://www.boursorama.com/cours/1rPMLCMG/",
+  "nom": "ETHERO",
+  "cours": 0.3635,
+  "variation": 11.33,
+  "lien": "https://www.boursorama.com/cours/1rPALENT/",
   "le": "2026-12-31"
  }
 }
