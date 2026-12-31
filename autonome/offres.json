@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T16:34:46Z",
+ "at": "2026-12-31T22:44:27Z",
  "sites": [
   "AppSales",
   "Cheapies",
@@ -28,42 +28,42 @@
   {
    "nom": "Dealabs",
    "pays": "France",
-   "lues": 326
+   "lues": 316
   },
   {
    "nom": "Mydealz",
    "pays": "Allemagne",
-   "lues": 279
+   "lues": 277
   },
   {
    "nom": "HotUKDeals",
    "pays": "Royaume-Uni",
-   "lues": 264
+   "lues": 268
   },
   {
    "nom": "Chollometro",
    "pays": "Espagne",
-   "lues": 299
+   "lues": 298
   },
   {
    "nom": "Promodescuentos",
    "pays": "Mexique",
-   "lues": 161
+   "lues": 160
   },
   {
    "nom": "Preisjäger",
    "pays": "Autriche",
-   "lues": 84
+   "lues": 82
   },
   {
    "nom": "Pepper.pl",
    "pays": "Pologne",
-   "lues": 241
+   "lues": 239
   },
   {
    "nom": "Pepper.com",
    "pays": "Pays-Bas",
-   "lues": 114
+   "lues": 113
   },
   {
    "nom": "Voyages Pirates",
@@ -73,7 +73,7 @@
   {
    "nom": "OzBargain",
    "pays": "Australie",
-   "lues": 80
+   "lues": 82
   },
   {
    "nom": "Cheapies",
@@ -88,12 +88,12 @@
   {
    "nom": "Slickdeals",
    "pays": "États-Unis",
-   "lues": 44
+   "lues": 43
   },
   {
    "nom": "RedFlagDeals",
    "pays": "Canada",
-   "lues": 14
+   "lues": 15
   },
   {
    "nom": "Fly4free",
@@ -123,7 +123,7 @@
   {
    "nom": "Giveaway of the Day",
    "pays": "Monde",
-   "lues": 1
+   "lues": 0
   },
   {
    "nom": "SharewareOnSale",
@@ -136,7 +136,7 @@
    "lues": 20
   }
  ],
- "lues": 2236,
+ "lues": 2222,
  "pepite": null,
  "pepite_le": null,
  "connues": {
@@ -201,11 +201,12 @@
   "Pepper.pl:1411953": "2026-12-31",
   "Dealabs:3488298": "2026-12-31",
   "Dealabs:3494250": "2026-12-31",
-  "Dealabs:3494397": "2026-12-30",
+  "Dealabs:3494397": "2026-12-31",
   "Dealabs:3495073": "2026-12-31",
   "Cheapies:58448": "2026-12-31",
   "OzBargain:991154": "2026-12-31",
-  "Pepper.pl:1414719": "2026-12-31"
+  "Pepper.pl:1414719": "2026-12-31",
+  "PartirOù:10391637": "2026-12-31"
  },
  "offres": [
   {
@@ -256,9 +257,9 @@
      "vo": ""
     },
     {
-     "texte": "Je ne comprend pas pourquoi certaines musiques sont disponibles pendant une durée limité alors que l’album vient de sortir.",
+     "texte": "Je préfère quitter appel Music En format familial même les enfants son obligé d ouvrir un compte appel, abuser On va se rediriger vers la concurrence qui vous oblige pas",
      "qui": "App Store, 1/5",
-     "date": "2026-12-11",
+     "date": "2026-12-26",
      "vo": ""
     },
     {
@@ -280,9 +281,9 @@
       "points": 4
      },
      {
-      "texte": "Je ne comprend pas pourquoi certaines musiques sont disponibles pendant une durée limité alors que l’album vient de sortir. Il est inscrit \"Cet élément est actuellement indisponible dans votre pays ou région.\" Alors que j’habite sur Paris. Si on pouvait m’apporter une réponse ça serait cool merci :)",
+      "texte": "Je préfère quitter appel Music En format familial même les enfants son obligé d ouvrir un compte appel, abuser On va se rediriger vers la concurrence qui vous oblige pas",
       "qui": "App Store, 1/5",
-      "date": "2026-12-11",
+      "date": "2026-12-26",
       "lang": "fr",
       "points": 1
      }
@@ -338,7 +339,7 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 214,
+   "force": 213,
    "sorte": "abo",
    "lieu": ""
   },
@@ -380,7 +381,7 @@
    "votes": [
     {
      "site": "Promodescuentos",
-     "points": 3511,
+     "points": 3513,
      "unite": "degres",
      "avis": 251,
      "lien": "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766"
@@ -394,7 +395,7 @@
     },
     {
      "site": "HotUKDeals",
-     "points": 3407,
+     "points": 3412,
      "unite": "degres",
      "avis": 128,
      "lien": "https://www.hotukdeals.com/deals/chromebook-perks-12-months-of-google-ai-pro-geforce-now-youtube-premium-more-new-or-existing-customer-5057155"
@@ -480,7 +481,7 @@
    ],
    "app": {
     "note": 4.7,
-    "notes": 88352,
+    "notes": 88312,
     "avis": [
      {
       "texte": "Apple TV et mon premier est officiellement l’application divertissement,de vidéos série et films que j’achète de + de 10 ans je suis en accord avec les conditions de politique, d’utilisation avec Apple et c’est garantie bah oui merci Apple j’espère qu’il n’y aura pas de mauvais surprises plus tard.",
@@ -503,14 +504,14 @@
    "votes": [
     {
      "site": "Mydealz",
-     "points": 9055,
+     "points": 9056,
      "unite": "degres",
      "avis": 572,
      "lien": "https://www.mydealz.de/deals/apple-tv-plus-3-monate-kostenlos-fur-fire-tv-sticks-neukunden-2897026"
     },
     {
      "site": "Chollometro",
-     "points": 8821,
+     "points": 8845,
      "unite": "degres",
      "avis": 202,
      "lien": "https://www.chollometro.com/ofertas/3-meses-gratis-de-apple-tv-propietarios-dispositivos-2120627"
@@ -598,7 +599,7 @@
    "votes": [
     {
      "site": "Mydealz",
-     "points": 2278,
+     "points": 2284,
      "unite": "degres",
      "avis": 105,
      "lien": "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467"
@@ -644,7 +645,7 @@
     "L'application est disponible en allemand, sans publicité et ne nécessite pas son propre compte utilisateur."
    ],
    "traduit": true,
-   "force": 144,
+   "force": 142,
    "sorte": "appli",
    "lieu": ""
   },
@@ -751,9 +752,9 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 3950,
+     "points": 3962,
      "unite": "degres",
-     "avis": 105,
+     "avis": 106,
      "lien": "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416"
     }
    ],
@@ -827,15 +828,15 @@
      "vo": ""
     },
     {
-     "texte": "Depuis la dernière mise à jour, les lectures se coupent subitement que ce soit enregistrée ou non la lecture s’arrête.",
+     "texte": "L’app est tellement lente sur iPhone 16 Pro, les téléchargements sont indisponible si on ne charge pas la page pendant qu’on a de la connexion… C’est la honte et ce…",
      "qui": "App Store, 1/5",
-     "date": "2026-12-29",
+     "date": "2026-12-30",
      "vo": ""
     }
    ],
    "app": {
     "note": 4.7,
-    "notes": 535818,
+    "notes": 535872,
     "avis": [
      {
       "texte": "Maintenant, j’utilise deezer dans la vie de tout les jours, en voiture pendant les longs trajets, en prenant ma douche le soir pour m’endormir et plein d’autre moments encore. avec le mode « flow » deezer me permet de découvrir plein de nouvelles musiques ! Et le top du top c’est qu’on peut enregistrer ces playlist en avance pour les moments sans connexion.",
@@ -845,9 +846,9 @@
       "points": 5
      },
      {
-      "texte": "Depuis la dernière mise à jour, les lectures se coupent subitement que ce soit enregistrée ou non la lecture s’arrête. J’ai beau regarder dans les paramètres je ne trouve rien de nouveau qui ressemblerai à une nouvelle fonction … Pouvez vous remédier à cela svp",
+      "texte": "L’app est tellement lente sur iPhone 16 Pro, les téléchargements sont indisponible si on ne charge pas la page pendant qu’on a de la connexion… C’est la honte et ce depuis plusieurs années déjà",
       "qui": "App Store, 1/5",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "lang": "fr",
       "points": 1
      }
@@ -903,7 +904,7 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 124,
+   "force": 123,
    "sorte": "abo",
    "lieu": ""
   },
@@ -1004,9 +1005,9 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 1312,
+     "points": 1317,
      "unite": "degres",
-     "avis": 18,
+     "avis": 21,
      "lien": "https://www.dealabs.com/bons-plans/vol-direct-ar-paris-orly-ory-saint-denis-la-reunion-run-du-3-au-21-mars-2027-cabine-12-kg-et-repas-inclus-corsair-3495073"
     }
    ],
@@ -1032,7 +1033,7 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 114,
+   "force": 113,
    "sorte": "vol",
    "lieu": ""
   },
@@ -1068,7 +1069,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 866,
+     "points": 865,
      "unite": "degres",
      "avis": 20,
      "lien": "https://www.dealabs.com/bons-plans/sejour-palma-de-majorque-vol-compris-paris-ory-majorque-pmi-4-j-et-3-nuits-pour-2-personnes-du-28-au-31-mars-3494250"
@@ -1096,7 +1097,7 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 95,
+   "force": 94,
    "sorte": "sejour",
    "lieu": "palma"
   },
@@ -1150,17 +1151,17 @@
    ],
    "plus": [
     "Vue dans 2 pays",
-    "Très bien notée sur Promodescuentos",
-    "Vendeur connu"
+    "Vendeur connu",
+    "Rien à payer"
    ],
    "moins": [
     "Prix normal non indiqué"
    ],
-   "score": 90,
+   "score": 70,
    "controles": {
     "active": true,
     "pays": true,
-    "votes": true,
+    "votes": false,
     "vendeur": true,
     "prix": false,
     "lien": true
@@ -1218,7 +1219,7 @@
    "votes": [
     {
      "site": "OzBargain",
-     "points": 55,
+     "points": 57,
      "unite": "votes",
      "avis": 36,
      "lien": "https://www.ozbargain.com.au/node/991154"
@@ -1253,7 +1254,7 @@
    "conditions": [],
    "savoir": [],
    "traduit": true,
-   "force": 86,
+   "force": 87,
    "sorte": "appli",
    "lieu": ""
   },
@@ -1289,7 +1290,7 @@
    "votes": [
     {
      "site": "HotUKDeals",
-     "points": 597,
+     "points": 601,
      "unite": "degres",
      "avis": 18,
      "lien": "https://www.hotukdeals.com/deals/free-12-months-google-ai-plus-gemini-subscription-400gb-cloud-storage-for-students-5071121"
@@ -1372,7 +1373,7 @@
    ],
    "app": {
     "note": 4.4,
-    "notes": 4404,
+    "notes": 4403,
     "avis": [
      {
       "texte": "J’utilise le produit depuis des années sur PC mobile et Mac avec une licence à vie, depuis plus de pub popup spam ou autre qui pullulent sur le web, très rare que je laisse un avis mais là vous pouvez foncer, même la version gratuite fait le job au niveau des publicités. Merci je valide à 100%",
