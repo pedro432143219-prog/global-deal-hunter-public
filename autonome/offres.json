@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T22:44:27Z",
+ "at": "2027-01-01T13:00:10Z",
  "sites": [
   "AppSales",
   "Cheapies",
@@ -17,6 +17,7 @@
   "Promodescuentos",
   "RedFlagDeals",
   "Secret Flying",
+  "SharewareOnSale",
   "Slickdeals",
   "Techno360",
   "Travel-Dealz",
@@ -28,57 +29,57 @@
   {
    "nom": "Dealabs",
    "pays": "France",
-   "lues": 316
+   "lues": 317
   },
   {
    "nom": "Mydealz",
    "pays": "Allemagne",
-   "lues": 277
+   "lues": 270
   },
   {
    "nom": "HotUKDeals",
    "pays": "Royaume-Uni",
-   "lues": 268
+   "lues": 261
   },
   {
    "nom": "Chollometro",
    "pays": "Espagne",
-   "lues": 298
+   "lues": 296
   },
   {
    "nom": "Promodescuentos",
    "pays": "Mexique",
-   "lues": 160
+   "lues": 155
   },
   {
    "nom": "Preisjäger",
    "pays": "Autriche",
-   "lues": 82
+   "lues": 75
   },
   {
    "nom": "Pepper.pl",
    "pays": "Pologne",
-   "lues": 239
+   "lues": 240
   },
   {
    "nom": "Pepper.com",
    "pays": "Pays-Bas",
-   "lues": 113
+   "lues": 108
   },
   {
    "nom": "Voyages Pirates",
    "pays": "France",
-   "lues": 31
+   "lues": 25
   },
   {
    "nom": "OzBargain",
    "pays": "Australie",
-   "lues": 82
+   "lues": 87
   },
   {
    "nom": "Cheapies",
    "pays": "Nouvelle-Zélande",
-   "lues": 41
+   "lues": 40
   },
   {
    "nom": "PartirOù",
@@ -88,7 +89,7 @@
   {
    "nom": "Slickdeals",
    "pays": "États-Unis",
-   "lues": 43
+   "lues": 45
   },
   {
    "nom": "RedFlagDeals",
@@ -123,12 +124,12 @@
   {
    "nom": "Giveaway of the Day",
    "pays": "Monde",
-   "lues": 0
+   "lues": 1
   },
   {
    "nom": "SharewareOnSale",
    "pays": "Monde",
-   "lues": 0
+   "lues": 1
   },
   {
    "nom": "AppSales",
@@ -136,21 +137,21 @@
    "lues": 20
   }
  ],
- "lues": 2222,
+ "lues": 2193,
  "pepite": null,
  "pepite_le": null,
  "connues": {
   "Chollometro:2121522": "2026-12-29",
-  "Promodescuentos:1219766": "2026-12-31",
-  "Chollometro:2108102": "2026-12-31",
-  "Dealabs:3481300": "2026-12-31",
-  "OzBargain:988204": "2026-12-31",
-  "Promodescuentos:1217272": "2026-12-31",
-  "Chollometro:2120627": "2026-12-31",
+  "Promodescuentos:1219766": "2027-01-01",
+  "Chollometro:2108102": "2027-01-01",
+  "Dealabs:3481300": "2027-01-01",
+  "OzBargain:988204": "2027-01-01",
+  "Promodescuentos:1217272": "2027-01-01",
+  "Chollometro:2120627": "2027-01-01",
   "Promodescuentos:1219620": "2026-12-31",
-  "Dealabs:3483283": "2026-12-31",
-  "Mydealz:2898467": "2026-12-31",
-  "Promodescuentos:1220506": "2026-12-31",
+  "Dealabs:3483283": "2027-01-01",
+  "Mydealz:2898467": "2027-01-01",
+  "Promodescuentos:1220506": "2027-01-01",
   "Mydealz:2898191": "2026-12-31",
   "Fly4free:flights-from-europe-to-bangkok-e538": "2026-12-26",
   "Fly4free:flights-from-vienna-to-bangkok-e478": "2026-12-26",
@@ -160,53 +161,53 @@
   "Secret Flying:madrid-spain-to-the-seychelles-for-only-e471-roundtrip": "2026-12-26",
   "TravelFree:flights-from-madrid-to-seychelles": "2026-12-26",
   "TravelFree:royal-jordanian-bangkok": "2026-12-26",
-  "HotUKDeals:5059490": "2026-12-31",
-  "HotUKDeals:5057155": "2026-12-31",
-  "Mydealz:2897026": "2026-12-31",
+  "HotUKDeals:5059490": "2027-01-01",
+  "HotUKDeals:5057155": "2027-01-01",
+  "Mydealz:2897026": "2027-01-01",
   "Dealabs:3484588": "2026-12-26",
-  "Dealabs:3481618": "2026-12-31",
+  "Dealabs:3481618": "2027-01-01",
   "Dealabs:3476164": "2026-12-29",
   "Dealabs:3490509": "2026-12-30",
-  "Dealabs:3480230": "2026-12-31",
-  "Promodescuentos:1218802": "2026-12-31",
+  "Dealabs:3480230": "2027-01-01",
+  "Promodescuentos:1218802": "2027-01-01",
   "Dealabs:3490083": "2026-12-30",
-  "HotUKDeals:5071121": "2026-12-31",
-  "Pepper.pl:1418583": "2026-12-31",
-  "Pepper.pl:1409600": "2026-12-31",
+  "HotUKDeals:5071121": "2027-01-01",
+  "Pepper.pl:1418583": "2027-01-01",
+  "Pepper.pl:1409600": "2027-01-01",
   "HotUKDeals:5051594": "2026-12-29",
   "Mydealz:2887360": "2026-12-30",
   "Pepper.com:430255": "2026-12-30",
   "Pepper.pl:1404473": "2026-12-29",
-  "Preisjäger:374641": "2026-12-31",
-  "Pepper.pl:1418831": "2026-12-31",
+  "Preisjäger:374641": "2027-01-01",
+  "Pepper.pl:1418831": "2027-01-01",
   "PartirOù:10388930": "2026-12-31",
   "Chollometro:2096049": "2026-12-29",
   "HotUKDeals:5055306": "2026-12-29",
   "Pepper.com:430780": "2026-12-29",
   "Pepper.pl:1404337": "2026-12-29",
-  "Chollometro:2100709": "2026-12-31",
-  "Dealabs:3477254": "2026-12-31",
-  "HotUKDeals:5055436": "2026-12-31",
+  "Chollometro:2100709": "2027-01-01",
+  "Dealabs:3477254": "2027-01-01",
+  "HotUKDeals:5055436": "2027-01-01",
   "Dealabs:3492789": "2026-12-26",
   "Fly4free:flights-from-brussels-munich-to-cancun-e486": "2026-12-27",
   "Secret Flying:brussels-belgium-cancun-mexico-e349-roundtrip": "2026-12-27",
   "TravelFree:flights-from-brussels-to-cancun-mexico": "2026-12-27",
   "Secret Flying:error-fare-saskatoon-canada-to-copenhagen-denmark-178-cad-roundtrip": "2026-12-28",
-  "Dealabs:3493416": "2026-12-31",
-  "Dealabs:3491705": "2026-12-31",
-  "Dealabs:3493508": "2026-12-31",
+  "Dealabs:3493416": "2027-01-01",
+  "Dealabs:3491705": "2027-01-01",
+  "Dealabs:3493508": "2027-01-01",
   "Cheapies:58188": "2026-12-31",
   "Chollometro:2123242": "2026-12-31",
   "OzBargain:987877": "2026-12-31",
   "Pepper.pl:1411953": "2026-12-31",
-  "Dealabs:3488298": "2026-12-31",
-  "Dealabs:3494250": "2026-12-31",
-  "Dealabs:3494397": "2026-12-31",
-  "Dealabs:3495073": "2026-12-31",
-  "Cheapies:58448": "2026-12-31",
-  "OzBargain:991154": "2026-12-31",
-  "Pepper.pl:1414719": "2026-12-31",
-  "PartirOù:10391637": "2026-12-31"
+  "Dealabs:3488298": "2027-01-01",
+  "Dealabs:3494250": "2027-01-01",
+  "Dealabs:3494397": "2027-01-01",
+  "Dealabs:3495073": "2027-01-01",
+  "Cheapies:58448": "2027-01-01",
+  "OzBargain:991154": "2027-01-01",
+  "Pepper.pl:1414719": "2027-01-01",
+  "PartirOù:10391637": "2027-01-01"
  },
  "offres": [
   {
@@ -246,7 +247,7 @@
    ],
    "vendeur": "Apple Music",
    "trouve": "2026-12-26",
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "fin": "2027-01-06",
    "fini": false,
    "avis": [
@@ -289,7 +290,7 @@
      }
     ],
     "lien": "https://apps.apple.com/fr/app/apple-music/id1108187390",
-    "le": "2026-12-31"
+    "le": "2027-01-01"
    },
    "votes": [
     {
@@ -339,7 +340,7 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 213,
+   "force": 214,
    "sorte": "abo",
    "lieu": ""
   },
@@ -373,7 +374,7 @@
    ],
    "vendeur": "Google Store",
    "trouve": "2026-12-26",
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "fin": "2027-01-31",
    "fini": false,
    "avis": [],
@@ -381,16 +382,16 @@
    "votes": [
     {
      "site": "Promodescuentos",
-     "points": 3513,
+     "points": 3518,
      "unite": "degres",
-     "avis": 251,
+     "avis": 255,
      "lien": "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766"
     },
     {
      "site": "Pepper.pl",
      "points": 2400,
      "unite": "degres",
-     "avis": 182,
+     "avis": 183,
      "lien": "https://www.pepper.pl/promocje/specjalne-bonusy-tylko-na-chromebookach-google-ai-pro-za-darmo-na-12-miesiecy-gemini-1409600"
     },
     {
@@ -462,56 +463,28 @@
    ],
    "vendeur": "Amazon",
    "trouve": "2026-12-26",
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "fin": "2027-01-25",
    "fini": false,
-   "avis": [
-    {
-     "texte": "Apple TV et mon premier est officiellement l’application divertissement,de vidéos série et films que j’achète de + de 10 ans je suis en accord avec les conditions de…",
-     "qui": "App Store, 5/5",
-     "date": "2026-11-28",
-     "vo": ""
-    },
-    {
-     "texte": "Bonjours alors en faite je voulais voir si il avait pas le nouveau Hunger Games la balade du serpent et de l’oiseau chanteur et bah spolieur il y est mais sur M6Tv mdr…",
-     "qui": "App Store, 1/5",
-     "date": "2026-11-18",
-     "vo": ""
-    }
-   ],
+   "avis": [],
    "app": {
     "note": 4.7,
-    "notes": 88312,
-    "avis": [
-     {
-      "texte": "Apple TV et mon premier est officiellement l’application divertissement,de vidéos série et films que j’achète de + de 10 ans je suis en accord avec les conditions de politique, d’utilisation avec Apple et c’est garantie bah oui merci Apple j’espère qu’il n’y aura pas de mauvais surprises plus tard.",
-      "qui": "App Store, 5/5",
-      "date": "2026-11-28",
-      "lang": "fr",
-      "points": 5
-     },
-     {
-      "texte": "Bonjours alors en faite je voulais voir si il avait pas le nouveau Hunger Games la balade du serpent et de l’oiseau chanteur et bah spolieur il y est mais sur M6Tv mdr bah si vous l’avez pas le mettez pas je sais pas et aussi que tout les filme un peu bien bah MDR ils sont payant et en plus de sa c cher",
-      "qui": "App Store, 1/5",
-      "date": "2026-11-18",
-      "lang": "fr",
-      "points": 1
-     }
-    ],
+    "notes": 88352,
+    "avis": [],
     "lien": "https://apps.apple.com/fr/app/apple-tv/id1174078549",
-    "le": "2026-12-31"
+    "le": "2027-01-01"
    },
    "votes": [
     {
      "site": "Mydealz",
-     "points": 9056,
+     "points": 9070,
      "unite": "degres",
      "avis": 572,
      "lien": "https://www.mydealz.de/deals/apple-tv-plus-3-monate-kostenlos-fur-fire-tv-sticks-neukunden-2897026"
     },
     {
      "site": "Chollometro",
-     "points": 8845,
+     "points": 8854,
      "unite": "degres",
      "avis": 202,
      "lien": "https://www.chollometro.com/ofertas/3-meses-gratis-de-apple-tv-propietarios-dispositivos-2120627"
@@ -585,7 +558,7 @@
    ],
    "vendeur": "App Store",
    "trouve": "2026-12-26",
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "fin": "2027-01-02",
    "fini": false,
    "avis": [],
@@ -594,14 +567,14 @@
     "notes": 0,
     "avis": [],
     "lien": "https://apps.apple.com/fr/app/mindful-body-entra%C3%AEne-suis/id6760477510",
-    "le": "2026-12-31"
+    "le": "2027-01-01"
    },
    "votes": [
     {
      "site": "Mydealz",
-     "points": 2284,
+     "points": 2338,
      "unite": "degres",
-     "avis": 105,
+     "avis": 109,
      "lien": "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467"
     },
     {
@@ -645,7 +618,7 @@
     "L'application est disponible en allemand, sans publicité et ne nécessite pas son propre compte utilisateur."
    ],
    "traduit": true,
-   "force": 142,
+   "force": 146,
    "sorte": "appli",
    "lieu": ""
   },
@@ -673,7 +646,7 @@
    ],
    "vendeur": "Lidl",
    "trouve": "2026-12-26",
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "fin": "2027-03-10",
    "fini": false,
    "avis": [],
@@ -744,7 +717,7 @@
    ],
    "vendeur": "Ryanair",
    "trouve": "2026-12-27",
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -752,7 +725,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 3962,
+     "points": 3995,
      "unite": "degres",
      "avis": 106,
      "lien": "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416"
@@ -817,7 +790,7 @@
    ],
    "vendeur": "Deezer",
    "trouve": "2026-12-26",
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "fin": "",
    "fini": false,
    "avis": [
@@ -836,7 +809,7 @@
    ],
    "app": {
     "note": 4.7,
-    "notes": 535872,
+    "notes": 535818,
     "avis": [
      {
       "texte": "Maintenant, j’utilise deezer dans la vie de tout les jours, en voiture pendant les longs trajets, en prenant ma douche le soir pour m’endormir et plein d’autre moments encore. avec le mode « flow » deezer me permet de découvrir plein de nouvelles musiques ! Et le top du top c’est qu’on peut enregistrer ces playlist en avance pour les moments sans connexion.",
@@ -854,7 +827,7 @@
      }
     ],
     "lien": "https://apps.apple.com/fr/app/deezer-musique-podcast/id292738169",
-    "le": "2026-12-31"
+    "le": "2027-01-01"
    },
    "votes": [
     {
@@ -932,7 +905,7 @@
    ],
    "vendeur": "Carrefour",
    "trouve": "2026-12-29",
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -940,9 +913,9 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 3639,
+     "points": 3646,
      "unite": "degres",
-     "avis": 260,
+     "avis": 263,
      "lien": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705"
     }
    ],
@@ -997,7 +970,7 @@
    ],
    "vendeur": "Corsair",
    "trouve": "2026-12-30",
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -1005,7 +978,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 1317,
+     "points": 1322,
      "unite": "degres",
      "avis": 21,
      "lien": "https://www.dealabs.com/bons-plans/vol-direct-ar-paris-orly-ory-saint-denis-la-reunion-run-du-3-au-21-mars-2027-cabine-12-kg-et-repas-inclus-corsair-3495073"
@@ -1033,8 +1006,86 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 113,
+   "force": 114,
    "sorte": "vol",
+   "lieu": ""
+  },
+  {
+   "id": "Cheapies:58448",
+   "ids": [
+    "Cheapies:58448",
+    "OzBargain:991154",
+    "Pepper.pl:1414719",
+    "Techno360:atzuno-photo-cleaner-free-android"
+   ],
+   "genre": "appli",
+   "titre": "Squeeze Photo, offert à vie",
+   "court": "Squeeze Photo, offert à vie",
+   "sous": "Application iPhone, Android",
+   "resume": "Voir toutes les applications gratuites d'aujourd'hui, les jeux PC et les licences logicielles →. Effacez les photos en double, les photos floues et les grandes vidéos gratuitement ce week-end.",
+   "prix": 0,
+   "normal": 30.61,
+   "environ": true,
+   "pays": [
+    "Australie",
+    "Pologne"
+   ],
+   "lien": "https://play.google.com/store/apps/details?id=ie.caddora.refreshphotos",
+   "direct": "",
+   "page": "https://techno360.in/atzuno-photo-cleaner-free-android/",
+   "pages": [
+    "https://techno360.in/atzuno-photo-cleaner-free-android/",
+    "https://www.ozbargain.com.au/node/991154",
+    "https://www.cheapies.nz/node/58448",
+    "https://www.pepper.pl/promocje/clippro-video-photo-editor-android-google-play-1414719"
+   ],
+   "vendeur": "",
+   "trouve": "2026-12-30",
+   "vu": "2027-01-01",
+   "fin": "2027-01-09",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "OzBargain",
+     "points": 58,
+     "unite": "votes",
+     "avis": 41,
+     "lien": "https://www.ozbargain.com.au/node/991154"
+    },
+    {
+     "site": "Pepper.pl",
+     "points": 734,
+     "unite": "degres",
+     "avis": 20,
+     "lien": "https://www.pepper.pl/promocje/clippro-video-photo-editor-android-google-play-1414719"
+    }
+   ],
+   "plus": [
+    "Vue dans 2 pays",
+    "Vendeur connu",
+    "Rien à payer"
+   ],
+   "moins": [
+    "Aucun point négatif trouvé"
+   ],
+   "score": 80,
+   "controles": {
+    "active": true,
+    "pays": true,
+    "votes": false,
+    "vendeur": true,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [],
+   "savoir": [],
+   "traduit": true,
+   "force": 112,
+   "sorte": "appli",
    "lieu": ""
   },
   {
@@ -1061,7 +1112,7 @@
    ],
    "vendeur": "Lastminute",
    "trouve": "2026-12-30",
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -1097,7 +1148,7 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 94,
+   "force": 95,
    "sorte": "sejour",
    "lieu": "palma"
   },
@@ -1128,7 +1179,7 @@
    ],
    "vendeur": "AOMEI",
    "trouve": "2026-12-28",
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "fin": "2027-01-06",
    "fini": false,
    "avis": [],
@@ -1151,17 +1202,17 @@
    ],
    "plus": [
     "Vue dans 2 pays",
-    "Vendeur connu",
-    "Rien à payer"
+    "Très bien notée sur Promodescuentos",
+    "Vendeur connu"
    ],
    "moins": [
     "Prix normal non indiqué"
    ],
-   "score": 70,
+   "score": 90,
    "controles": {
     "active": true,
     "pays": true,
-    "votes": false,
+    "votes": true,
     "vendeur": true,
     "prix": false,
     "lien": true
@@ -1176,256 +1227,62 @@
    "lieu": ""
   },
   {
-   "id": "Cheapies:58448",
+   "id": "Giveaway:ht-work-focus-26-10-31",
    "ids": [
-    "Cheapies:58448",
-    "OzBargain:991154",
-    "Pepper.pl:1414719"
+    "Giveaway:ht-work-focus-26-10-31",
+    "Techno360:ht-work-focus-free-6-months-license-productivity-enhancing-app-windows"
    ],
    "genre": "appli",
-   "titre": "Squeeze Photo, offert à vie",
-   "court": "Squeeze Photo, offert à vie",
-   "sous": "Application iPhone, Android",
-   "resume": "Le déverrouillage à vie (un achat unique dans l'application) coûte normalement 49,99 A$ et est de 0 $ jusqu'à samedi matin, 9 janvier (juste prolongé d'une semaine).",
+   "titre": "HT Work Focus, 6 mois offerts",
+   "court": "HT Work Focus, 6 mois offerts",
+   "sous": "Logiciel Windows",
+   "resume": "Focus on work, get rid of distractions, block time-wasters, and maximize your own and your team's productivity with the simple and secure HT Work Focus app. The all in one software package has lots of options.",
    "prix": 0,
-   "normal": 30.61,
+   "normal": 45.29,
    "environ": true,
    "pays": [
-    "Australie",
-    "Pologne"
+    "Monde"
    ],
-   "lien": "https://apps.apple.com/au/app/id6761681524",
-   "direct": "https://apps.apple.com/au/app/id6761681524",
-   "page": "https://www.ozbargain.com.au/node/991154",
+   "lien": "https://fr.giveawayoftheday.com/ht-work-focus-26-10-31/",
+   "direct": "",
+   "page": "https://fr.giveawayoftheday.com/ht-work-focus-26-10-31/",
    "pages": [
-    "https://www.ozbargain.com.au/node/991154",
-    "https://www.cheapies.nz/node/58448",
-    "https://www.pepper.pl/promocje/clippro-video-photo-editor-android-google-play-1414719"
+    "https://fr.giveawayoftheday.com/ht-work-focus-26-10-31/",
+    "https://techno360.in/ht-work-focus-free-6-months-license-productivity-enhancing-app-windows/"
    ],
-   "vendeur": "apple.com",
-   "trouve": "2026-12-30",
-   "vu": "2026-12-31",
-   "fin": "2027-01-09",
-   "fini": false,
-   "avis": [
-    {
-     "texte": "Plus de slop vibecoded que je pourrais reproduire dans une seule invite",
-     "qui": "OzBargain",
-     "date": "2026-12-31",
-     "vo": "More vibecoded slop I could reproduce in a single prompt"
-    }
-   ],
-   "app": null,
-   "votes": [
-    {
-     "site": "OzBargain",
-     "points": 57,
-     "unite": "votes",
-     "avis": 36,
-     "lien": "https://www.ozbargain.com.au/node/991154"
-    },
-    {
-     "site": "Pepper.pl",
-     "points": 734,
-     "unite": "degres",
-     "avis": 20,
-     "lien": "https://www.pepper.pl/promocje/clippro-video-photo-editor-android-google-play-1414719"
-    }
-   ],
-   "plus": [
-    "Vue dans 2 pays",
-    "Vendeur connu",
-    "Rien à payer"
-   ],
-   "moins": [
-    "Aucun point négatif trouvé"
-   ],
-   "score": 80,
-   "controles": {
-    "active": true,
-    "pays": true,
-    "votes": false,
-    "vendeur": true,
-    "prix": true,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [],
-   "savoir": [],
-   "traduit": true,
-   "force": 87,
-   "sorte": "appli",
-   "lieu": ""
-  },
-  {
-   "id": "HotUKDeals:5071121",
-   "ids": [
-    "HotUKDeals:5071121"
-   ],
-   "genre": "ia",
-   "titre": "Google AI Plus, 1 an offert",
-   "court": "Google AI Plus, 1 an offert",
-   "sous": "Intelligence artificielle · Google One",
-   "resume": "Google offre aux étudiants éligibles 12 mois de Google AI Plus entièrement gratuits, coûtant normalement 4,49 £ par mois – une économie totale de 53,88 £!",
-   "prix": 0,
-   "normal": 64.68,
-   "environ": true,
-   "pays": [
-    "Royaume-Uni"
-   ],
-   "lien": "https://www.hotukdeals.com/deals/free-12-months-google-ai-plus-gemini-subscription-400gb-cloud-storage-for-students-5071121",
-   "direct": "https://www.hotukdeals.com/visit/threadmain/5071121",
-   "page": "https://www.hotukdeals.com/deals/free-12-months-google-ai-plus-gemini-subscription-400gb-cloud-storage-for-students-5071121",
-   "pages": [
-    "https://www.hotukdeals.com/deals/free-12-months-google-ai-plus-gemini-subscription-400gb-cloud-storage-for-students-5071121"
-   ],
-   "vendeur": "Google One",
-   "trouve": "2026-12-28",
-   "vu": "2026-12-31",
-   "fin": "2026-12-31",
+   "vendeur": "",
+   "trouve": "2027-01-01",
+   "vu": "2027-01-01",
+   "fin": "2027-01-01",
    "fini": false,
    "avis": [],
    "app": null,
-   "votes": [
-    {
-     "site": "HotUKDeals",
-     "points": 601,
-     "unite": "degres",
-     "avis": 18,
-     "lien": "https://www.hotukdeals.com/deals/free-12-months-google-ai-plus-gemini-subscription-400gb-cloud-storage-for-students-5071121"
-    }
-   ],
+   "votes": [],
    "plus": [
-    "Très bien notée sur HotUKDeals",
-    "Vendeur connu",
-    "Rien à payer"
+    "Vue sur 2 sites",
+    "Rien à payer",
+    "Fin connue : 1 janv."
    ],
    "moins": [
-    "Vue seulement : Royaume-Uni"
+    "Vendeur peu connu"
    ],
-   "score": 80,
+   "score": 65,
    "controles": {
     "active": true,
-    "pays": false,
-    "votes": true,
-    "vendeur": true,
-    "prix": true,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [
-    "Réservé aux étudiants",
-    "Peut-être réservé aux nouveaux clients",
-    "Carte bancaire à prévoir",
-    "Se renouvelle seul : pense à résilier"
-   ],
-   "savoir": [
-    "Doit être un étudiant admissible à l'enseignement supérieur.",
-    "Le statut d'étudiant doit être vérifié par SheerID."
-   ],
-   "traduit": true,
-   "force": 42,
-   "sorte": "ia",
-   "lieu": ""
-  },
-  {
-   "id": "Dealabs:3494397",
-   "ids": [
-    "Dealabs:3494397"
-   ],
-   "genre": "appli",
-   "titre": "Licence à vie AdGuard bloqueur de publicité",
-   "court": "Licence à vie AdGuard bloqueur…",
-   "sous": "Application iPhone, Android · Stacksocial · 5 appareils (Windows, macOS, Android, iOS)",
-   "resume": "Très belle offre sur StackSocial pour la licence à vie AdGuard bloqueur de publicité, valable sur 5 appareils, affichée à 18,70 € au lieu de 159,99 €, soit environ 88 % de remise, sans code promo à saisir et sans abonnement…",
-   "prix": 18.7,
-   "normal": 159.99,
-   "environ": false,
-   "pays": [
-    "France"
-   ],
-   "lien": "https://apps.apple.com/fr/app/adguard-ad-blocker-pour-safari/id1047223162",
-   "direct": "https://www.dealabs.com/visit/threadmain/3494397",
-   "page": "https://www.dealabs.com/bons-plans/licence-a-vie-adguard-bloqueur-de-publicite-5-appareils-windows-macos-android-ios-3494397",
-   "pages": [
-    "https://www.dealabs.com/bons-plans/licence-a-vie-adguard-bloqueur-de-publicite-5-appareils-windows-macos-android-ios-3494397"
-   ],
-   "vendeur": "Stacksocial",
-   "trouve": "2026-12-31",
-   "vu": "2026-12-31",
-   "fin": "",
-   "fini": false,
-   "avis": [
-    {
-     "texte": "J’utilise le produit depuis des années sur PC mobile et Mac avec une licence à vie, depuis plus de pub popup spam ou autre qui pullulent sur le web, très rare que je…",
-     "qui": "App Store, 5/5",
-     "date": "2026-11-16",
-     "vo": ""
-    },
-    {
-     "texte": "Fervent utilisateur de l’application depuis des années, il semblerait que les éditeurs d’applications aient pu passer à travers des filtres car depuis plusieurs jours…",
-     "qui": "App Store, 1/5",
-     "date": "2026-09-18",
-     "vo": ""
-    }
-   ],
-   "app": {
-    "note": 4.4,
-    "notes": 4403,
-    "avis": [
-     {
-      "texte": "J’utilise le produit depuis des années sur PC mobile et Mac avec une licence à vie, depuis plus de pub popup spam ou autre qui pullulent sur le web, très rare que je laisse un avis mais là vous pouvez foncer, même la version gratuite fait le job au niveau des publicités. Merci je valide à 100%",
-      "qui": "App Store, 5/5",
-      "date": "2026-11-16",
-      "lang": "fr",
-      "points": 5
-     },
-     {
-      "texte": "Fervent utilisateur de l’application depuis des années, il semblerait que les éditeurs d’applications aient pu passer à travers des filtres car depuis plusieurs jours c’est devenu un enfer, des pubs dans toutes les applications alors qu’avant je n’avais rien",
-      "qui": "App Store, 1/5",
-      "date": "2026-09-18",
-      "lang": "fr",
-      "points": 1
-     }
-    ],
-    "lien": "https://apps.apple.com/fr/app/adguard-ad-blocker-pour-safari/id1047223162",
-    "le": "2026-12-31"
-   },
-   "votes": [
-    {
-     "site": "Dealabs",
-     "points": 652,
-     "unite": "degres",
-     "avis": 109,
-     "lien": "https://www.dealabs.com/bons-plans/licence-a-vie-adguard-bloqueur-de-publicite-5-appareils-windows-macos-android-ios-3494397"
-    }
-   ],
-   "plus": [
-    "4,4/5 sur l'App Store"
-   ],
-   "moins": [
-    "Vendeur peu connu",
-    "Fin non annoncée"
-   ],
-   "score": 45,
-   "controles": {
-    "active": true,
-    "pays": false,
+    "pays": true,
     "votes": false,
     "vendeur": false,
     "prix": true,
     "lien": true
    },
-   "statut": "non_verifiee",
-   "risque": 3,
-   "conditions": [],
-   "savoir": [
-    "Le paiement est unique pour une utilisation à vie du plan, avec les mises à jour du logiciel incluses selon les conditions de l'offre, et la livraison se fait en version dématérialisée, donc sans…"
+   "statut": "confirmee",
+   "risque": 2,
+   "conditions": [
+    "À installer le jour même"
    ],
+   "savoir": [],
    "traduit": false,
-   "force": 78,
+   "force": 79,
    "sorte": "appli",
    "lieu": ""
   },
@@ -1453,7 +1310,7 @@
    ],
    "vendeur": "Orange",
    "trouve": "2026-12-29",
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -1514,7 +1371,7 @@
    ],
    "vendeur": "partirou.com",
    "trouve": "2026-12-31",
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -1548,50 +1405,50 @@
    "lieu": "corfou"
   },
   {
-   "id": "Dealabs:3481618",
+   "id": "HotUKDeals:5071121",
    "ids": [
-    "Dealabs:3481618"
+    "HotUKDeals:5071121"
    ],
-   "genre": "tech",
-   "titre": "Boitier Streaming Amazon Fire TV Stick 4K Nouvelle Génération",
-   "court": "Amazon Fire TV Stick 4K",
-   "sous": "High-tech · Streaming 4K Simple, Nouvelle Télécommande Fire TV, Alexa+",
-   "resume": "Donnez un nouveau souffle à votre TV : grâce à Fire TV Stick 4K, profitez d'un divertissement illimité, de plus de rapidité, de l'intelligence d'Alexa+, d'une nouvelle télécommande Fire TV et de la prise en charge du Wi-Fi 6…",
-   "prix": 29.99,
-   "normal": 59.79,
-   "environ": false,
+   "genre": "ia",
+   "titre": "Google AI Plus, 1 an offert",
+   "court": "Google AI Plus, 1 an offert",
+   "sous": "Intelligence artificielle · Google One",
+   "resume": "Google offre aux étudiants éligibles 12 mois de Google AI Plus entièrement gratuits, coûtant normalement 4,49 £ par mois – une économie totale de 53,88 £!",
+   "prix": 0,
+   "normal": 64.68,
+   "environ": true,
    "pays": [
-    "France"
+    "Royaume-Uni"
    ],
-   "lien": "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-4k-nouvelle-generation-streaming-4k-simple-nouvelle-telecommande-fire-tv-alexa-3481618",
-   "direct": "https://www.dealabs.com/visit/threadmain/3481618",
-   "page": "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-4k-nouvelle-generation-streaming-4k-simple-nouvelle-telecommande-fire-tv-alexa-3481618",
+   "lien": "https://www.hotukdeals.com/deals/free-12-months-google-ai-plus-gemini-subscription-400gb-cloud-storage-for-students-5071121",
+   "direct": "https://www.hotukdeals.com/visit/threadmain/5071121",
+   "page": "https://www.hotukdeals.com/deals/free-12-months-google-ai-plus-gemini-subscription-400gb-cloud-storage-for-students-5071121",
    "pages": [
-    "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-4k-nouvelle-generation-streaming-4k-simple-nouvelle-telecommande-fire-tv-alexa-3481618"
+    "https://www.hotukdeals.com/deals/free-12-months-google-ai-plus-gemini-subscription-400gb-cloud-storage-for-students-5071121"
    ],
-   "vendeur": "Amazon",
-   "trouve": "2026-12-26",
-   "vu": "2026-12-29",
-   "fin": "2026-12-29",
+   "vendeur": "Google One",
+   "trouve": "2026-12-28",
+   "vu": "2026-12-31",
+   "fin": "2026-12-31",
    "fini": true,
    "avis": [],
    "app": null,
    "votes": [
     {
-     "site": "Dealabs",
-     "points": 4195,
+     "site": "HotUKDeals",
+     "points": 601,
      "unite": "degres",
-     "avis": 388,
-     "lien": "https://www.dealabs.com/bons-plans/amazon-fire-tv-stick-4k-nouvelle-generation-streaming-4k-simple-nouvelle-telecommande-fire-tv-alexa-3481618"
+     "avis": 18,
+     "lien": "https://www.hotukdeals.com/deals/free-12-months-google-ai-plus-gemini-subscription-400gb-cloud-storage-for-students-5071121"
     }
    ],
    "plus": [
-    "Très bien notée sur Dealabs",
+    "Très bien notée sur HotUKDeals",
     "Vendeur connu",
-    "Fin connue : 29 déc."
+    "Rien à payer"
    ],
    "moins": [
-    "Aucun point négatif trouvé"
+    "Vue seulement : Royaume-Uni"
    ],
    "score": 80,
    "controles": {
@@ -1604,74 +1461,19 @@
    },
    "statut": "finie",
    "risque": 1,
-   "conditions": [],
-   "savoir": [],
-   "traduit": false,
-   "force": 122,
-   "sorte": "tech",
-   "lieu": ""
-  },
-  {
-   "id": "Dealabs:3493508",
-   "ids": [
-    "Dealabs:3493508"
+   "conditions": [
+    "Réservé aux étudiants",
+    "Peut-être réservé aux nouveaux clients",
+    "Carte bancaire à prévoir",
+    "Se renouvelle seul : pense à résilier"
    ],
-   "genre": "tech",
-   "titre": "Routeur Gaming MSI Radix AXE6600 WiFi 6E",
-   "court": "MSI Radix AXE6600 WiFi 6E",
-   "sous": "High-tech · Amazon · Tri-bande, RGB, jusqu'à 6600 Mbps, MU-MIMO, WAN/LAN 2.5G &…",
-   "resume": "Bon prix de retour pour ce Routeur Gaming MSI Radix AXE6600 WiFi 6E - Tri-bande, RGB, jusqu'à 6600 Mbps, MU-MIMO, WAN/LAN 2.5G & 4 x Ports LAN 1G.",
-   "prix": 79.99,
-   "normal": 157.93,
-   "environ": false,
-   "pays": [
-    "France"
+   "savoir": [
+    "Doit être un étudiant admissible à l'enseignement supérieur.",
+    "Le statut d'étudiant doit être vérifié par SheerID."
    ],
-   "lien": "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508",
-   "direct": "https://www.dealabs.com/visit/threadmain/3493508",
-   "page": "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508",
-   "pages": [
-    "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508"
-   ],
-   "vendeur": "Amazon",
-   "trouve": "2026-12-27",
-   "vu": "2026-12-28",
-   "fin": "2026-12-29",
-   "fini": true,
-   "avis": [],
-   "app": null,
-   "votes": [
-    {
-     "site": "Dealabs",
-     "points": 3230,
-     "unite": "degres",
-     "avis": 222,
-     "lien": "https://www.dealabs.com/bons-plans/routeur-gaming-msi-radix-axe6600-wifi-6e-tri-bande-rgb-jusqua-6600-mbps-mu-mimo-wanlan-25g-4-x-ports-lan-1g-3493508"
-    }
-   ],
-   "plus": [
-    "Très bien notée sur Dealabs",
-    "Vendeur connu"
-   ],
-   "moins": [
-    "Fin non annoncée"
-   ],
-   "score": 80,
-   "controles": {
-    "active": true,
-    "pays": false,
-    "votes": true,
-    "vendeur": true,
-    "prix": true,
-    "lien": true
-   },
-   "statut": "finie",
-   "risque": 1,
-   "conditions": [],
-   "savoir": [],
-   "traduit": false,
-   "force": 136,
-   "sorte": "tech",
+   "traduit": true,
+   "force": 42,
+   "sorte": "ia",
    "lieu": ""
   }
  ],
@@ -1680,6 +1482,6 @@
   "cours": 0.0996,
   "variation": 18.57,
   "lien": "https://www.boursorama.com/cours/1rPALDNE/",
-  "le": "2026-12-31"
+  "le": "2027-01-01"
  }
 }
