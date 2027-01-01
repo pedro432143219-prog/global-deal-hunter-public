@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T13:00:10Z",
+ "at": "2027-01-01T20:56:41Z",
  "sites": [
   "AppSales",
   "Cheapies",
@@ -29,12 +29,12 @@
   {
    "nom": "Dealabs",
    "pays": "France",
-   "lues": 317
+   "lues": 310
   },
   {
    "nom": "Mydealz",
    "pays": "Allemagne",
-   "lues": 270
+   "lues": 272
   },
   {
    "nom": "HotUKDeals",
@@ -49,22 +49,22 @@
   {
    "nom": "Promodescuentos",
    "pays": "Mexique",
-   "lues": 155
+   "lues": 158
   },
   {
    "nom": "Preisjäger",
    "pays": "Autriche",
-   "lues": 75
+   "lues": 76
   },
   {
    "nom": "Pepper.pl",
    "pays": "Pologne",
-   "lues": 240
+   "lues": 239
   },
   {
    "nom": "Pepper.com",
    "pays": "Pays-Bas",
-   "lues": 108
+   "lues": 109
   },
   {
    "nom": "Voyages Pirates",
@@ -74,22 +74,22 @@
   {
    "nom": "OzBargain",
    "pays": "Australie",
-   "lues": 87
+   "lues": 84
   },
   {
    "nom": "Cheapies",
    "pays": "Nouvelle-Zélande",
-   "lues": 40
+   "lues": 39
   },
   {
    "nom": "PartirOù",
    "pays": "France",
-   "lues": 99
+   "lues": 95
   },
   {
    "nom": "Slickdeals",
    "pays": "États-Unis",
-   "lues": 45
+   "lues": 44
   },
   {
    "nom": "RedFlagDeals",
@@ -137,9 +137,9 @@
    "lues": 20
   }
  ],
- "lues": 2193,
- "pepite": null,
- "pepite_le": null,
+ "lues": 2183,
+ "pepite": "Preisjäger:375074",
+ "pepite_le": "2027-01-01T20:56:41Z",
  "connues": {
   "Chollometro:2121522": "2026-12-29",
   "Promodescuentos:1219766": "2027-01-01",
@@ -207,7 +207,10 @@
   "Cheapies:58448": "2027-01-01",
   "OzBargain:991154": "2027-01-01",
   "Pepper.pl:1414719": "2027-01-01",
-  "PartirOù:10391637": "2027-01-01"
+  "PartirOù:10391637": "2027-01-01",
+  "Techno360:atzuno-photo-cleaner-free-android": "2027-01-01",
+  "Giveaway:ht-work-focus-26-10-31": "2027-01-01",
+  "Techno360:ht-work-focus-free-6-months-license-productivity-enhancing-app-windows": "2027-01-01"
  },
  "offres": [
   {
@@ -272,7 +275,7 @@
    ],
    "app": {
     "note": 4.8,
-    "notes": 206407,
+    "notes": 206661,
     "avis": [
      {
       "texte": "App relativement très bien conçue, un peu plus limitée niveau catalogue, et la fonction radio ne marche pas bien, par contre la qualité sonore est vraiment meilleure, je redécouvre des albums entiers",
@@ -389,9 +392,9 @@
     },
     {
      "site": "Pepper.pl",
-     "points": 2400,
+     "points": 2398,
      "unite": "degres",
-     "avis": 183,
+     "avis": 185,
      "lien": "https://www.pepper.pl/promocje/specjalne-bonusy-tylko-na-chromebookach-google-ai-pro-za-darmo-na-12-miesiecy-gemini-1409600"
     },
     {
@@ -466,25 +469,53 @@
    "vu": "2027-01-01",
    "fin": "2027-01-25",
    "fini": false,
-   "avis": [],
+   "avis": [
+    {
+     "texte": "Apple TV et mon premier est officiellement l’application divertissement,de vidéos série et films que j’achète de + de 10 ans je suis en accord avec les conditions de…",
+     "qui": "App Store, 5/5",
+     "date": "2026-11-28",
+     "vo": ""
+    },
+    {
+     "texte": "Trop relou, on paye et il n’y as pas de sous-titres. De plus j’ai voulu mettre en AirPlay ça n’a pas fonctionné , on a essayé pendant 1 heure.",
+     "qui": "App Store, 2/5",
+     "date": "2026-12-30",
+     "vo": ""
+    }
+   ],
    "app": {
     "note": 4.7,
-    "notes": 88352,
-    "avis": [],
+    "notes": 88344,
+    "avis": [
+     {
+      "texte": "Apple TV et mon premier est officiellement l’application divertissement,de vidéos série et films que j’achète de + de 10 ans je suis en accord avec les conditions de politique, d’utilisation avec Apple et c’est garantie bah oui merci Apple j’espère qu’il n’y aura pas de mauvais surprises plus tard.",
+      "qui": "App Store, 5/5",
+      "date": "2026-11-28",
+      "lang": "fr",
+      "points": 5
+     },
+     {
+      "texte": "Trop relou, on paye et il n’y as pas de sous-titres. De plus j’ai voulu mettre en AirPlay ça n’a pas fonctionné , on a essayé pendant 1 heure. Ensuite de notre box on a essayé de se connecter sur Apple TV et le film qu’on a acheté sur l’appli du téléphone n’est ensuite pas dispo en se connectant par la boxe !",
+      "qui": "App Store, 2/5",
+      "date": "2026-12-30",
+      "lang": "fr",
+      "points": 2
+     }
+    ],
     "lien": "https://apps.apple.com/fr/app/apple-tv/id1174078549",
     "le": "2027-01-01"
    },
    "votes": [
     {
      "site": "Mydealz",
-     "points": 9070,
+     "points": 9082,
      "unite": "degres",
-     "avis": 572,
+     "avis": 573,
      "lien": "https://www.mydealz.de/deals/apple-tv-plus-3-monate-kostenlos-fur-fire-tv-sticks-neukunden-2897026"
     },
     {
      "site": "Chollometro",
-     "points": 8854,
+     "points": 8861,
      "unite": "degres",
      "avis": 202,
      "lien": "https://www.chollometro.com/ofertas/3-meses-gratis-de-apple-tv-propietarios-dispositivos-2120627"
@@ -572,7 +603,7 @@
    "votes": [
     {
      "site": "Mydealz",
-     "points": 2338,
+     "points": 2376,
      "unite": "degres",
      "avis": 109,
      "lien": "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467"
@@ -618,7 +649,7 @@
     "L'application est disponible en allemand, sans publicité et ne nécessite pas son propre compte utilisateur."
    ],
    "traduit": true,
-   "force": 146,
+   "force": 144,
    "sorte": "appli",
    "lieu": ""
   },
@@ -725,7 +756,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 3995,
+     "points": 4024,
      "unite": "degres",
      "avis": 106,
      "lien": "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416"
@@ -761,127 +792,6 @@
    "lieu": ""
   },
   {
-   "id": "Chollometro:2100709",
-   "ids": [
-    "Chollometro:2100709",
-    "Dealabs:3477254",
-    "HotUKDeals:5055436"
-   ],
-   "genre": "abo",
-   "titre": "Deezer Premium, 3 mois offerts",
-   "court": "Deezer Premium, 3 mois offerts",
-   "sous": "Abonnement",
-   "resume": "Ces offres sont sans engagement : vous pouvez résilier votre abonnement à tout moment. Ces offres sont réservées aux utilisateurs n'ayant été abonnés à aucune autre offre Deezer, n'ayant jamais bénéficié d'une offre…",
-   "prix": 0,
-   "normal": 35.97,
-   "environ": false,
-   "pays": [
-    "France",
-    "Royaume-Uni",
-    "Espagne"
-   ],
-   "lien": "https://www.dealabs.com/bons-plans/nouveaux-clients-3-mois-de-deezer-premium-duo-ou-famille-offerts-sans-engagement-3477254",
-   "direct": "https://www.dealabs.com/visit/threadmain/3477254",
-   "page": "https://www.dealabs.com/bons-plans/nouveaux-clients-3-mois-de-deezer-premium-duo-ou-famille-offerts-sans-engagement-3477254",
-   "pages": [
-    "https://www.dealabs.com/bons-plans/nouveaux-clients-3-mois-de-deezer-premium-duo-ou-famille-offerts-sans-engagement-3477254",
-    "https://www.hotukdeals.com/deals/3-months-free-deezer-premium-5055436",
-    "https://www.chollometro.com/ofertas/3-meses-gratis-de-deezer-premium-duo-family-2100709"
-   ],
-   "vendeur": "Deezer",
-   "trouve": "2026-12-26",
-   "vu": "2027-01-01",
-   "fin": "",
-   "fini": false,
-   "avis": [
-    {
-     "texte": "Maintenant, j’utilise deezer dans la vie de tout les jours, en voiture pendant les longs trajets, en prenant ma douche le soir pour m’endormir et plein d’autre moments…",
-     "qui": "App Store, 5/5",
-     "date": "2026-12-29",
-     "vo": ""
-    },
-    {
-     "texte": "L’app est tellement lente sur iPhone 16 Pro, les téléchargements sont indisponible si on ne charge pas la page pendant qu’on a de la connexion… C’est la honte et ce…",
-     "qui": "App Store, 1/5",
-     "date": "2026-12-30",
-     "vo": ""
-    }
-   ],
-   "app": {
-    "note": 4.7,
-    "notes": 535818,
-    "avis": [
-     {
-      "texte": "Maintenant, j’utilise deezer dans la vie de tout les jours, en voiture pendant les longs trajets, en prenant ma douche le soir pour m’endormir et plein d’autre moments encore. avec le mode « flow » deezer me permet de découvrir plein de nouvelles musiques ! Et le top du top c’est qu’on peut enregistrer ces playlist en avance pour les moments sans connexion.",
-      "qui": "App Store, 5/5",
-      "date": "2026-12-29",
-      "lang": "fr",
-      "points": 5
-     },
-     {
-      "texte": "L’app est tellement lente sur iPhone 16 Pro, les téléchargements sont indisponible si on ne charge pas la page pendant qu’on a de la connexion… C’est la honte et ce depuis plusieurs années déjà",
-      "qui": "App Store, 1/5",
-      "date": "2026-12-30",
-      "lang": "fr",
-      "points": 1
-     }
-    ],
-    "lien": "https://apps.apple.com/fr/app/deezer-musique-podcast/id292738169",
-    "le": "2027-01-01"
-   },
-   "votes": [
-    {
-     "site": "HotUKDeals",
-     "points": 326,
-     "unite": "degres",
-     "avis": 20,
-     "lien": "https://www.hotukdeals.com/deals/3-months-free-deezer-premium-5055436"
-    },
-    {
-     "site": "Dealabs",
-     "points": 505,
-     "unite": "degres",
-     "avis": 17,
-     "lien": "https://www.dealabs.com/bons-plans/nouveaux-clients-3-mois-de-deezer-premium-duo-ou-famille-offerts-sans-engagement-3477254"
-    },
-    {
-     "site": "Chollometro",
-     "points": 715,
-     "unite": "degres",
-     "avis": 11,
-     "lien": "https://www.chollometro.com/ofertas/3-meses-gratis-de-deezer-premium-duo-family-2100709"
-    }
-   ],
-   "plus": [
-    "Vue dans 3 pays",
-    "4,7/5 sur l'App Store",
-    "Vendeur connu"
-   ],
-   "moins": [
-    "Fin non annoncée"
-   ],
-   "score": 80,
-   "controles": {
-    "active": true,
-    "pays": true,
-    "votes": false,
-    "vendeur": true,
-    "prix": true,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [
-    "Réservé aux nouveaux clients",
-    "Se renouvelle seul : pense à résilier"
-   ],
-   "savoir": [],
-   "traduit": false,
-   "force": 123,
-   "sorte": "abo",
-   "lieu": ""
-  },
-  {
    "id": "Dealabs:3491705",
    "ids": [
     "Dealabs:3491705"
@@ -913,7 +823,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 3646,
+     "points": 3648,
      "unite": "degres",
      "avis": 263,
      "lien": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705"
@@ -978,7 +888,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 1322,
+     "points": 1333,
      "unite": "degres",
      "avis": 21,
      "lien": "https://www.dealabs.com/bons-plans/vol-direct-ar-paris-orly-ory-saint-denis-la-reunion-run-du-3-au-21-mars-2027-cabine-12-kg-et-repas-inclus-corsair-3495073"
@@ -1051,7 +961,7 @@
      "site": "OzBargain",
      "points": 58,
      "unite": "votes",
-     "avis": 41,
+     "avis": 42,
      "lien": "https://www.ozbargain.com.au/node/991154"
     },
     {
@@ -1084,7 +994,7 @@
    "conditions": [],
    "savoir": [],
    "traduit": true,
-   "force": 112,
+   "force": 111,
    "sorte": "appli",
    "lieu": ""
   },
@@ -1120,7 +1030,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 865,
+     "points": 869,
      "unite": "degres",
      "avis": 20,
      "lien": "https://www.dealabs.com/bons-plans/sejour-palma-de-majorque-vol-compris-paris-ory-majorque-pmi-4-j-et-3-nuits-pour-2-personnes-du-28-au-31-mars-3494250"
@@ -1148,7 +1058,7 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 95,
+   "force": 94,
    "sorte": "sejour",
    "lieu": "palma"
   },
@@ -1230,12 +1140,13 @@
    "id": "Giveaway:ht-work-focus-26-10-31",
    "ids": [
     "Giveaway:ht-work-focus-26-10-31",
+    "Techno360:allavsoft-free-license-video-and-music-downloader-windows",
     "Techno360:ht-work-focus-free-6-months-license-productivity-enhancing-app-windows"
    ],
    "genre": "appli",
    "titre": "HT Work Focus, 6 mois offerts",
    "court": "HT Work Focus, 6 mois offerts",
-   "sous": "Logiciel Windows",
+   "sous": "Logiciel Mac, Windows",
    "resume": "Focus on work, get rid of distractions, block time-wasters, and maximize your own and your team's productivity with the simple and secure HT Work Focus app. The all in one software package has lots of options.",
    "prix": 0,
    "normal": 45.29,
@@ -1248,7 +1159,8 @@
    "page": "https://fr.giveawayoftheday.com/ht-work-focus-26-10-31/",
    "pages": [
     "https://fr.giveawayoftheday.com/ht-work-focus-26-10-31/",
-    "https://techno360.in/ht-work-focus-free-6-months-license-productivity-enhancing-app-windows/"
+    "https://techno360.in/ht-work-focus-free-6-months-license-productivity-enhancing-app-windows/",
+    "https://techno360.in/allavsoft-free-license-video-and-music-downloader-windows/"
    ],
    "vendeur": "",
    "trouve": "2027-01-01",
@@ -1284,6 +1196,72 @@
    "traduit": false,
    "force": 79,
    "sorte": "appli",
+   "lieu": ""
+  },
+  {
+   "id": "Preisjäger:375074",
+   "ids": [
+    "Preisjäger:375074"
+   ],
+   "genre": "abo",
+   "titre": "Apple TV moins cher sur l'Inde, 1 an",
+   "court": "Apple TV moins cher",
+   "sous": "Abonnement",
+   "resume": "Beaucoup connaissent déjà cette méthode ; je l'ai postée ici sous une forme similaire dans le passé. Pour d'autres, cependant, c'est nouveau.",
+   "prix": 11.0,
+   "normal": 119.88,
+   "environ": false,
+   "pays": [
+    "Autriche"
+   ],
+   "lien": "https://www.preisjaeger.at/deals/apple-tv-gunstiger-uber-indien-1-jahr-fur-ca-11eur-statt-11988eur-375074",
+   "direct": "https://www.preisjaeger.at/visit/threadmain/375074",
+   "page": "https://www.preisjaeger.at/deals/apple-tv-gunstiger-uber-indien-1-jahr-fur-ca-11eur-statt-11988eur-375074",
+   "pages": [
+    "https://www.preisjaeger.at/deals/apple-tv-gunstiger-uber-indien-1-jahr-fur-ca-11eur-statt-11988eur-375074"
+   ],
+   "vendeur": "Apple",
+   "trouve": "2027-01-01",
+   "vu": "2027-01-01",
+   "fin": "2027-12-30",
+   "fini": false,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Preisjäger",
+     "points": 590,
+     "unite": "degres",
+     "avis": 58,
+     "lien": "https://www.preisjaeger.at/deals/apple-tv-gunstiger-uber-indien-1-jahr-fur-ca-11eur-statt-11988eur-375074"
+    }
+   ],
+   "plus": [
+    "Très bien notée sur Preisjäger",
+    "Vendeur connu",
+    "Fin connue : 30 déc."
+   ],
+   "moins": [
+    "Vue seulement : Autriche"
+   ],
+   "score": 80,
+   "controles": {
+    "active": true,
+    "pays": false,
+    "votes": true,
+    "vendeur": true,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "confirmee",
+   "risque": 1,
+   "conditions": [],
+   "savoir": [
+    "Inclure l'adresse indienne (arbitraire mais valide)."
+   ],
+   "traduit": true,
+   "force": 74,
+   "sorte": "abo",
    "lieu": ""
   },
   {
@@ -1326,12 +1304,13 @@
    ],
    "plus": [],
    "moins": [
+    "Peut-être finie, selon des membres",
     "Vendeur peu connu",
     "Fin non annoncée"
    ],
-   "score": 45,
+   "score": 20,
    "controles": {
-    "active": true,
+    "active": false,
     "pays": false,
     "votes": false,
     "vendeur": false,
@@ -1343,7 +1322,7 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 60,
+   "force": 61,
    "sorte": "tech",
    "lieu": ""
   },
