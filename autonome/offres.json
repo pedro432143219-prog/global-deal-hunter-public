@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T20:56:41Z",
+ "at": "2027-01-02T09:24:35Z",
  "sites": [
   "AppSales",
   "Cheapies",
@@ -29,32 +29,32 @@
   {
    "nom": "Dealabs",
    "pays": "France",
-   "lues": 310
+   "lues": 311
   },
   {
    "nom": "Mydealz",
    "pays": "Allemagne",
-   "lues": 272
+   "lues": 269
   },
   {
    "nom": "HotUKDeals",
    "pays": "Royaume-Uni",
-   "lues": 261
+   "lues": 257
   },
   {
    "nom": "Chollometro",
    "pays": "Espagne",
-   "lues": 296
+   "lues": 290
   },
   {
    "nom": "Promodescuentos",
    "pays": "Mexique",
-   "lues": 158
+   "lues": 153
   },
   {
    "nom": "Preisjäger",
    "pays": "Autriche",
-   "lues": 76
+   "lues": 74
   },
   {
    "nom": "Pepper.pl",
@@ -64,7 +64,7 @@
   {
    "nom": "Pepper.com",
    "pays": "Pays-Bas",
-   "lues": 109
+   "lues": 108
   },
   {
    "nom": "Voyages Pirates",
@@ -74,22 +74,22 @@
   {
    "nom": "OzBargain",
    "pays": "Australie",
-   "lues": 84
+   "lues": 82
   },
   {
    "nom": "Cheapies",
    "pays": "Nouvelle-Zélande",
-   "lues": 39
+   "lues": 40
   },
   {
    "nom": "PartirOù",
    "pays": "France",
-   "lues": 95
+   "lues": 93
   },
   {
    "nom": "Slickdeals",
    "pays": "États-Unis",
-   "lues": 44
+   "lues": 40
   },
   {
    "nom": "RedFlagDeals",
@@ -129,7 +129,7 @@
   {
    "nom": "SharewareOnSale",
    "pays": "Monde",
-   "lues": 1
+   "lues": 2
   },
   {
    "nom": "AppSales",
@@ -137,21 +137,21 @@
    "lues": 20
   }
  ],
- "lues": 2183,
+ "lues": 2157,
  "pepite": "Preisjäger:375074",
  "pepite_le": "2027-01-01T20:56:41Z",
  "connues": {
   "Chollometro:2121522": "2026-12-29",
-  "Promodescuentos:1219766": "2027-01-01",
-  "Chollometro:2108102": "2027-01-01",
-  "Dealabs:3481300": "2027-01-01",
-  "OzBargain:988204": "2027-01-01",
-  "Promodescuentos:1217272": "2027-01-01",
-  "Chollometro:2120627": "2027-01-01",
+  "Promodescuentos:1219766": "2027-01-02",
+  "Chollometro:2108102": "2027-01-02",
+  "Dealabs:3481300": "2027-01-02",
+  "OzBargain:988204": "2027-01-02",
+  "Promodescuentos:1217272": "2027-01-02",
+  "Chollometro:2120627": "2027-01-02",
   "Promodescuentos:1219620": "2026-12-31",
-  "Dealabs:3483283": "2027-01-01",
-  "Mydealz:2898467": "2027-01-01",
-  "Promodescuentos:1220506": "2027-01-01",
+  "Dealabs:3483283": "2027-01-02",
+  "Mydealz:2898467": "2027-01-02",
+  "Promodescuentos:1220506": "2027-01-02",
   "Mydealz:2898191": "2026-12-31",
   "Fly4free:flights-from-europe-to-bangkok-e538": "2026-12-26",
   "Fly4free:flights-from-vienna-to-bangkok-e478": "2026-12-26",
@@ -161,25 +161,25 @@
   "Secret Flying:madrid-spain-to-the-seychelles-for-only-e471-roundtrip": "2026-12-26",
   "TravelFree:flights-from-madrid-to-seychelles": "2026-12-26",
   "TravelFree:royal-jordanian-bangkok": "2026-12-26",
-  "HotUKDeals:5059490": "2027-01-01",
-  "HotUKDeals:5057155": "2027-01-01",
-  "Mydealz:2897026": "2027-01-01",
+  "HotUKDeals:5059490": "2027-01-02",
+  "HotUKDeals:5057155": "2027-01-02",
+  "Mydealz:2897026": "2027-01-02",
   "Dealabs:3484588": "2026-12-26",
   "Dealabs:3481618": "2027-01-01",
   "Dealabs:3476164": "2026-12-29",
   "Dealabs:3490509": "2026-12-30",
-  "Dealabs:3480230": "2027-01-01",
-  "Promodescuentos:1218802": "2027-01-01",
+  "Dealabs:3480230": "2027-01-02",
+  "Promodescuentos:1218802": "2027-01-02",
   "Dealabs:3490083": "2026-12-30",
-  "HotUKDeals:5071121": "2027-01-01",
-  "Pepper.pl:1418583": "2027-01-01",
-  "Pepper.pl:1409600": "2027-01-01",
+  "HotUKDeals:5071121": "2027-01-02",
+  "Pepper.pl:1418583": "2027-01-02",
+  "Pepper.pl:1409600": "2027-01-02",
   "HotUKDeals:5051594": "2026-12-29",
   "Mydealz:2887360": "2026-12-30",
   "Pepper.com:430255": "2026-12-30",
   "Pepper.pl:1404473": "2026-12-29",
-  "Preisjäger:374641": "2027-01-01",
-  "Pepper.pl:1418831": "2027-01-01",
+  "Preisjäger:374641": "2027-01-02",
+  "Pepper.pl:1418831": "2027-01-02",
   "PartirOù:10388930": "2026-12-31",
   "Chollometro:2096049": "2026-12-29",
   "HotUKDeals:5055306": "2026-12-29",
@@ -193,24 +193,26 @@
   "Secret Flying:brussels-belgium-cancun-mexico-e349-roundtrip": "2026-12-27",
   "TravelFree:flights-from-brussels-to-cancun-mexico": "2026-12-27",
   "Secret Flying:error-fare-saskatoon-canada-to-copenhagen-denmark-178-cad-roundtrip": "2026-12-28",
-  "Dealabs:3493416": "2027-01-01",
-  "Dealabs:3491705": "2027-01-01",
+  "Dealabs:3493416": "2027-01-02",
+  "Dealabs:3491705": "2027-01-02",
   "Dealabs:3493508": "2027-01-01",
   "Cheapies:58188": "2026-12-31",
   "Chollometro:2123242": "2026-12-31",
   "OzBargain:987877": "2026-12-31",
   "Pepper.pl:1411953": "2026-12-31",
-  "Dealabs:3488298": "2027-01-01",
-  "Dealabs:3494250": "2027-01-01",
+  "Dealabs:3488298": "2027-01-02",
+  "Dealabs:3494250": "2027-01-02",
   "Dealabs:3494397": "2027-01-01",
-  "Dealabs:3495073": "2027-01-01",
-  "Cheapies:58448": "2027-01-01",
-  "OzBargain:991154": "2027-01-01",
-  "Pepper.pl:1414719": "2027-01-01",
-  "PartirOù:10391637": "2027-01-01",
-  "Techno360:atzuno-photo-cleaner-free-android": "2027-01-01",
-  "Giveaway:ht-work-focus-26-10-31": "2027-01-01",
-  "Techno360:ht-work-focus-free-6-months-license-productivity-enhancing-app-windows": "2027-01-01"
+  "Dealabs:3495073": "2027-01-02",
+  "Cheapies:58448": "2027-01-02",
+  "OzBargain:991154": "2027-01-02",
+  "Pepper.pl:1414719": "2027-01-02",
+  "PartirOù:10391637": "2027-01-02",
+  "Techno360:atzuno-photo-cleaner-free-android": "2027-01-02",
+  "Giveaway:ht-work-focus-26-10-31": "2027-01-02",
+  "Techno360:ht-work-focus-free-6-months-license-productivity-enhancing-app-windows": "2027-01-02",
+  "Techno360:allavsoft-free-license-video-and-music-downloader-windows": "2027-01-02",
+  "Preisjäger:375074": "2027-01-02"
  },
  "offres": [
   {
@@ -250,55 +252,34 @@
    ],
    "vendeur": "Apple Music",
    "trouve": "2026-12-26",
-   "vu": "2027-01-01",
+   "vu": "2027-01-02",
    "fin": "2027-01-06",
    "fini": false,
    "avis": [
-    {
-     "texte": "App relativement très bien conçue, un peu plus limitée niveau catalogue, et la fonction radio ne marche pas bien, par contre la qualité sonore est vraiment meilleure, je…",
-     "qui": "App Store, 4/5",
-     "date": "2026-12-27",
-     "vo": ""
-    },
-    {
-     "texte": "Je préfère quitter appel Music En format familial même les enfants son obligé d ouvrir un compte appel, abuser On va se rediriger vers la concurrence qui vous oblige pas",
-     "qui": "App Store, 1/5",
-     "date": "2026-12-26",
-     "vo": ""
-    },
     {
      "texte": "Je déteste que si vous annulez, vous perdiez l'accès immédiatement contrairement à l'endroit où vous pourriez annuler immédiatement et garder les avantages jusqu'à la…",
      "qui": "OzBargain",
      "date": "2026-12-09",
      "vo": "I hate that if you cancel, you lose access immediately unlike before where you could cancel straight away and keep the benefits until the offer ends."
+    },
+    {
+     "texte": "Je pense que c’est ciblé. Il montre 2 mois gratuit pour moi.",
+     "qui": "OzBargain",
+     "date": "2026-12-10",
+     "vo": "I think it’s targeted. It shows 2 months free for me."
     }
    ],
    "app": {
     "note": 4.8,
-    "notes": 206661,
-    "avis": [
-     {
-      "texte": "App relativement très bien conçue, un peu plus limitée niveau catalogue, et la fonction radio ne marche pas bien, par contre la qualité sonore est vraiment meilleure, je redécouvre des albums entiers",
-      "qui": "App Store, 4/5",
-      "date": "2026-12-27",
-      "lang": "fr",
-      "points": 4
-     },
-     {
-      "texte": "Je préfère quitter appel Music En format familial même les enfants son obligé d ouvrir un compte appel, abuser On va se rediriger vers la concurrence qui vous oblige pas",
-      "qui": "App Store, 1/5",
-      "date": "2026-12-26",
-      "lang": "fr",
-      "points": 1
-     }
-    ],
+    "notes": 206920,
+    "avis": [],
     "lien": "https://apps.apple.com/fr/app/apple-music/id1108187390",
-    "le": "2027-01-01"
+    "le": "2027-01-02"
    },
    "votes": [
     {
      "site": "Promodescuentos",
-     "points": 1467,
+     "points": 1470,
      "unite": "degres",
      "avis": 126,
      "lien": "https://www.promodescuentos.com/ofertas/apple-music-3-meses-gratis-plan-individual-y-familiar-1217272"
@@ -343,7 +324,7 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 214,
+   "force": 213,
    "sorte": "abo",
    "lieu": ""
   },
@@ -377,7 +358,7 @@
    ],
    "vendeur": "Google Store",
    "trouve": "2026-12-26",
-   "vu": "2027-01-01",
+   "vu": "2027-01-02",
    "fin": "2027-01-31",
    "fini": false,
    "avis": [],
@@ -385,14 +366,14 @@
    "votes": [
     {
      "site": "Promodescuentos",
-     "points": 3518,
+     "points": 3520,
      "unite": "degres",
      "avis": 255,
      "lien": "https://www.promodescuentos.com/ofertas/google-hasta-12-meses-de-google-ai-pro-gratis-geforce-now-youtube-premium-y-mas-beneficios-con-tu-chromebook-1219766"
     },
     {
      "site": "Pepper.pl",
-     "points": 2398,
+     "points": 2397,
      "unite": "degres",
      "avis": 185,
      "lien": "https://www.pepper.pl/promocje/specjalne-bonusy-tylko-na-chromebookach-google-ai-pro-za-darmo-na-12-miesiecy-gemini-1409600"
@@ -432,7 +413,7 @@
    ],
    "savoir": [],
    "traduit": true,
-   "force": 190,
+   "force": 189,
    "sorte": "ia",
    "lieu": ""
   },
@@ -466,56 +447,28 @@
    ],
    "vendeur": "Amazon",
    "trouve": "2026-12-26",
-   "vu": "2027-01-01",
+   "vu": "2027-01-02",
    "fin": "2027-01-25",
    "fini": false,
-   "avis": [
-    {
-     "texte": "Apple TV et mon premier est officiellement l’application divertissement,de vidéos série et films que j’achète de + de 10 ans je suis en accord avec les conditions de…",
-     "qui": "App Store, 5/5",
-     "date": "2026-11-28",
-     "vo": ""
-    },
-    {
-     "texte": "Trop relou, on paye et il n’y as pas de sous-titres. De plus j’ai voulu mettre en AirPlay ça n’a pas fonctionné , on a essayé pendant 1 heure.",
-     "qui": "App Store, 2/5",
-     "date": "2026-12-30",
-     "vo": ""
-    }
-   ],
+   "avis": [],
    "app": {
     "note": 4.7,
-    "notes": 88344,
-    "avis": [
-     {
-      "texte": "Apple TV et mon premier est officiellement l’application divertissement,de vidéos série et films que j’achète de + de 10 ans je suis en accord avec les conditions de politique, d’utilisation avec Apple et c’est garantie bah oui merci Apple j’espère qu’il n’y aura pas de mauvais surprises plus tard.",
-      "qui": "App Store, 5/5",
-      "date": "2026-11-28",
-      "lang": "fr",
-      "points": 5
-     },
-     {
-      "texte": "Trop relou, on paye et il n’y as pas de sous-titres. De plus j’ai voulu mettre en AirPlay ça n’a pas fonctionné , on a essayé pendant 1 heure. Ensuite de notre box on a essayé de se connecter sur Apple TV et le film qu’on a acheté sur l’appli du téléphone n’est ensuite pas dispo en se connectant par la boxe !",
-      "qui": "App Store, 2/5",
-      "date": "2026-12-30",
-      "lang": "fr",
-      "points": 2
-     }
-    ],
+    "notes": 88425,
+    "avis": [],
     "lien": "https://apps.apple.com/fr/app/apple-tv/id1174078549",
-    "le": "2027-01-01"
+    "le": "2027-01-02"
    },
    "votes": [
     {
      "site": "Mydealz",
-     "points": 9082,
+     "points": 9092,
      "unite": "degres",
-     "avis": 573,
+     "avis": 574,
      "lien": "https://www.mydealz.de/deals/apple-tv-plus-3-monate-kostenlos-fur-fire-tv-sticks-neukunden-2897026"
     },
     {
      "site": "Chollometro",
-     "points": 8861,
+     "points": 8876,
      "unite": "degres",
      "avis": 202,
      "lien": "https://www.chollometro.com/ofertas/3-meses-gratis-de-apple-tv-propietarios-dispositivos-2120627"
@@ -589,7 +542,7 @@
    ],
    "vendeur": "App Store",
    "trouve": "2026-12-26",
-   "vu": "2027-01-01",
+   "vu": "2027-01-02",
    "fin": "2027-01-02",
    "fini": false,
    "avis": [],
@@ -598,14 +551,14 @@
     "notes": 0,
     "avis": [],
     "lien": "https://apps.apple.com/fr/app/mindful-body-entra%C3%AEne-suis/id6760477510",
-    "le": "2027-01-01"
+    "le": "2027-01-02"
    },
    "votes": [
     {
      "site": "Mydealz",
-     "points": 2376,
+     "points": 2440,
      "unite": "degres",
-     "avis": 109,
+     "avis": 112,
      "lien": "https://www.mydealz.de/deals/ios-ipados-macos-mindful-body-pro-lifetime-kostenlos-statt-2999-eur-fitness-tracker-mit-muskelkarte-und-apple-health-2898467"
     },
     {
@@ -649,7 +602,7 @@
     "L'application est disponible en allemand, sans publicité et ne nécessite pas son propre compte utilisateur."
    ],
    "traduit": true,
-   "force": 144,
+   "force": 145,
    "sorte": "appli",
    "lieu": ""
   },
@@ -677,7 +630,7 @@
    ],
    "vendeur": "Lidl",
    "trouve": "2026-12-26",
-   "vu": "2027-01-01",
+   "vu": "2027-01-02",
    "fin": "2027-03-10",
    "fini": false,
    "avis": [],
@@ -748,7 +701,7 @@
    ],
    "vendeur": "Ryanair",
    "trouve": "2026-12-27",
-   "vu": "2027-01-01",
+   "vu": "2027-01-02",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -756,9 +709,9 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 4024,
+     "points": 4037,
      "unite": "degres",
-     "avis": 106,
+     "avis": 107,
      "lien": "https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416"
     }
    ],
@@ -792,71 +745,6 @@
    "lieu": ""
   },
   {
-   "id": "Dealabs:3491705",
-   "ids": [
-    "Dealabs:3491705"
-   ],
-   "genre": "tech",
-   "titre": "Ecouteurs sans fil Apple AirPods Pro",
-   "court": "Apple AirPods Pro",
-   "sous": "High-tech · Carrefour · 2ème Génération, Blanc, MTJV3ZM/A",
-   "resume": "Il faut bien sélectionner retrait au magasin pour avoir le prix. Pour les lyonnais disponible dans le magasin Ecully.",
-   "prix": 114.99,
-   "normal": 229.0,
-   "environ": false,
-   "pays": [
-    "France"
-   ],
-   "lien": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705",
-   "direct": "https://www.dealabs.com/visit/threadmain/3491705",
-   "page": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705",
-   "pages": [
-    "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705"
-   ],
-   "vendeur": "Carrefour",
-   "trouve": "2026-12-29",
-   "vu": "2027-01-01",
-   "fin": "",
-   "fini": false,
-   "avis": [],
-   "app": null,
-   "votes": [
-    {
-     "site": "Dealabs",
-     "points": 3648,
-     "unite": "degres",
-     "avis": 263,
-     "lien": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705"
-    }
-   ],
-   "plus": [
-    "Très bien notée sur Dealabs",
-    "Vendeur connu"
-   ],
-   "moins": [
-    "Fin non annoncée"
-   ],
-   "score": 80,
-   "controles": {
-    "active": true,
-    "pays": false,
-    "votes": true,
-    "vendeur": true,
-    "prix": true,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [
-    "Argent à avancer, rendu ensuite"
-   ],
-   "savoir": [],
-   "traduit": false,
-   "force": 117,
-   "sorte": "tech",
-   "lieu": ""
-  },
-  {
    "id": "Dealabs:3495073",
    "ids": [
     "Dealabs:3495073"
@@ -880,7 +768,7 @@
    ],
    "vendeur": "Corsair",
    "trouve": "2026-12-30",
-   "vu": "2027-01-01",
+   "vu": "2027-01-02",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -888,7 +776,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 1333,
+     "points": 1345,
      "unite": "degres",
      "avis": 21,
      "lien": "https://www.dealabs.com/bons-plans/vol-direct-ar-paris-orly-ory-saint-denis-la-reunion-run-du-3-au-21-mars-2027-cabine-12-kg-et-repas-inclus-corsair-3495073"
@@ -916,86 +804,8 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 114,
+   "force": 115,
    "sorte": "vol",
-   "lieu": ""
-  },
-  {
-   "id": "Cheapies:58448",
-   "ids": [
-    "Cheapies:58448",
-    "OzBargain:991154",
-    "Pepper.pl:1414719",
-    "Techno360:atzuno-photo-cleaner-free-android"
-   ],
-   "genre": "appli",
-   "titre": "Squeeze Photo, offert à vie",
-   "court": "Squeeze Photo, offert à vie",
-   "sous": "Application iPhone, Android",
-   "resume": "Voir toutes les applications gratuites d'aujourd'hui, les jeux PC et les licences logicielles →. Effacez les photos en double, les photos floues et les grandes vidéos gratuitement ce week-end.",
-   "prix": 0,
-   "normal": 30.61,
-   "environ": true,
-   "pays": [
-    "Australie",
-    "Pologne"
-   ],
-   "lien": "https://play.google.com/store/apps/details?id=ie.caddora.refreshphotos",
-   "direct": "",
-   "page": "https://techno360.in/atzuno-photo-cleaner-free-android/",
-   "pages": [
-    "https://techno360.in/atzuno-photo-cleaner-free-android/",
-    "https://www.ozbargain.com.au/node/991154",
-    "https://www.cheapies.nz/node/58448",
-    "https://www.pepper.pl/promocje/clippro-video-photo-editor-android-google-play-1414719"
-   ],
-   "vendeur": "",
-   "trouve": "2026-12-30",
-   "vu": "2027-01-01",
-   "fin": "2027-01-09",
-   "fini": false,
-   "avis": [],
-   "app": null,
-   "votes": [
-    {
-     "site": "OzBargain",
-     "points": 58,
-     "unite": "votes",
-     "avis": 42,
-     "lien": "https://www.ozbargain.com.au/node/991154"
-    },
-    {
-     "site": "Pepper.pl",
-     "points": 734,
-     "unite": "degres",
-     "avis": 20,
-     "lien": "https://www.pepper.pl/promocje/clippro-video-photo-editor-android-google-play-1414719"
-    }
-   ],
-   "plus": [
-    "Vue dans 2 pays",
-    "Vendeur connu",
-    "Rien à payer"
-   ],
-   "moins": [
-    "Aucun point négatif trouvé"
-   ],
-   "score": 80,
-   "controles": {
-    "active": true,
-    "pays": true,
-    "votes": false,
-    "vendeur": true,
-    "prix": true,
-    "lien": true
-   },
-   "statut": "confirmee",
-   "risque": 1,
-   "conditions": [],
-   "savoir": [],
-   "traduit": true,
-   "force": 111,
-   "sorte": "appli",
    "lieu": ""
   },
   {
@@ -1022,7 +832,7 @@
    ],
    "vendeur": "Lastminute",
    "trouve": "2026-12-30",
-   "vu": "2027-01-01",
+   "vu": "2027-01-02",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -1030,7 +840,7 @@
    "votes": [
     {
      "site": "Dealabs",
-     "points": 869,
+     "points": 879,
      "unite": "degres",
      "avis": 20,
      "lien": "https://www.dealabs.com/bons-plans/sejour-palma-de-majorque-vol-compris-paris-ory-majorque-pmi-4-j-et-3-nuits-pour-2-personnes-du-28-au-31-mars-3494250"
@@ -1058,7 +868,7 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 94,
+   "force": 95,
    "sorte": "sejour",
    "lieu": "palma"
   },
@@ -1089,7 +899,7 @@
    ],
    "vendeur": "AOMEI",
    "trouve": "2026-12-28",
-   "vu": "2027-01-01",
+   "vu": "2027-01-02",
    "fin": "2027-01-06",
    "fini": false,
    "avis": [],
@@ -1132,69 +942,83 @@
    "conditions": [],
    "savoir": [],
    "traduit": false,
-   "force": 89,
+   "force": 88,
    "sorte": "appli",
    "lieu": ""
   },
   {
-   "id": "Giveaway:ht-work-focus-26-10-31",
+   "id": "Cheapies:58448",
    "ids": [
-    "Giveaway:ht-work-focus-26-10-31",
-    "Techno360:allavsoft-free-license-video-and-music-downloader-windows",
-    "Techno360:ht-work-focus-free-6-months-license-productivity-enhancing-app-windows"
+    "Cheapies:58448",
+    "OzBargain:991154",
+    "Pepper.pl:1414719"
    ],
    "genre": "appli",
-   "titre": "HT Work Focus, 6 mois offerts",
-   "court": "HT Work Focus, 6 mois offerts",
-   "sous": "Logiciel Mac, Windows",
-   "resume": "Focus on work, get rid of distractions, block time-wasters, and maximize your own and your team's productivity with the simple and secure HT Work Focus app. The all in one software package has lots of options.",
+   "titre": "Squeeze Photo, offert à vie",
+   "court": "Squeeze Photo, offert à vie",
+   "sous": "Application iPhone, Android",
+   "resume": "Le déverrouillage à vie (un achat unique dans l'application) coûte normalement 49,99 A$ et est de 0 $ jusqu'à samedi matin, 9 janvier (juste prolongé d'une semaine).",
    "prix": 0,
-   "normal": 45.29,
+   "normal": 30.61,
    "environ": true,
    "pays": [
-    "Monde"
+    "Australie",
+    "Pologne"
    ],
-   "lien": "https://fr.giveawayoftheday.com/ht-work-focus-26-10-31/",
-   "direct": "",
-   "page": "https://fr.giveawayoftheday.com/ht-work-focus-26-10-31/",
+   "lien": "https://apps.apple.com/au/app/id6761681524",
+   "direct": "https://apps.apple.com/au/app/id6761681524",
+   "page": "https://www.ozbargain.com.au/node/991154",
    "pages": [
-    "https://fr.giveawayoftheday.com/ht-work-focus-26-10-31/",
-    "https://techno360.in/ht-work-focus-free-6-months-license-productivity-enhancing-app-windows/",
-    "https://techno360.in/allavsoft-free-license-video-and-music-downloader-windows/"
+    "https://www.ozbargain.com.au/node/991154",
+    "https://www.cheapies.nz/node/58448",
+    "https://www.pepper.pl/promocje/clippro-video-photo-editor-android-google-play-1414719"
    ],
-   "vendeur": "",
-   "trouve": "2027-01-01",
-   "vu": "2027-01-01",
-   "fin": "2027-01-01",
+   "vendeur": "apple.com",
+   "trouve": "2026-12-30",
+   "vu": "2027-01-02",
+   "fin": "2027-01-09",
    "fini": false,
    "avis": [],
    "app": null,
-   "votes": [],
+   "votes": [
+    {
+     "site": "OzBargain",
+     "points": 58,
+     "unite": "votes",
+     "avis": 42,
+     "lien": "https://www.ozbargain.com.au/node/991154"
+    },
+    {
+     "site": "Pepper.pl",
+     "points": 734,
+     "unite": "degres",
+     "avis": 20,
+     "lien": "https://www.pepper.pl/promocje/clippro-video-photo-editor-android-google-play-1414719"
+    }
+   ],
    "plus": [
-    "Vue sur 2 sites",
-    "Rien à payer",
-    "Fin connue : 1 janv."
+    "Vue dans 2 pays",
+    "Vendeur connu",
+    "Rien à payer"
    ],
    "moins": [
-    "Vendeur peu connu"
+    "Aucun point négatif trouvé"
    ],
-   "score": 65,
+   "score": 80,
    "controles": {
     "active": true,
     "pays": true,
     "votes": false,
-    "vendeur": false,
+    "vendeur": true,
     "prix": true,
     "lien": true
    },
    "statut": "confirmee",
-   "risque": 2,
-   "conditions": [
-    "À installer le jour même"
-   ],
+   "risque": 1,
+   "conditions": [],
    "savoir": [],
-   "traduit": false,
-   "force": 79,
+   "traduit": true,
+   "force": 86,
    "sorte": "appli",
    "lieu": ""
   },
@@ -1222,7 +1046,7 @@
    ],
    "vendeur": "Apple",
    "trouve": "2027-01-01",
-   "vu": "2027-01-01",
+   "vu": "2027-01-02",
    "fin": "2027-12-30",
    "fini": false,
    "avis": [],
@@ -1230,9 +1054,9 @@
    "votes": [
     {
      "site": "Preisjäger",
-     "points": 590,
+     "points": 598,
      "unite": "degres",
-     "avis": 58,
+     "avis": 62,
      "lien": "https://www.preisjaeger.at/deals/apple-tv-gunstiger-uber-indien-1-jahr-fur-ca-11eur-statt-11988eur-375074"
     }
    ],
@@ -1265,6 +1089,105 @@
    "lieu": ""
   },
   {
+   "id": "Dealabs:3494397",
+   "ids": [
+    "Dealabs:3494397"
+   ],
+   "genre": "appli",
+   "titre": "Licence à vie AdGuard bloqueur de publicité",
+   "court": "Licence à vie AdGuard bloqueur…",
+   "sous": "Application iPhone, Android · Stacksocial · 5 appareils (Windows, macOS, Android, iOS)",
+   "resume": "Très belle offre sur StackSocial pour la licence à vie AdGuard bloqueur de publicité, valable sur 5 appareils, affichée à 18,70 € au lieu de 159,99 €, soit environ 88 % de remise, sans code promo à saisir et sans abonnement…",
+   "prix": 18.7,
+   "normal": 159.99,
+   "environ": false,
+   "pays": [
+    "France"
+   ],
+   "lien": "https://apps.apple.com/fr/app/adguard-ad-blocker-pour-safari/id1047223162",
+   "direct": "https://www.dealabs.com/visit/threadmain/3494397",
+   "page": "https://www.dealabs.com/bons-plans/licence-a-vie-adguard-bloqueur-de-publicite-5-appareils-windows-macos-android-ios-3494397",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/licence-a-vie-adguard-bloqueur-de-publicite-5-appareils-windows-macos-android-ios-3494397"
+   ],
+   "vendeur": "Stacksocial",
+   "trouve": "2027-01-02",
+   "vu": "2027-01-02",
+   "fin": "",
+   "fini": false,
+   "avis": [
+    {
+     "texte": "Je m’en sers depuis des années et toujours aussi satisfait que j’ai pris un abonnement plutôt que la version pro de l’AppStore",
+     "qui": "App Store, 5/5",
+     "date": "2026-12-19",
+     "vo": ""
+    },
+    {
+     "texte": "Fervent utilisateur de l’application depuis des années, il semblerait que les éditeurs d’applications aient pu passer à travers des filtres car depuis plusieurs jours…",
+     "qui": "App Store, 1/5",
+     "date": "2026-09-18",
+     "vo": ""
+    }
+   ],
+   "app": {
+    "note": 4.4,
+    "notes": 4410,
+    "avis": [
+     {
+      "texte": "Je m’en sers depuis des années et toujours aussi satisfait que j’ai pris un abonnement plutôt que la version pro de l’AppStore",
+      "qui": "App Store, 5/5",
+      "date": "2026-12-19",
+      "lang": "fr",
+      "points": 5
+     },
+     {
+      "texte": "Fervent utilisateur de l’application depuis des années, il semblerait que les éditeurs d’applications aient pu passer à travers des filtres car depuis plusieurs jours c’est devenu un enfer, des pubs dans toutes les applications alors qu’avant je n’avais rien",
+      "qui": "App Store, 1/5",
+      "date": "2026-09-18",
+      "lang": "fr",
+      "points": 1
+     }
+    ],
+    "lien": "https://apps.apple.com/fr/app/adguard-ad-blocker-pour-safari/id1047223162",
+    "le": "2027-01-02"
+   },
+   "votes": [
+    {
+     "site": "Dealabs",
+     "points": 659,
+     "unite": "degres",
+     "avis": 113,
+     "lien": "https://www.dealabs.com/bons-plans/licence-a-vie-adguard-bloqueur-de-publicite-5-appareils-windows-macos-android-ios-3494397"
+    }
+   ],
+   "plus": [
+    "4,4/5 sur l'App Store"
+   ],
+   "moins": [
+    "Vendeur peu connu",
+    "Fin non annoncée"
+   ],
+   "score": 45,
+   "controles": {
+    "active": true,
+    "pays": false,
+    "votes": false,
+    "vendeur": false,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "non_verifiee",
+   "risque": 3,
+   "conditions": [],
+   "savoir": [
+    "Le paiement est unique pour une utilisation à vie du plan, avec les mises à jour du logiciel incluses selon les conditions de l'offre, et la livraison se fait en version dématérialisée, donc sans…"
+   ],
+   "traduit": false,
+   "force": 78,
+   "sorte": "appli",
+   "lieu": ""
+  },
+  {
    "id": "Dealabs:3488298",
    "ids": [
     "Dealabs:3488298"
@@ -1288,7 +1211,7 @@
    ],
    "vendeur": "Orange",
    "trouve": "2026-12-29",
-   "vu": "2027-01-01",
+   "vu": "2027-01-02",
    "fin": "",
    "fini": false,
    "avis": [],
@@ -1327,37 +1250,37 @@
    "lieu": ""
   },
   {
-   "id": "PartirOù:10391637",
+   "id": "PartirOù:10395384",
    "ids": [
-    "PartirOù:10391637"
+    "PartirOù:10395384"
    ],
    "genre": "voyage",
-   "titre": "Vol Nantes – Corfou",
-   "court": "Vol Nantes – Corfou",
-   "sous": "Voyage · du 16 au 23 septembre 2027",
-   "resume": "Billet aller-retour à partir de 56 €. Dates : du 16 au 23 septembre 2027. En septembre, le prix moyen est de 131 €, selon PartirOù.",
-   "prix": 56.0,
-   "normal": 131.0,
+   "titre": "Vol Lyon – Corfou",
+   "court": "Vol Lyon – Corfou",
+   "sous": "Voyage · du 18 au 25 juillet 2027",
+   "resume": "Billet aller-retour à partir de 67 €. Dates : du 18 au 25 juillet 2027. En juillet, le prix moyen est de 163 €, selon PartirOù.",
+   "prix": 67.0,
+   "normal": 163.0,
    "environ": false,
    "pays": [
     "France"
    ],
-   "lien": "https://www.partirou.com/bons-plans/vols/destination/grece/#bp-offre-10391637",
+   "lien": "https://www.partirou.com/bons-plans/vols/destination/grece/#bp-offre-10395384",
    "direct": "",
-   "page": "https://www.partirou.com/bons-plans/vols/destination/grece/#bp-offre-10391637",
+   "page": "https://www.partirou.com/bons-plans/vols/destination/grece/#bp-offre-10395384",
    "pages": [
-    "https://www.partirou.com/bons-plans/vols/destination/grece/#bp-offre-10391637"
+    "https://www.partirou.com/bons-plans/vols/destination/grece/#bp-offre-10395384"
    ],
    "vendeur": "partirou.com",
-   "trouve": "2026-12-31",
-   "vu": "2027-01-01",
+   "trouve": "2027-01-02",
+   "vu": "2027-01-02",
    "fin": "",
    "fini": false,
    "avis": [],
    "app": null,
    "votes": [],
    "plus": [
-    "57 % de moins que le prix moyen"
+    "59 % de moins que le prix moyen"
    ],
    "moins": [
     "Compagnie non précisée",
@@ -1379,9 +1302,136 @@
    ],
    "savoir": [],
    "traduit": false,
-   "force": 55,
+   "force": 58,
    "sorte": "depart",
    "lieu": "corfou"
+  },
+  {
+   "id": "Dealabs:3491705",
+   "ids": [
+    "Dealabs:3491705"
+   ],
+   "genre": "tech",
+   "titre": "Ecouteurs sans fil Apple AirPods Pro",
+   "court": "Apple AirPods Pro",
+   "sous": "High-tech · Carrefour · 2ème Génération, Blanc, MTJV3ZM/A",
+   "resume": "Il faut bien sélectionner retrait au magasin pour avoir le prix. Pour les lyonnais disponible dans le magasin Ecully.",
+   "prix": 114.99,
+   "normal": 229.0,
+   "environ": false,
+   "pays": [
+    "France"
+   ],
+   "lien": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705",
+   "direct": "https://www.dealabs.com/visit/threadmain/3491705",
+   "page": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705",
+   "pages": [
+    "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705"
+   ],
+   "vendeur": "Carrefour",
+   "trouve": "2026-12-29",
+   "vu": "2027-01-01",
+   "fin": "2027-01-02",
+   "fini": true,
+   "avis": [],
+   "app": null,
+   "votes": [
+    {
+     "site": "Dealabs",
+     "points": 3648,
+     "unite": "degres",
+     "avis": 263,
+     "lien": "https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705"
+    }
+   ],
+   "plus": [
+    "Très bien notée sur Dealabs",
+    "Vendeur connu"
+   ],
+   "moins": [
+    "Fin non annoncée"
+   ],
+   "score": 80,
+   "controles": {
+    "active": true,
+    "pays": false,
+    "votes": true,
+    "vendeur": true,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "finie",
+   "risque": 1,
+   "conditions": [
+    "Argent à avancer, rendu ensuite"
+   ],
+   "savoir": [],
+   "traduit": false,
+   "force": 117,
+   "sorte": "tech",
+   "lieu": ""
+  },
+  {
+   "id": "Giveaway:ht-work-focus-26-10-31",
+   "ids": [
+    "Giveaway:ht-work-focus-26-10-31",
+    "Techno360:allavsoft-free-license-video-and-music-downloader-windows",
+    "Techno360:ht-work-focus-free-6-months-license-productivity-enhancing-app-windows"
+   ],
+   "genre": "appli",
+   "titre": "HT Work Focus, 6 mois offerts",
+   "court": "HT Work Focus, 6 mois offerts",
+   "sous": "Logiciel Mac, Windows",
+   "resume": "Focus on work, get rid of distractions, block time-wasters, and maximize your own and your team's productivity with the simple and secure HT Work Focus app. The all in one software package has lots of options.",
+   "prix": 0,
+   "normal": 45.29,
+   "environ": true,
+   "pays": [
+    "Monde"
+   ],
+   "lien": "https://fr.giveawayoftheday.com/ht-work-focus-26-10-31/",
+   "direct": "",
+   "page": "https://fr.giveawayoftheday.com/ht-work-focus-26-10-31/",
+   "pages": [
+    "https://fr.giveawayoftheday.com/ht-work-focus-26-10-31/",
+    "https://techno360.in/ht-work-focus-free-6-months-license-productivity-enhancing-app-windows/",
+    "https://techno360.in/allavsoft-free-license-video-and-music-downloader-windows/"
+   ],
+   "vendeur": "",
+   "trouve": "2027-01-01",
+   "vu": "2027-01-01",
+   "fin": "2027-01-01",
+   "fini": true,
+   "avis": [],
+   "app": null,
+   "votes": [],
+   "plus": [
+    "Vue sur 2 sites",
+    "Rien à payer",
+    "Fin connue : 1 janv."
+   ],
+   "moins": [
+    "Vendeur peu connu"
+   ],
+   "score": 65,
+   "controles": {
+    "active": true,
+    "pays": true,
+    "votes": false,
+    "vendeur": false,
+    "prix": true,
+    "lien": true
+   },
+   "statut": "finie",
+   "risque": 2,
+   "conditions": [
+    "À installer le jour même"
+   ],
+   "savoir": [],
+   "traduit": false,
+   "force": 79,
+   "sorte": "appli",
+   "lieu": ""
   },
   {
    "id": "HotUKDeals:5071121",
@@ -1461,6 +1511,6 @@
   "cours": 0.0996,
   "variation": 18.57,
   "lien": "https://www.boursorama.com/cours/1rPALDNE/",
-  "le": "2027-01-01"
+  "le": "2027-01-02"
  }
 }
